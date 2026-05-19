@@ -1,0 +1,3108 @@
+feature_name,importance,in_degree,out_degree
+nucleic acid binding,0.3044172815688191,4.0,1.0
+membrane-bounded organelle,0.06970893343959297,3.0,2.0
+extracellular exosome,0.06795301040290047,1.0,1.0
+cation binding,0.06049149190777707,11.0,1.0
+intracellular organelle,0.047457607049944936,2.0,2.0
+dendritic tree,0.03945182889292151,1.0,1.0
+membrane microdomain,0.029317416148293342,2.0,1.0
+organelle membrane,0.02819838904936579,7.0,1.0
+Golgi apparatus,0.02482954863082979,10.0,2.0
+plasma membrane bounded cell projection,0.019968376619506692,9.0,1.0
+learning or memory,0.018500989696255292,3.0,1.0
+"DNA-binding transcription factor activity, RNA polymerase II-specific",0.016208905952860727,2.0,1.0
+neuronal cell body,0.015538426923005055,1.0,2.0
+nuclear outer membrane-endoplasmic reticulum membrane network,0.013882137427787166,2.0,2.0
+scaffold protein binding,0.0097925379376626,1.0,1.0
+fibrillar center,0.00929817043454554,1.0,1.0
+nuclear envelope,0.008974036311572873,2.0,1.0
+endoplasmic reticulum subcompartment,0.008872706852562312,3.0,1.0
+synapse,0.008712538531350615,16.0,1.0
+postsynaptic specialization,0.008081778250879718,4.0,2.0
+endosome,0.007832790110746762,8.0,1.0
+ATP hydrolysis activity,0.0072407526627243386,1.0,1.0
+cell adhesion molecule binding,0.007182222285313971,1.0,1.0
+DNA-binding transcription activator activity,0.006984738536489713,1.0,1.0
+positive regulation of dendrite development,0.006496619271842041,1.0,1.0
+identical protein binding,0.00604621130964105,1.0,1.0
+system development,0.005721441273682751,18.0,2.0
+growth cone,0.00565973647854242,2.0,2.0
+carbohydrate homeostasis,0.005283070538468783,1.0,1.0
+establishment of protein localization,0.005243231305300083,7.0,1.0
+kinetochore,0.004880058075415554,1.0,1.0
+protein dimerization activity,0.00483843077898162,2.0,1.0
+ruffle membrane,0.0040295666857269995,1.0,1.0
+Z disc,0.00391331431560923,1.0,1.0
+cell migration,0.0037170471761900697,21.0,1.0
+secretory granule,0.0037139267106481083,16.0,1.0
+mitochondrion,0.0036880491118807084,21.0,1.0
+cellular response to stress,0.0036782090440850472,22.0,2.0
+enzyme binding,0.0036576983352072647,24.0,1.0
+negative regulation of programmed cell death,0.0034982345067264614,5.0,1.0
+endoplasmic reticulum,0.0034121386088827657,6.0,2.0
+centrosome,0.003317278700560383,1.0,1.0
+perikaryon,0.0032729708837559634,1.0,1.0
+intracellular signal transduction,0.0032257084960519654,22.0,2.0
+cellular response to extracellular stimulus,0.003013103214322557,5.0,2.0
+protein kinase activity,0.002428744804923272,19.0,1.0
+regulation of translation at postsynapse,0.0023320513350191994,1.0,1.0
+peptide binding,0.002195360276110799,4.0,1.0
+protein acetyltransferase complex,0.002153820444344397,1.0,1.0
+alcohol binding,0.0021188187643436003,6.0,1.0
+response to virus,0.0020723942274791917,3.0,1.0
+intracellular transport,0.0019758477617945434,12.0,2.0
+SCAR complex,0.0018551376280764146,1.0,1.0
+negative regulation of antigen receptor-mediated signaling pathway,0.0018449343228333793,2.0,1.0
+DNA-binding transcription repressor activity,0.0018179215534361182,1.0,1.0
+ruffle,0.00160450171973518,1.0,1.0
+equatorial microtubule organizing center,0.00157804944658032,1.0,2.0
+14-3-3 protein binding,0.0014950176457802357,1.0,1.0
+negative regulation of cell motility,0.0014442961971964925,1.0,3.0
+animal organ development,0.0013669832632893382,28.0,1.0
+regulation of membrane depolarization,0.0012752812595836166,4.0,1.0
+midbody,0.001189900879471361,1.0,1.0
+tetrapyrrole binding,0.0011865197479619556,2.0,1.0
+negative regulation of lamellipodium morphogenesis,0.0011077883579310196,1.0,1.0
+nucleotide-activated protein kinase complex,0.0010882473340397094,1.0,1.0
+lamellipodium membrane,0.0010847190229236958,1.0,1.0
+"chemical synaptic transmission, postsynaptic",0.0010213862611746039,2.0,1.0
+regulation of cell motility,0.0010014907737091188,1.0,3.0
+positive regulation of dendritic spine development,0.0009591176885999456,1.0,1.0
+endocytosis,0.0009259668590413482,7.0,1.0
+cardiac septum development,0.0009155939974697271,2.0,1.0
+regulation of anatomical structure morphogenesis,0.0008873632362627994,12.0,2.0
+cytoplasmic ribonucleoprotein granule,0.0008843160282738856,5.0,1.0
+postsynaptic modulation of chemical synaptic transmission,0.0007856427452376219,2.0,1.0
+monoatomic ion transmembrane transporter activity,0.0007594148614087425,4.0,1.0
+protein methyltransferase activity,0.0007425027564531115,7.0,1.0
+plasma membrane,0.0007419147667201382,7.0,2.0
+connexin binding,0.0007402196056070949,1.0,1.0
+thioredoxin-disulfide reductase (NADP) activity,0.0007400788609846058,1.0,1.0
+clathrin complex,0.0007276821351556402,1.0,1.0
+cytoplasmic exosome (RNase complex),0.0006974163473052064,1.0,1.0
+head development,0.000695094670575554,2.0,1.0
+transmembrane transporter complex,0.0006774703860203173,1.0,2.0
+regulation of trans-synaptic signaling,0.0006639158538464271,2.0,1.0
+positive regulation of hydrolase activity,0.0006545993993409001,9.0,2.0
+microbody,0.0006129433790169354,1.0,1.0
+plasma membrane region,0.0006088026973030024,10.0,1.0
+positive regulation of signal transduction,0.0005838134086868301,39.0,3.0
+regulation of response to external stimulus,0.0005483602595455866,8.0,2.0
+transport vesicle,0.0005288840774171301,4.0,1.0
+cell adhesion mediator activity,0.0005093123379280001,2.0,1.0
+innate immune response,0.0005031240294389298,14.0,1.0
+cytoskeletal protein binding,0.0004987382080798301,19.0,1.0
+ubiquitin-like protein transferase activity,0.0004751259826047,7.0,1.0
+nucleoside phosphate binding,0.00047382625354598277,2.0,1.0
+GTPase complex,0.00047024290583051585,2.0,1.0
+"transferase activity, transferring phosphorus-containing groups",0.00043419597608355997,5.0,1.0
+generation of precursor metabolites and energy,0.0004302895622146285,8.0,1.0
+negative regulation of cell growth,0.00042610142522606114,5.0,3.0
+peroxisomal importomer complex,0.00041311200182723746,1.0,1.0
+dendritic spine development,0.0004101422643537632,1.0,1.0
+regulation of multicellular organismal development,0.0004031763071696916,10.0,3.0
+cleavage furrow,0.00038515022178628,1.0,1.0
+anchoring junction,0.00037328803823286516,2.0,1.0
+dystroglycan binding,0.0003678580789774821,1.0,1.0
+apoptotic signaling pathway,0.0003250318817963326,11.0,1.0
+cytoplasmic vesicle,0.0003122278165051625,9.0,1.0
+neuron recognition,0.0002908684246927239,4.0,1.0
+enzyme activator activity,0.000283445717614324,16.0,2.0
+filopodium tip,0.00027052738506594604,1.0,1.0
+histone binding,0.0002654654643639963,5.0,1.0
+retina layer formation,0.00024994182986473265,1.0,1.0
+embryo development,0.0002440211332167067,4.0,1.0
+transmembrane signaling receptor activity,0.0002403507536187297,25.0,1.0
+positive regulation of cold-induced thermogenesis,0.00023828592404865514,1.0,2.0
+phosphoprotein phosphatase activity,0.00023644395062368445,11.0,1.0
+angiogenesis,0.00022190567649535997,8.0,1.0
+positive regulation of AMPA receptor activity,0.00020876110546239998,1.0,1.0
+cell surface receptor signaling pathway,0.00020818582710139993,27.0,1.0
+Flemming body,0.0002035634297917434,1.0,1.0
+melanin metabolic process,0.00019756417445777002,1.0,2.0
+cell differentiation,0.00019109621674162958,38.0,1.0
+DNA replication preinitiation complex,0.00018932028657884858,2.0,3.0
+regulation of myelination,0.00018445699668823,1.0,1.0
+nuclear pore,0.0001677138583735784,1.0,1.0
+regulation of cell communication,0.0001658184602959182,5.0,2.0
+pigment biosynthetic process,0.00015242978593723,3.0,1.0
+leading edge of lamellipodium,0.00015188436989773736,1.0,1.0
+protein-cysteine S-acyltransferase activity,0.00014472907197606963,3.0,1.0
+transcription factor binding,0.0001432098676750602,3.0,1.0
+extracellular matrix,0.00014104710874484927,4.0,1.0
+mesenchymal cell proliferation,0.0001407859590966551,8.0,1.0
+RNA cap binding complex,0.0001390981222258592,2.0,1.0
+regulation of membrane potential,0.00013403106481986853,14.0,1.0
+protein domain specific binding,0.00012673615754173602,49.0,1.0
+negative regulation of neuron projection regeneration,0.00012363068641941475,1.0,2.0
+behavioral defense response,0.00011413173453396215,1.0,1.0
+positive regulation of cell growth,0.00011359569534995069,6.0,3.0
+folic acid binding,0.00011256155709803144,1.0,3.0
+SMAD binding,0.00011238740317525142,3.0,1.0
+animal organ morphogenesis,0.000111354223968946,19.0,1.0
+"catalytic activity, acting on RNA",0.00010585780436248001,12.0,1.0
+muscle structure development,0.00010517008120212042,4.0,1.0
+carbohydrate derivative metabolic process,0.0001043224179636686,10.0,1.0
+anion binding,0.00010358950063551007,36.0,1.0
+response to starvation,0.00010155289532367644,4.0,1.0
+soft palate development,9.668467356946015e-05,1.0,1.0
+chromatin binding,9.532729134020274e-05,3.0,1.0
+misfolded protein binding,9.407909429571114e-05,1.0,1.0
+site of double-strand break,9.253354035043e-05,1.0,1.0
+type II interferon production,8.5534134201429e-05,3.0,1.0
+negative regulation of signal transduction,8.37642933923344e-05,37.0,3.0
+amelogenesis,8.191326449852546e-05,1.0,1.0
+positive regulation of programmed cell death,7.794589397074141e-05,8.0,1.0
+postsynaptic signal transduction,7.775123109241977e-05,2.0,1.0
+regulation of cardiac muscle cell action potential,7.630801858835914e-05,7.0,1.0
+insulin receptor substrate binding,7.418532285850081e-05,1.0,1.0
+cell communication by electrical coupling,7.285696589063404e-05,4.0,1.0
+embryonic morphogenesis,6.867941468476478e-05,34.0,1.0
+toxic substance binding,6.819685338116324e-05,1.0,1.0
+iron-sulfur cluster binding,6.31234574650905e-05,3.0,1.0
+negative regulation of developmental growth,6.118262641475794e-05,7.0,3.0
+GABA receptor complex,5.9561440967602265e-05,2.0,1.0
+plasma membrane protein complex,5.834548755032944e-05,35.0,1.0
+positive regulation of developmental growth,5.74541823305637e-05,8.0,3.0
+Cajal body,5.6377473810550614e-05,1.0,1.0
+"translation factor activity, RNA binding",5.531609880076933e-05,3.0,1.0
+monosaccharide binding,5.459823114598583e-05,5.0,2.0
+response to anoxia,5.4277099828630004e-05,1.0,1.0
+pigment cell differentiation,5.3342643891111374e-05,3.0,1.0
+mononuclear cell migration,5.298099432090668e-05,6.0,1.0
+negative regulation of blood circulation,5.246660121657495e-05,1.0,1.0
+glutathione transmembrane transport,5.174384731318683e-05,2.0,1.0
+positive regulation of synaptic transmission,5.050159637462439e-05,9.0,1.0
+G protein-coupled receptor signaling pathway,5.018008627686946e-05,34.0,1.0
+striatum development,4.905897437476438e-05,4.0,1.0
+tissue development,4.27447351587713e-05,14.0,1.0
+cellular response to chemical stimulus,4.1704264552967877e-05,16.0,2.0
+endoplasmic reticulum-Golgi intermediate compartment,4.1662867269550956e-05,2.0,1.0
+positive regulation of transferase activity,4.015511389625126e-05,13.0,2.0
+ribonucleoprotein complex binding,3.934329421581599e-05,5.0,1.0
+9+2 motile cilium,3.903334412426056e-05,1.0,3.0
+presynaptic membrane,3.735834508464488e-05,4.0,1.0
+myosin II complex,3.643074826885569e-05,1.0,1.0
+axon ensheathment,3.445477656601223e-05,1.0,1.0
+response to ischemia,3.4181980193240854e-05,1.0,1.0
+regulation of establishment or maintenance of cell polarity,3.377156305977545e-05,1.0,2.0
+cellular lipid metabolic process,3.3557440655293956e-05,11.0,1.0
+thymic T cell selection,3.263490274463006e-05,2.0,1.0
+response to bacterium,3.207828268129888e-05,6.0,1.0
+detection of other organism,3.1138190078740005e-05,2.0,1.0
+mammary gland branching involved in pregnancy,3.064346255914928e-05,1.0,1.0
+gamma-tubulin ring complex,3.0023785668326872e-05,1.0,1.0
+oxygen binding,2.9658627855530024e-05,1.0,1.0
+xenobiotic transmembrane transport,2.84540260156e-05,1.0,1.0
+mitochondrial respirasome,2.7842409110847276e-05,4.0,1.0
+cell adhesion mediated by integrin,2.7692122903218332e-05,4.0,1.0
+node of Ranvier,2.7595898139760595e-05,1.0,1.0
+regulation of cell cycle process,2.6427385242750996e-05,13.0,1.0
+vitamin B6 binding,2.5563939510110418e-05,2.0,1.0
+negative regulation of cellular response to insulin stimulus,2.3898117322542544e-05,1.0,2.0
+p53 binding,2.369854628423e-05,1.0,1.0
+6-phosphofructokinase complex,2.250204611941316e-05,1.0,1.0
+endoplasmic reticulum-plasma membrane contact site,2.2339109192208536e-05,1.0,1.0
+endoplasmic reticulum exit site,1.972439120793361e-05,1.0,1.0
+cell fate commitment,1.8622473141384134e-05,14.0,1.0
+heterocyclic compound binding,1.8540388467095557e-05,2.0,1.0
+secondary metabolite biosynthetic process,1.725106741464e-05,2.0,2.0
+regulation of transport,1.724574557246432e-05,11.0,1.0
+skeletal muscle tissue growth,1.6219767866856574e-05,3.0,1.0
+establishment of cell polarity,1.556565463030668e-05,6.0,1.0
+negative T cell selection,1.4789431178682196e-05,1.0,1.0
+positive regulation of cell motility,1.4763779266041604e-05,1.0,3.0
+peptide antigen binding,1.4454912775800001e-05,1.0,1.0
+regulation of vesicle-mediated transport,1.3625890402345936e-05,10.0,2.0
+contractile fiber,1.3311544109878779e-05,3.0,1.0
+inner mitochondrial membrane protein complex,1.2940993627372641e-05,13.0,2.0
+positive regulation of cytokine production,1.274656146299524e-05,31.0,2.0
+central region of growth cone,1.2040936644770001e-05,1.0,1.0
+positive regulation of cellular response to insulin stimulus,1.1685800488691458e-05,1.0,2.0
+tube development,1.159263941571746e-05,15.0,2.0
+organic acid transmembrane transporter activity,1.1177089475357572e-05,2.0,1.0
+regulation of actin filament-based process,1.0367121017163427e-05,1.0,2.0
+regulation of blastocyst development,9.906282517046507e-06,1.0,1.0
+organophosphate metabolic process,9.81884830332364e-06,13.0,1.0
+response to mechanical stimulus,9.800776812209905e-06,5.0,2.0
+germ cell development,9.333699395394953e-06,3.0,2.0
+negative regulation of response to wounding,9.285851775788833e-06,3.0,1.0
+neuronal cell body membrane,8.536060761930144e-06,1.0,1.0
+biological process involved in interaction with symbiont,8.272153149264946e-06,3.0,1.0
+serotonin receptor signaling pathway,8.16003230365692e-06,2.0,1.0
+defense response to other organism,7.747681100106513e-06,8.0,1.0
+neuron projection membrane,7.711719442042607e-06,2.0,1.0
+microfibril binding,7.667719385820119e-06,1.0,1.0
+response to cold,7.445219601483695e-06,2.0,1.0
+positive regulation of defense response,7.2550411459980535e-06,6.0,1.0
+lipid export from cell,7.0302693946462785e-06,1.0,1.0
+phosphatidylserine binding,6.948199342180496e-06,1.0,1.0
+chromosome localization,6.099831716493792e-06,1.0,1.0
+organellar ribosome,6.0179428179237345e-06,1.0,1.0
+negative regulation of cellular metabolic process,5.601626332547355e-06,8.0,3.0
+vesicle fusion to plasma membrane,5.375664052070788e-06,1.0,1.0
+retromer complex,5.172946058599344e-06,1.0,2.0
+inner ear development,4.995238065801411e-06,4.0,1.0
+chemotaxis,4.830384230133646e-06,3.0,2.0
+Atg1/ULK1 kinase complex,4.782595070316832e-06,1.0,1.0
+plasma membrane signaling receptor complex,4.598459353583361e-06,23.0,1.0
+positive regulation of response to external stimulus,4.569994067091756e-06,6.0,2.0
+interleukin-2 production,4.4657155168624035e-06,3.0,1.0
+peptide-lysine-N-acetyltransferase activity,4.182541277628513e-06,2.0,1.0
+nuclear matrix,4.1507142665347715e-06,1.0,1.0
+positive regulation of cell population proliferation,4.088227768534743e-06,21.0,2.0
+regeneration,4.003077825423795e-06,2.0,1.0
+sarcoplasm,3.9574086327634956e-06,1.0,1.0
+chromatin,3.9149131122313735e-06,11.0,1.0
+response to fungus,3.83139535333869e-06,4.0,1.0
+positive regulation of cell cycle process,3.6929804155855923e-06,15.0,1.0
+non-membrane-bounded organelle,3.4369451974315663e-06,1.0,1.0
+cilium,3.179114206445497e-06,4.0,1.0
+cellular component assembly involved in morphogenesis,3.015688747369551e-06,3.0,1.0
+regulation of cellular pH,3.002560460369556e-06,1.0,1.0
+response to heat,2.823243985439585e-06,1.0,1.0
+RNA polymerase II transcription regulator complex,2.7875725896928897e-06,25.0,2.0
+positive regulation of immune response,2.7220384226585886e-06,16.0,3.0
+heat shock protein binding,2.697747028495667e-06,3.0,1.0
+"transferase activity, transferring one-carbon groups",2.57775869471435e-06,2.0,1.0
+lymphocyte homeostasis,2.5433853496289637e-06,2.0,1.0
+internode region of axon,2.487422672836944e-06,1.0,1.0
+retina vasculature morphogenesis in camera-type eye,2.46947617345507e-06,1.0,1.0
+ubiquitin-like protein binding,2.331412206555002e-06,2.0,1.0
+Golgi apparatus subcompartment,2.2337033718638342e-06,3.0,1.0
+cardiac septum morphogenesis,2.1467209426404108e-06,3.0,1.0
+adult behavior,2.002342546982301e-06,5.0,1.0
+extrinsic component of organelle membrane,1.946548313792839e-06,6.0,1.0
+nervous system process,1.9301520563394975e-06,9.0,1.0
+epidermal growth factor binding,1.7553336411943846e-06,1.0,1.0
+outflow tract morphogenesis,1.7179327988637587e-06,4.0,1.0
+mitotic cell cycle process,1.712727387744471e-06,27.0,1.0
+negative regulation of response to external stimulus,1.6396062340272108e-06,8.0,2.0
+G-protein alpha-subunit binding,1.6150090527150758e-06,1.0,1.0
+amygdala development,1.6143391320941102e-06,1.0,1.0
+organic anion transmembrane transporter activity,1.5681530708556302e-06,24.0,1.0
+mammary gland formation,1.4059262491951545e-06,2.0,1.0
+complement binding,1.3744313321548057e-06,2.0,1.0
+inflammatory response to antigenic stimulus,1.3419651834576115e-06,4.0,1.0
+lateral plasma membrane,1.2889020136907709e-06,1.0,1.0
+locomotory behavior,1.2728283068191223e-06,5.0,1.0
+beta-catenin binding,1.2721570618529476e-06,1.0,1.0
+reproductive structure development,1.254575120995524e-06,8.0,2.0
+histone modifying activity,1.2444779352177046e-06,15.0,1.0
+female pregnancy,1.204191423814766e-06,1.0,2.0
+ATPase-coupled lipid transmembrane transporter activity,1.183598967192309e-06,3.0,2.0
+face development,1.1608534244223427e-06,1.0,1.0
+dynein intermediate chain binding,1.1564763612064047e-06,1.0,1.0
+circadian regulation of gene expression,1.1282085059139133e-06,1.0,1.0
+signal recognition particle receptor complex,1.0413165703780313e-06,1.0,2.0
+regulation of signal transduction,1.0353408033030554e-06,38.0,3.0
+reactive oxygen species metabolic process,1.030285920152033e-06,4.0,1.0
+response to organic substance,1.0252949580551913e-06,26.0,1.0
+response to oxidative stress,1.024744621352287e-06,5.0,1.0
+glycoprotein Ib-IX-V complex,1.0216489303292202e-06,1.0,1.0
+response to wounding,1.014555873843963e-06,5.0,1.0
+haptoglobin binding,9.834670799584778e-07,1.0,1.0
+protein-phosphatidylethanolamide deconjugating activity,9.197208381340924e-07,1.0,2.0
+response to hypoxia,9.195291930818547e-07,3.0,1.0
+MDM2/MDM4 family protein binding,8.963778409100284e-07,1.0,1.0
+regulation of cell adhesion,8.629950497734643e-07,4.0,2.0
+complement activation,8.378826643977718e-07,6.0,2.0
+regulation of dendritic spine development,8.016447318539878e-07,1.0,1.0
+laminin-3 complex,7.826756610520969e-07,1.0,1.0
+G-protein beta-subunit binding,7.408863010755959e-07,1.0,1.0
+blood vessel development,7.370130018794673e-07,8.0,1.0
+cell-cell adhesion,6.034310596271198e-07,18.0,1.0
+modification-dependent protein binding,5.846414216142795e-07,4.0,1.0
+cellular extravasation,5.433229966707475e-07,7.0,1.0
+hemoglobin binding,5.252783607607912e-07,1.0,1.0
+response to xenobiotic stimulus,5.112151260478236e-07,1.0,1.0
+regulation of cell division,5.08929368891311e-07,4.0,2.0
+endosomal transport,5.053485423333046e-07,4.0,1.0
+SNARE complex,4.823533482371414e-07,4.0,2.0
+cell-cell signaling,4.735277555862832e-07,20.0,2.0
+heart valve formation,4.7265666704475614e-07,4.0,1.0
+fear response,4.6430205234155336e-07,1.0,1.0
+hatching,4.531949786656536e-07,1.0,2.0
+maintenance of protein localization in organelle,4.335625952145071e-07,3.0,1.0
+exogenous protein binding,4.2214706376596913e-07,2.0,1.0
+molybdopterin molybdotransferase activity,4.1688489313342847e-07,1.0,1.0
+phosphorus metabolic process,4.0862071334985696e-07,8.0,1.0
+dynein light chain binding,3.914641290927026e-07,1.0,1.0
+deacetylase activity,3.8539625105113676e-07,10.0,1.0
+opsonin binding,3.6419935849305533e-07,2.0,1.0
+fructose-6-phosphate binding,3.35377798187073e-07,1.0,1.0
+negative regulation of cell differentiation,3.2955576968399e-07,17.0,2.0
+developmental cell growth,3.2542773703327163e-07,4.0,2.0
+axon terminus,3.210136050641715e-07,2.0,3.0
+forebrain development,3.1843476917776894e-07,6.0,1.0
+regulation of leukocyte migration,3.1283214690743e-07,3.0,2.0
+regulation of developmental growth,3.1018497211245635e-07,5.0,3.0
+dense body,3.0961148790962257e-07,1.0,1.0
+organelle envelope,2.9524994443946214e-07,2.0,1.0
+molecular condensate scaffold activity,2.933034666197566e-07,1.0,1.0
+negative regulation of epithelial cell migration,2.729209127264689e-07,2.0,1.0
+localization within membrane,2.6403878146967045e-07,3.0,1.0
+clathrin binding,2.590670555216451e-07,3.0,1.0
+vesicle cargo loading,2.584141801619622e-07,1.0,1.0
+protein-folding chaperone binding,2.5250013444409167e-07,2.0,1.0
+platelet activation,2.430075281929307e-07,4.0,1.0
+lymph vessel development,2.3923809263160857e-07,1.0,1.0
+developmental growth involved in morphogenesis,2.3525300823156112e-07,9.0,2.0
+response to inorganic substance,2.3257287729472372e-07,15.0,1.0
+epithelial cell proliferation,2.2636194848606099e-07,14.0,1.0
+myelin sheath abaxonal region,2.2499840298606045e-07,1.0,1.0
+annulate lamellae,2.2026051860189784e-07,1.0,1.0
+negative regulation of cardiocyte differentiation,2.1507299449301136e-07,2.0,1.0
+ABC-type transporter activity,2.1176977458584766e-07,11.0,1.0
+ooplasm,2.0920049841074817e-07,1.0,1.0
+regulation of cell differentiation,1.9940329812399212e-07,17.0,2.0
+cranial nerve morphogenesis,1.9526269335322332e-07,5.0,1.0
+Ctf18 RFC-like complex,1.9206038736036595e-07,1.0,1.0
+regulation of dendrite development,1.833621249505806e-07,1.0,1.0
+sialic acid binding,1.7401514094753062e-07,1.0,1.0
+protein metabolic process,1.6466928972956842e-07,16.0,1.0
+negative regulation of secretion by cell,1.583239889955985e-07,7.0,1.0
+mitochondrial large ribosomal subunit,1.4369138691104903e-07,1.0,1.0
+negative regulation of protein localization,1.4124602657984626e-07,10.0,1.0
+response to nitrogen compound,1.389674920273913e-07,8.0,1.0
+midbrain morphogenesis,1.3370243862833258e-07,1.0,1.0
+filamentous actin,1.335653530397136e-07,1.0,1.0
+cytoplasmic microtubule,1.3320611874327283e-07,2.0,1.0
+collagen binding,1.2989522841494711e-07,3.0,1.0
+phospholipid binding,1.2688035796753054e-07,8.0,1.0
+synaptic vesicle maturation,1.2283686252510744e-07,1.0,1.0
+Atg12-Atg5-Atg16 complex,1.2030343849090394e-07,1.0,1.0
+regulation of transferase activity,1.1711864292649338e-07,7.0,2.0
+positive regulation of response to wounding,1.1652046266189764e-07,3.0,1.0
+protein lysine deacetylase activity,1.0712924793086003e-07,3.0,1.0
+dynein axonemal particle,1.0422859077149764e-07,1.0,1.0
+protein farnesyltransferase complex,9.674127818200026e-08,1.0,1.0
+vitamin transmembrane transporter activity,9.489269394969241e-08,9.0,1.0
+positive regulation by host of viral genome replication,9.181178560717608e-08,1.0,2.0
+negative regulation of defense response,9.18109935494476e-08,4.0,1.0
+cargo adaptor activity,9.146965152789821e-08,1.0,2.0
+negative regulation of meiotic cell cycle,8.826997543120819e-08,1.0,2.0
+ciliary base,8.778921438406107e-08,1.0,1.0
+central element,8.719557341730514e-08,1.0,1.0
+modulation by host of viral genome replication,8.28588257535207e-08,1.0,1.0
+MAD1 complex,8.26899076140429e-08,1.0,1.0
+diapedesis,8.20398169165844e-08,1.0,1.0
+lipoteichoic acid binding,8.102244122259112e-08,1.0,1.0
+establishment of localization in cell,7.792059125859778e-08,12.0,2.0
+superior temporal gyrus development,7.713025119845135e-08,1.0,1.0
+positive regulation of nitrogen compound metabolic process,7.324190383477271e-08,4.0,2.0
+organic acid transmembrane transport,7.134959267761019e-08,1.0,1.0
+renal inner medulla development,6.684517660902377e-08,1.0,1.0
+monoatomic ion transmembrane transport,6.470797881684374e-08,6.0,1.0
+polysome,6.373622904550532e-08,1.0,1.0
+inner cell mass cell proliferation,6.336962960764975e-08,1.0,1.0
+positive regulation of response to biotic stimulus,6.271363978366929e-08,3.0,2.0
+tube morphogenesis,6.257103037931274e-08,9.0,1.0
+cell redox homeostasis,6.170657693709541e-08,1.0,1.0
+interleukin-12 production,6.167353329038823e-08,3.0,1.0
+cytoplasmic region,5.939530630187245e-08,1.0,1.0
+translation initiation complex,5.854178213210878e-08,1.0,2.0
+spinal cord development,5.4995161412985464e-08,3.0,1.0
+myeloid leukocyte migration,5.486397337257517e-08,6.0,1.0
+basal plasma membrane,5.441097614873586e-08,1.0,1.0
+arrestin family protein binding,5.058945973970065e-08,1.0,1.0
+cell cortex,4.9800421722536456e-08,3.0,2.0
+energy homeostasis,4.671797121247821e-08,1.0,1.0
+inclusion body,4.6619884480292264e-08,5.0,1.0
+laminin-11 complex,4.653973215706356e-08,1.0,1.0
+negative regulation of cell adhesion,4.5869099732251453e-08,5.0,2.0
+cell maturation,4.485610436264785e-08,5.0,1.0
+EMC complex,4.428669997834261e-08,1.0,2.0
+positive regulation of collagen metabolic process,4.1566680849019406e-08,1.0,2.0
+vitamin binding,4.0918441188860436e-08,4.0,1.0
+costamere,3.890599625640789e-08,1.0,1.0
+homeostasis of number of cells,3.880176065130729e-08,5.0,1.0
+viral RNA genome replication,3.864574262008888e-08,2.0,1.0
+L-ascorbic acid binding,3.860506983632637e-08,1.0,1.0
+aster,3.6149115426733474e-08,1.0,1.0
+negative regulation of mammary gland epithelial cell proliferation,3.58405934522654e-08,1.0,1.0
+somatic diversification of immune receptors via germline recombination within a single locus,3.544189164808735e-08,2.0,1.0
+negative regulation of long-term synaptic potentiation,3.528027881249455e-08,1.0,1.0
+negative regulation of small molecule metabolic process,3.446216384529319e-08,9.0,2.0
+mitochondrial small ribosomal subunit,3.401686344962237e-08,1.0,1.0
+proteasome accessory complex,3.366456860086531e-08,1.0,1.0
+ectodermal placode formation,3.301437994727185e-08,4.0,1.0
+cytokinesis,3.2038581832270574e-08,4.0,2.0
+regulation of immune response,3.20205435026318e-08,8.0,3.0
+endoplasmic reticulum to Golgi vesicle-mediated transport,3.17278963346357e-08,3.0,1.0
+phosphatidylinositol 3-kinase binding,3.1446450206170844e-08,2.0,1.0
+nuclear periphery,3.128093719946688e-08,1.0,1.0
+negative regulation of cell adhesion molecule production,3.033051241119874e-08,1.0,2.0
+histone deacetylase complex,2.9848750684967637e-08,4.0,3.0
+regulation of gonad development,2.954091659873574e-08,1.0,2.0
+GTPase activating protein binding,2.8639769184575414e-08,1.0,1.0
+adenohypophysis development,2.778230329087676e-08,3.0,1.0
+cell-substrate adhesion,2.730622277678133e-08,6.0,1.0
+positive regulation of transmembrane transport,2.718681442993224e-08,8.0,3.0
+negative regulation of cell cycle,2.678706944371886e-08,2.0,2.0
+extracellular transport,2.648966608687659e-08,1.0,1.0
+TRAPP complex,2.6286471918268838e-08,3.0,2.0
+cellular senescence,2.61113282634181e-08,5.0,1.0
+cytokine binding,2.549583024353422e-08,18.0,1.0
+regulation of cell cycle,2.5097798767270177e-08,2.0,2.0
+small nuclear ribonucleoprotein complex,2.4796999717612977e-08,3.0,3.0
+positive regulation of cellular metabolic process,2.2784302963488097e-08,10.0,3.0
+Pwp2p-containing subcomplex of 90S preribosome,2.1190071174420243e-08,1.0,1.0
+cytokine production involved in inflammatory response,2.0916560303039798e-08,3.0,2.0
+mitotic spindle pole,2.060942733120549e-08,1.0,1.0
+glycosaminoglycan binding,2.0406576066931987e-08,2.0,1.0
+leukocyte chemotaxis,2.039858864876643e-08,9.0,1.0
+T cell costimulation,2.0175033383692453e-08,2.0,1.0
+copper-dependent protein binding,2.0017909173726463e-08,1.0,1.0
+positive regulation of mitochondrial fission,1.9860812416226893e-08,1.0,1.0
+GDP-dissociation inhibitor binding,1.9760429534560088e-08,1.0,1.0
+Nem1-Spo7 phosphatase complex,1.9392141245997844e-08,1.0,1.0
+positive regulation of protein binding,1.939018835219138e-08,3.0,2.0
+estrous cycle,1.8683630602463167e-08,1.0,1.0
+viral entry into host cell,1.8381773668183505e-08,4.0,1.0
+negative regulation of viral life cycle,1.8247148365502306e-08,2.0,2.0
+catecholamine binding,1.7307221719695452e-08,3.0,1.0
+sphingolipid binding,1.7143362695223215e-08,1.0,1.0
+CBM complex,1.7052125063313856e-08,1.0,1.0
+Atg12 activating enzyme activity,1.5954930617753454e-08,1.0,1.0
+blastocyst development,1.5943329924251523e-08,1.0,1.0
+negative regulation of adenylate cyclase-activating adrenergic receptor signaling pathway involved in heart process,1.585888148584118e-08,1.0,1.0
+regulation of viral life cycle,1.580121619661417e-08,1.0,2.0
+preribosome,1.576297008185658e-08,4.0,1.0
+positive regulation of leukocyte migration,1.54826419684796e-08,6.0,2.0
+amide metabolic process,1.5465236723270914e-08,14.0,1.0
+type 2 immune response,1.536452679496818e-08,4.0,1.0
+sulfur compound transmembrane transporter activity,1.5342753393779276e-08,10.0,1.0
+G-protein beta/gamma-subunit complex binding,1.4443368550651957e-08,1.0,1.0
+multicellular organismal-level chemical homeostasis,1.4044467467474636e-08,3.0,2.0
+vesicle-mediated transport to the plasma membrane,1.385050699485654e-08,3.0,1.0
+extracellular regulation of signal transduction,1.3753999369887453e-08,1.0,1.0
+negative regulation of hydrolase activity,1.3608302478612968e-08,8.0,2.0
+regulation of cell fate commitment,1.3498580753818105e-08,3.0,2.0
+lens development in camera-type eye,1.314275500621535e-08,1.0,1.0
+inorganic ion homeostasis,1.3141904928512928e-08,12.0,1.0
+maternal placenta development,1.2716796215978557e-08,1.0,2.0
+semaphorin receptor complex,1.2225599380990186e-08,1.0,1.0
+SWI/SNF superfamily-type complex,1.183368907589136e-08,8.0,1.0
+anatomical structure maturation,1.1721778776067688e-08,7.0,2.0
+positive regulation of RNA binding,1.1146610006184525e-08,1.0,1.0
+regulation of protein stability,1.1094252962998422e-08,2.0,1.0
+postsynaptic Golgi apparatus,1.0972535929749505e-08,1.0,1.0
+procollagen galactosyltransferase activity,1.0264659619237598e-08,1.0,1.0
+regulation of cellular localization,1.0117204817129858e-08,4.0,3.0
+RNAi effector complex,9.996891703854387e-09,1.0,1.0
+cell communication involved in cardiac conduction,9.890715399072288e-09,6.0,1.0
+regulation of cellular metabolic process,9.872224823849284e-09,11.0,3.0
+tracheoesophageal septum formation,9.721688148023576e-09,1.0,1.0
+protein kinase A binding,9.700317549981366e-09,2.0,1.0
+tissue morphogenesis,9.500974549575236e-09,7.0,1.0
+regulation of hydrolase activity,9.498249354393716e-09,4.0,2.0
+hair follicle development,9.450661557360298e-09,3.0,1.0
+negative regulation of myelination,9.378352888199408e-09,1.0,1.0
+growth factor binding,9.360203709126804e-09,13.0,1.0
+insulin binding,9.346893563217364e-09,1.0,1.0
+lipid tube,9.328781061492848e-09,1.0,1.0
+mitochondrial transcription factor activity,8.6814932344936e-09,1.0,1.0
+importin-alpha family protein binding,8.577287639642808e-09,1.0,1.0
+photoreceptor distal connecting cilium,8.267121527461855e-09,1.0,1.0
+endoplasmic reticulum unfolded protein response,8.030270018941301e-09,4.0,1.0
+mast cell homeostasis,7.64028676609477e-09,1.0,2.0
+positive regulation of response to endoplasmic reticulum stress,7.479519844927242e-09,3.0,2.0
+spliceosomal complex,7.2422905049719084e-09,6.0,2.0
+translation initiation factor binding,7.20191121410952e-09,3.0,1.0
+positive regulation of myelination,6.97192253283607e-09,1.0,1.0
+MutLalpha complex,6.74866997553295e-09,1.0,2.0
+negative regulation of lipoprotein particle clearance,6.742181258778524e-09,2.0,2.0
+adaptive immune response,6.630259177010886e-09,3.0,1.0
+endoplasmic reticulum mannose trimming,6.43365823160968e-09,1.0,1.0
+cell-cell recognition,6.432142461845626e-09,1.0,1.0
+virion attachment to host cell,6.358988284206542e-09,1.0,3.0
+signaling receptor binding,6.250971179438423e-09,48.0,1.0
+lymphocyte activation,6.1572644529255195e-09,9.0,1.0
+craniofacial suture morphogenesis,6.108795820658034e-09,1.0,1.0
+interphase microtubule organizing center,6.091839239738704e-09,1.0,1.0
+negative regulation of respiratory gaseous exchange,6.053959476977373e-09,1.0,2.0
+negative regulation of immune response,6.0333994510918016e-09,10.0,3.0
+positive regulation of cell activation,5.946167394000812e-09,4.0,3.0
+somitogenesis,5.921116814231461e-09,5.0,1.0
+acrosome assembly,5.6982924813878495e-09,1.0,2.0
+negative regulation of response to endoplasmic reticulum stress,5.597871318814164e-09,2.0,2.0
+negative regulation of transmembrane transport,5.455287904079128e-09,6.0,3.0
+immune response-regulating cell surface receptor signaling pathway involved in phagocytosis,5.271598232600681e-09,1.0,1.0
+postsynaptic membrane,5.2067000622760115e-09,5.0,1.0
+regulation of cell population proliferation,4.782843419048281e-09,19.0,2.0
+RQC complex,4.740885224012109e-09,1.0,1.0
+exocytosis,4.737983071439691e-09,7.0,1.0
+collagen biosynthetic process,4.625680941098087e-09,2.0,2.0
+cytoplasmic ubiquitin ligase complex,4.5340067854308935e-09,1.0,1.0
+one-carbon metabolic process,4.4643496330464255e-09,1.0,2.0
+regulation of branching involved in prostate gland morphogenesis,4.414993163341082e-09,1.0,1.0
+hyaloid vascular plexus regression,4.36173506340922e-09,1.0,1.0
+regulation of cellular component organization,4.265693099555594e-09,14.0,1.0
+proteoglycan binding,4.25260667454067e-09,1.0,2.0
+ribosomal subunit,4.170771980886051e-09,2.0,1.0
+glial cell activation,4.0460415075039595e-09,2.0,1.0
+negative regulation of amyloid-beta clearance,3.942802312648725e-09,1.0,2.0
+regulation of cell killing,3.660766839370884e-09,2.0,2.0
+somatic diversification of immunoglobulins,3.612463976595125e-09,3.0,1.0
+retrotransposon silencing,3.3770201810872945e-09,2.0,1.0
+Ragulator complex,3.2212439331511494e-09,1.0,1.0
+BBSome,3.185966044375082e-09,1.0,1.0
+embryonic pattern specification,3.1812035125426794e-09,2.0,1.0
+positive regulation of behavior,3.0931996975002746e-09,2.0,2.0
+negative regulation of response to cytokine stimulus,3.0511793607760446e-09,1.0,1.0
+regulation of immune effector process,3.017132811377185e-09,3.0,2.0
+N-terminal protein acetyltransferase complex,2.874789659241759e-09,3.0,1.0
+positive regulation of DNA binding,2.8628192629813333e-09,2.0,1.0
+positive regulation of nervous system development,2.8485176455312288e-09,2.0,2.0
+negative regulation of pancreatic A cell differentiation,2.8469050300546043e-09,1.0,1.0
+glycolipid binding,2.8288190421355376e-09,4.0,2.0
+ligand-gated ion channel signaling pathway,2.8184995432904882e-09,1.0,1.0
+negative regulation of cytokine production,2.810506183571565e-09,25.0,2.0
+plasma lipoprotein particle assembly,2.712581201681848e-09,3.0,2.0
+negative regulation of blood coagulation,2.6215236980037863e-09,2.0,1.0
+biotin binding,2.586655456623531e-09,1.0,3.0
+synaptic assembly at neuromuscular junction,2.3038253895182544e-09,2.0,1.0
+CCR4-NOT complex,2.0268020449878665e-09,1.0,1.0
+medulla oblongata development,1.9209074960567926e-09,2.0,1.0
+organonitrogen compound metabolic process,1.905906221977546e-09,13.0,2.0
+necroptotic signaling pathway,1.876184126140915e-09,1.0,1.0
+MKS complex,1.833474398744988e-09,1.0,1.0
+cilium or flagellum-dependent cell motility,1.7711279430940515e-09,1.0,1.0
+NAD+-protein ADP-ribosyltransferase activity,1.7459066686471296e-09,11.0,1.0
+regulation of protein binding,1.6770989908950793e-09,1.0,2.0
+tRNA-splicing ligase complex,1.6736593980112295e-09,1.0,2.0
+CCR4-NOT core complex,1.6340061052250262e-09,1.0,1.0
+phospholipid transporter activity,1.6252993037736113e-09,6.0,1.0
+eyelid development in camera-type eye,1.6096330643848143e-09,1.0,1.0
+negative regulation of neurotrophin production,1.5986088145659723e-09,1.0,2.0
+maintenance of sister chromatid cohesion,1.5957236446410544e-09,1.0,1.0
+stem cell proliferation,1.559082466859086e-09,5.0,1.0
+lateral loop,1.5361296674068865e-09,1.0,1.0
+positive regulation of immune effector process,1.519305669793701e-09,11.0,2.0
+intracellular receptor signaling pathway,1.468357202858106e-09,8.0,1.0
+ribonucleoprotein granule,1.4519330568336524e-09,1.0,1.0
+FHF complex,1.4492403319342037e-09,1.0,1.0
+ubiquitin ligase complex scaffold activity,1.436359050189645e-09,1.0,1.0
+enzyme inhibitor activity,1.435432477618138e-09,12.0,2.0
+regulation of viral budding via host ESCRT complex,1.3919441499203414e-09,1.0,1.0
+regulation of cell fate determination,1.3912963189204928e-09,1.0,2.0
+glomerulus development,1.3876182108755716e-09,5.0,1.0
+prostate glandular acinus development,1.318514043224066e-09,2.0,2.0
+development of primary sexual characteristics,1.2897553101551579e-09,3.0,2.0
+heparin binding,1.2664701157301127e-09,1.0,1.0
+positive regulation of adipose tissue development,1.2514038961516421e-09,1.0,2.0
+glial cell proliferation,1.2265423273540753e-09,5.0,1.0
+negative regulation of digestive system process,1.2191052564302271e-09,2.0,1.0
+iron ion sequestering activity,1.2083619467474284e-09,1.0,1.0
+MHC class I peptide loading complex,1.1959149972686058e-09,1.0,2.0
+nucleus localization,1.1704905320019752e-09,2.0,1.0
+M band,1.15482239431723e-09,1.0,1.0
+regulation of microtubule-based process,1.1288111173239625e-09,3.0,2.0
+trabecula formation,1.1231089371604075e-09,3.0,1.0
+actomyosin contractile ring assembly actin filament organization,1.1206507267632232e-09,1.0,1.0
+negative regulation of muscle organ development,1.1119557252553559e-09,1.0,2.0
+cellular oxidant detoxification,1.1091469378174296e-09,2.0,1.0
+regionalization,1.1065255484450354e-09,16.0,1.0
+stereocilium membrane,1.0848947608859188e-09,1.0,1.0
+segment specification,1.0655084919144407e-09,1.0,1.0
+tissue regeneration,1.0574290081823013e-09,5.0,1.0
+negative regulation of epithelial cell proliferation involved in prostate gland development,1.0421608149115565e-09,1.0,4.0
+sperm midpiece,1.0272220402895143e-09,1.0,1.0
+binding of sperm to zona pellucida,1.0265617843051482e-09,1.0,1.0
+positive regulation by virus of viral protein levels in host cell,1.0255046801241743e-09,1.0,1.0
+axonemal dynein complex,1.023797117695004e-09,2.0,1.0
+mitochondria-nucleus signaling pathway,1.0146750139150437e-09,1.0,1.0
+osteoblast proliferation,9.907002987154476e-10,3.0,1.0
+negative regulation of ovulation,9.610704862921528e-10,1.0,2.0
+positive regulation of cardiocyte differentiation,9.587555383873155e-10,3.0,1.0
+chromosome separation,9.251881300351325e-10,3.0,1.0
+positive regulation of acrosome reaction,9.110571291586417e-10,1.0,2.0
+cullin family protein binding,8.735950914246506e-10,1.0,1.0
+Seh1-associated complex,8.669368403323455e-10,1.0,1.0
+cellular response to lipoprotein particle stimulus,8.520238301471929e-10,2.0,1.0
+negative regulation of low-density lipoprotein receptor activity,8.488353051622322e-10,1.0,1.0
+endocardium morphogenesis,8.356340088932462e-10,1.0,1.0
+catenin-TCF7L2 complex,8.148585044484958e-10,2.0,1.0
+exosome (RNase complex),8.055069458047198e-10,1.0,1.0
+dopamine receptor signaling pathway,8.033786481661605e-10,7.0,1.0
+positive regulation of neuron projection regeneration,7.96414051891293e-10,1.0,2.0
+ammonium ion metabolic process,7.761724232109418e-10,3.0,1.0
+negative regulation of cartilage development,7.710430617669272e-10,1.0,2.0
+positive regulation of chemotaxis,7.521783612862536e-10,6.0,1.0
+cerebellar granular layer formation,7.227213083506724e-10,1.0,1.0
+cellular response to external stimulus,7.212925989780765e-10,2.0,1.0
+Noc complex,7.086639205663208e-10,3.0,1.0
+positive regulation of nervous system process,6.985266153239326e-10,2.0,1.0
+erythrocyte homeostasis,6.898677644148263e-10,1.0,1.0
+pons development,6.813729015048459e-10,4.0,1.0
+fatty acid derivative binding,6.771283579123767e-10,1.0,1.0
+calcineurin complex,6.689462168286108e-10,1.0,1.0
+TRAIL binding,6.575355511692049e-10,1.0,1.0
+cerebellar Purkinje cell layer development,6.47852077752483e-10,1.0,1.0
+regulation of ossification,6.343803615436261e-10,1.0,2.0
+signaling receptor activator activity,6.22649569486714e-10,2.0,2.0
+negative regulation of secretion,6.219982528807132e-10,5.0,1.0
+response to antibiotic,6.144385982913399e-10,3.0,1.0
+diacylglycerol binding,6.134288426211655e-10,1.0,1.0
+acyl-CoA binding,5.861151382421431e-10,2.0,2.0
+positive regulation of carbohydrate metabolic process,5.819005180896931e-10,5.0,1.0
+mRNA regulatory element binding translation repressor activity,5.69892638538713e-10,1.0,2.0
+supramolecular polymer,5.665959679835104e-10,1.0,1.0
+regulation of leukocyte activation,5.346438149101648e-10,3.0,2.0
+cortical collecting duct development,5.173254240258125e-10,1.0,1.0
+negative regulation of mesenchymal cell proliferation involved in lung development,5.153611780686179e-10,1.0,2.0
+positive regulation of glomerular filtration,5.107380329021922e-10,1.0,1.0
+negative regulation of viral genome replication,5.071266529769549e-10,1.0,2.0
+ventral spinal cord development,5.06137090583673e-10,2.0,1.0
+stem cell division,5.039764927714152e-10,2.0,1.0
+germinal center formation,4.831495761277587e-10,1.0,1.0
+positive regulation of cellular component organization,4.581179570194243e-10,23.0,1.0
+positive regulation of renal water transport,4.506679144341856e-10,1.0,2.0
+midbrain development,4.475064243915471e-10,3.0,1.0
+chondroitin sulfate binding,4.3690841443871563e-10,1.0,1.0
+positive regulation of lung ciliated cell differentiation,4.3123331622393144e-10,1.0,1.0
+regulation of muscle organ development,4.20333905712185e-10,1.0,1.0
+minus-end-directed microtubule motor activity,4.1585054121507527e-10,1.0,1.0
+multi-pass translocon complex,4.142492967847074e-10,1.0,1.0
+response to extracellular stimulus,4.0879846529283854e-10,1.0,1.0
+formation of primary germ layer,4.033047399056325e-10,3.0,1.0
+positive regulation of fear response,3.8895268159363095e-10,1.0,2.0
+cell development,3.838302757559685e-10,20.0,2.0
+humoral immune response,3.804132594375092e-10,4.0,1.0
+TOR complex,3.733759278999691e-10,2.0,1.0
+tubulin complex,3.6587878178969875e-10,1.0,1.0
+regulation of hair follicle maturation,3.615613957913303e-10,2.0,2.0
+translation preinitiation complex,3.5586201857006286e-10,2.0,2.0
+negative regulation of cellular response to growth factor stimulus,3.558198491798069e-10,7.0,1.0
+steroid binding,3.550451462429531e-10,4.0,2.0
+cellular ketone metabolic process,3.534372205236846e-10,9.0,3.0
+Tapasin-ERp57 complex,3.378297599471437e-10,1.0,2.0
+autophagy,3.34238118737763e-10,8.0,1.0
+leukocyte activation involved in inflammatory response,3.174314232238751e-10,1.0,1.0
+negative regulation of muscle tissue development,3.1345099030585246e-10,2.0,1.0
+negative regulation of cell population proliferation,3.130242288006436e-10,20.0,2.0
+positive regulation of germinal center formation,3.0736638951370925e-10,1.0,1.0
+hair cycle process,3.05458149472612e-10,1.0,1.0
+myotome development,2.9333073271174683e-10,1.0,1.0
+nucleotide-excision repair complex,2.933251986698347e-10,5.0,1.0
+reactive nitrogen species metabolic process,2.749281283213749e-10,2.0,1.0
+photoreceptor activity,2.693622173735903e-10,2.0,1.0
+regulation of synaptic plasticity,2.64220879899292e-10,8.0,1.0
+positive T cell selection,2.6152766664105227e-10,2.0,1.0
+olfactory bulb development,2.6049883631667757e-10,2.0,1.0
+nuclear receptor activity,2.5672593150472484e-10,1.0,1.0
+signaling receptor inhibitor activity,2.539664907168718e-10,3.0,2.0
+neurotransmitter receptor activity,2.5026365417034293e-10,1.0,1.0
+negative regulation of cytoplasmic pattern recognition receptor signaling pathway,2.3828683896471294e-10,6.0,1.0
+endocardial cushion formation,2.2381906436284982e-10,2.0,1.0
+messenger ribonucleoprotein complex,2.2111887198075893e-10,1.0,1.0
+cellular response to abiotic stimulus,2.1852571696168473e-10,6.0,1.0
+negative regulation of carbohydrate metabolic process,2.1279700134292028e-10,6.0,1.0
+delta-catenin binding,2.1177776571865412e-10,1.0,1.0
+negative regulation of ossification,2.1071556781797942e-10,1.0,2.0
+nucleobase binding,1.9451438229340168e-10,1.0,1.0
+regulation of nitrogen compound metabolic process,1.9424183307714445e-10,4.0,2.0
+bone mineralization,1.9384862436833574e-10,4.0,1.0
+FACIT collagen trimer,1.9316755942728463e-10,4.0,1.0
+stress fiber,1.9105343448374482e-10,1.0,1.0
+neural precursor cell proliferation,1.889117959853562e-10,7.0,1.0
+negative regulation of cold-induced thermogenesis,1.882144149328782e-10,1.0,2.0
+histone mRNA stem-loop binding complex,1.8138720568053464e-10,1.0,1.0
+cellular aldehyde metabolic process,1.8042381595034478e-10,10.0,2.0
+diencephalon development,1.80356078010066e-10,2.0,1.0
+positive regulation of apoptotic process involved in development,1.7887435238347266e-10,1.0,1.0
+phosphatidylinositol 3-kinase complex,1.7768671356598501e-10,1.0,2.0
+endonuclease complex,1.774288358636629e-10,2.0,2.0
+checkpoint clamp complex,1.7647170012660941e-10,1.0,1.0
+regulation of vascular permeability,1.7552670622076322e-10,4.0,1.0
+regulation of secretion by cell,1.7492078564657034e-10,6.0,1.0
+musculoskeletal movement,1.7482924739291337e-10,5.0,1.0
+ion channel regulator activity,1.6812827022362548e-10,6.0,1.0
+neural nucleus development,1.6800165830563057e-10,11.0,1.0
+lens morphogenesis in camera-type eye,1.676645218008112e-10,1.0,1.0
+ribonuclease P complex,1.6599651290130176e-10,1.0,1.0
+"general adaptation syndrome, behavioral process",1.6275583976896958e-10,1.0,1.0
+response to salt,1.5538631727753345e-10,23.0,1.0
+apolipoprotein A-I receptor activity,1.539552819543968e-10,1.0,1.0
+RES complex,1.51776659281942e-10,1.0,1.0
+Mis6-Sim4 complex,1.506456907833565e-10,1.0,1.0
+"chromosome, telomeric region",1.4874062931955938e-10,3.0,1.0
+hard palate development,1.4761141647312403e-10,1.0,1.0
+positive regulation of hormone metabolic process,1.4734965161338904e-10,3.0,2.0
+cell morphogenesis,1.457341236528435e-10,11.0,1.0
+positive regulation of intracellular transport,1.4549860766556438e-10,7.0,2.0
+positive regulation of myotome development,1.3904923197048074e-10,1.0,1.0
+cellular biosynthetic process,1.3801323399350835e-10,6.0,2.0
+nuclear pore transmembrane ring,1.34374335429018e-10,1.0,1.0
+neuron cellular homeostasis,1.335850598416849e-10,1.0,1.0
+cerebellum development,1.3190326292224157e-10,1.0,1.0
+organic hydroxy compound transmembrane transporter activity,1.2844409619363245e-10,5.0,1.0
+fibrinogen complex,1.2761788105446414e-10,1.0,1.0
+positive regulation of lipid transport,1.2447548426274229e-10,3.0,2.0
+intermediate filament cytoskeleton organization,1.1450706263116635e-10,4.0,1.0
+cupric ion binding,1.1056271168998836e-10,1.0,1.0
+"catalytic activity, acting on a glycoprotein",1.0936492023323269e-10,13.0,1.0
+protein antigen binding,1.071857851042374e-10,1.0,2.0
+chromatin silencing complex,1.0623710149099786e-10,2.0,1.0
+laminin-10 complex,1.0570476026750918e-10,1.0,1.0
+positive regulation of lipid metabolic process,1.055671225598117e-10,4.0,1.0
+regulation of neuron projection regeneration,1.0427286273025393e-10,1.0,1.0
+transmission of nerve impulse,1.0419062545101422e-10,5.0,1.0
+negative regulation of catabolic process,1.0322160589804087e-10,6.0,2.0
+apoptotic process involved in morphogenesis,9.695764303244317e-11,6.0,1.0
+presynaptic endocytic zone membrane,9.568803971221355e-11,1.0,1.0
+generation of ovulation cycle rhythm,9.328421710559755e-11,1.0,1.0
+response to oxygen-containing compound,9.318388928742958e-11,49.0,1.0
+MHC protein complex binding,9.080395473729557e-11,3.0,1.0
+negative regulation of collagen metabolic process,8.888349206140038e-11,2.0,2.0
+positive regulation of lamellipodium morphogenesis,8.783615991213466e-11,1.0,1.0
+spermatid differentiation,8.76588438412762e-11,1.0,2.0
+cellular organohalogen metabolic process,8.673347848436869e-11,1.0,1.0
+toxin metabolic process,8.564190254293667e-11,1.0,2.0
+cellular ketone body metabolic process,7.909622425613844e-11,2.0,2.0
+negative regulation of respiratory burst involved in inflammatory response,7.838619859475002e-11,1.0,1.0
+DNA demethylation,7.690624785321398e-11,3.0,1.0
+organ induction,7.402045958000279e-11,2.0,1.0
+male sex differentiation,7.312963937177818e-11,3.0,1.0
+ubiquitin ligase complex,7.146709199551143e-11,6.0,1.0
+fibroblast proliferation,7.113265926784163e-11,3.0,1.0
+synaptic vesicle exocytosis,7.023525293895509e-11,8.0,1.0
+glycosyltransferase activity,7.0057030916782e-11,3.0,1.0
+negative regulation of determination of dorsal identity,6.53244366539331e-11,1.0,1.0
+intramanchette transport,6.519837772164071e-11,1.0,3.0
+response to temperature stimulus,6.419009810222322e-11,2.0,1.0
+ubiquitin conjugating enzyme complex,6.318258694431876e-11,3.0,1.0
+cytoplasmic periphery of the nuclear pore complex,6.295509047914156e-11,1.0,1.0
+programmed cell death,6.212370083931494e-11,7.0,1.0
+negative regulation of protein folding,6.022976121342655e-11,2.0,2.0
+sequestering of calcium ion,5.992845073763657e-11,1.0,1.0
+regulation of response to biotic stimulus,5.901526038431739e-11,6.0,2.0
+positive regulation of respiratory burst,5.512396149510487e-11,1.0,2.0
+"catalytic activity, acting on DNA",5.5107281640053015e-11,10.0,1.0
+unfolded protein binding,5.457389794498882e-11,1.0,1.0
+dendrite development,5.398101883576652e-11,3.0,1.0
+muscle hypertrophy in response to stress,5.396610180942213e-11,1.0,2.0
+myoblast proliferation,4.921634600791467e-11,3.0,1.0
+BLOC complex,4.7053825393343716e-11,3.0,1.0
+maintenance of protein location in cell,4.1633414133890397e-11,2.0,1.0
+negative regulation of Wnt signaling pathway involved in dorsal/ventral axis specification,4.102517432498261e-11,1.0,2.0
+exocyst,3.7191211109100784e-11,1.0,1.0
+tissue homeostasis,3.6725749214258106e-11,8.0,1.0
+positive regulation of telomerase RNA localization to Cajal body,3.563132124301207e-11,1.0,1.0
+negative regulation of toll-like receptor 4 signaling pathway,3.532658696290473e-11,1.0,1.0
+flagellated sperm motility,3.469006050499703e-11,1.0,1.0
+microtubule-based movement,3.4574454038308623e-11,5.0,1.0
+histone methyltransferase complex,3.4417927883444476e-11,4.0,2.0
+homomeric SMAD protein complex,3.305530346565857e-11,1.0,2.0
+cytosolic transport,3.3019176251723205e-11,5.0,1.0
+halogenated hydrocarbon metabolic process,3.242210645510065e-11,1.0,1.0
+RNA polymerase complex,3.2253220816794884e-11,1.0,1.0
+positive regulation of response to cytokine stimulus,3.1859855366472387e-11,1.0,1.0
+"oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen",3.0157399087656704e-11,21.0,1.0
+positive regulation of tissue remodeling,2.880171174808403e-11,2.0,2.0
+cell fate specification,2.8437326283150485e-11,10.0,1.0
+cerebellar molecular layer morphogenesis,2.8334244401457762e-11,1.0,1.0
+protein unfolding,2.8264631663591554e-11,1.0,1.0
+positive regulation of cell differentiation,2.817352012498231e-11,19.0,2.0
+positive regulation of viral life cycle,2.7364190020040652e-11,2.0,2.0
+BORC complex,2.5152566994319396e-11,1.0,1.0
+GTPase activator complex,2.506092059432169e-11,1.0,1.0
+chaperone-mediated protein folding,2.5059833568423627e-11,4.0,1.0
+oocyte differentiation,2.4630280687820457e-11,1.0,2.0
+receptor localization to synapse,2.404956645033993e-11,5.0,1.0
+renal system process,2.3729797158060102e-11,8.0,1.0
+interleukin-8 production,2.3594158211239577e-11,3.0,1.0
+response to protozoan,2.337908256478069e-11,1.0,1.0
+RNA localization,2.296290079094965e-11,3.0,1.0
+S100 protein binding,2.2858396380704717e-11,1.0,1.0
+regulation of DNA binding,2.194330081445946e-11,2.0,1.0
+negative regulation of cell division,2.1646498978016805e-11,2.0,2.0
+positive regulation of secretion by cell,2.053668818536904e-11,8.0,1.0
+cellular macromolecule localization,2.032044790205562e-11,2.0,2.0
+integrin complex,2.0077910268668727e-11,19.0,1.0
+thiamine pyrophosphate binding,1.9839577919110042e-11,1.0,2.0
+ceramide binding,1.9595584229397888e-11,3.0,1.0
+positive regulation of mitochondrial fusion,1.9547672577497156e-11,1.0,1.0
+spindle matrix,1.9509225241086036e-11,1.0,1.0
+striated muscle thin filament,1.9257944504133004e-11,1.0,2.0
+vesicle budding from membrane,1.8999275736211923e-11,5.0,1.0
+maintenance of organelle location,1.8862464292887886e-11,4.0,2.0
+protein demethylase activity,1.8349754894426946e-11,1.0,2.0
+cellular response to biotic stimulus,1.8287143922053334e-11,5.0,2.0
+ATR-ATRIP complex,1.651314334639472e-11,1.0,1.0
+response to osmotic stress,1.6481629651550385e-11,5.0,2.0
+positive regulation of small molecule metabolic process,1.647461747025083e-11,6.0,2.0
+export across plasma membrane,1.6241883815056718e-11,7.0,2.0
+regulation of tissue remodeling,1.6080452638921886e-11,3.0,2.0
+signal transduction in absence of ligand,1.54427165344707e-11,2.0,1.0
+interleukin-4 production,1.4235467463328248e-11,3.0,1.0
+negative regulation of post-transcriptional gene silencing by regulatory ncRNA,1.3197703207380428e-11,1.0,2.0
+cardiac chamber morphogenesis,1.2946220877246892e-11,5.0,1.0
+small molecule biosynthetic process,1.2783235440898236e-11,5.0,2.0
+cell fate determination,1.2416200693364712e-11,10.0,1.0
+survivin complex,1.221444212600746e-11,1.0,1.0
+olefinic compound metabolic process,1.1841478818869084e-11,5.0,1.0
+signal recognition particle,1.1362137028466047e-11,1.0,2.0
+negative regulation of adipose tissue development,1.1325921858219976e-11,1.0,2.0
+fungiform papilla formation,1.1244135834918788e-11,1.0,1.0
+low-density lipoprotein particle receptor activity,1.0866941229401707e-11,1.0,1.0
+positive regulation of cell communication,1.0820073176920263e-11,3.0,2.0
+extracellular matrix constituent conferring elasticity,1.0339885733822163e-11,1.0,2.0
+feeding behavior,9.886516932777444e-12,8.0,1.0
+neurotransmitter secretion,9.801328457472422e-12,10.0,1.0
+CHOP-ATF3 complex,9.719477696002695e-12,1.0,2.0
+DNA replication preinitiation complex assembly,9.413533431431966e-12,1.0,1.0
+collagen catabolic process,9.367615580072011e-12,2.0,2.0
+positive regulation of catabolic process,9.352350491820769e-12,3.0,2.0
+positive regulation of Wnt protein secretion,9.239083837187563e-12,1.0,1.0
+haptoglobin-hemoglobin complex,9.061402492717923e-12,1.0,1.0
+roof of mouth development,8.661883470551004e-12,2.0,1.0
+"transferase activity, transferring sulphur-containing groups",8.632969477485961e-12,2.0,1.0
+calpain complex,8.611911713390653e-12,1.0,1.0
+organ or tissue specific immune response,8.526979381247138e-12,3.0,1.0
+perisynaptic space,8.454856345060576e-12,1.0,1.0
+detection of external stimulus,8.398061079756152e-12,4.0,2.0
+translation elongation factor binding,8.108701455174603e-12,1.0,1.0
+heteromeric SMAD protein complex,8.103518117832117e-12,1.0,1.0
+mitochondrial processing peptidase complex,8.062637392750348e-12,1.0,2.0
+regulation of cardiac muscle cell membrane repolarization,8.033665669209536e-12,3.0,1.0
+recognition of apoptotic cell,7.97733386956218e-12,1.0,1.0
+type I interferon production,7.950714444462662e-12,3.0,1.0
+regulation of cellular component biogenesis,7.931496528916499e-12,9.0,1.0
+palmitoyl-(protein) hydrolase activity,7.81330804243115e-12,1.0,1.0
+synaptic vesicle cycle,7.652737612511825e-12,5.0,1.0
+structural constituent of muscle,7.569694816864758e-12,1.0,1.0
+myelin sheath adaxonal region,7.52596782098409e-12,1.0,1.0
+dorsal spinal cord development,7.485214091666102e-12,1.0,1.0
+poly-ADP-D-ribose binding,7.1417972628611925e-12,1.0,1.0
+muscle atrophy,7.102755563887467e-12,2.0,1.0
+positive regulation of cell adhesion,7.093893777083318e-12,3.0,2.0
+synaptic vesicle priming,6.850177919177819e-12,2.0,1.0
+lung alveolus development,6.6771778761249705e-12,1.0,1.0
+lymph vessel morphogenesis,6.274370052613245e-12,1.0,1.0
+appendage development,6.175597145047853e-12,1.0,2.0
+positive regulation of tolerance induction,6.06350468764035e-12,4.0,3.0
+positive regulation of receptor localization to synapse,6.033363146605015e-12,1.0,1.0
+regulation of hormone metabolic process,5.945174071315101e-12,2.0,2.0
+negative regulation of biomineral tissue development,5.896381000420208e-12,2.0,1.0
+ribosomal subunit export from nucleus,5.641747324646162e-12,2.0,1.0
+L-DOPA binding,5.501552038145114e-12,1.0,2.0
+negative regulation of nervous system development,5.293024619416168e-12,2.0,2.0
+sphingolipid mediated signaling pathway,4.936864093859515e-12,1.0,1.0
+radial spoke head 3,4.818161829658341e-12,1.0,1.0
+DNA topoisomerase activity,4.417922190613545e-12,1.0,1.0
+beta-catenin destruction complex,4.317429852645065e-12,1.0,2.0
+single stranded viral RNA replication via double stranded DNA intermediate,4.284058534777029e-12,2.0,1.0
+regulation of collagen metabolic process,4.196000587525158e-12,1.0,2.0
+immune receptor activity,4.163789376982173e-12,5.0,1.0
+granulocyte colony-stimulating factor production,3.891256024557301e-12,2.0,1.0
+G0 to G1 transition,3.844242637747005e-12,3.0,1.0
+positive regulation of NF-kappaB transcription factor activity,3.4561216363398026e-12,1.0,1.0
+response to fluid shear stress,3.400736161897187e-12,2.0,1.0
+H zone,3.3189102841859253e-12,1.0,1.0
+receptor ligand activity,3.259743905006239e-12,8.0,2.0
+membrane curvature sensor activity,3.25063919326398e-12,1.0,1.0
+compact myelin,3.2223923736537903e-12,1.0,1.0
+glycine cleavage complex,3.2160300960218797e-12,1.0,1.0
+negative regulation of neuronal action potential,3.1906407364787242e-12,1.0,1.0
+box H/ACA telomerase RNP complex,3.0374694980056535e-12,1.0,1.0
+syncytium formation by plasma membrane fusion,2.9123167932898273e-12,3.0,2.0
+response to growth factor,2.8205847506834725e-12,7.0,1.0
+cellular modified amino acid metabolic process,2.8184768888945867e-12,9.0,1.0
+translational initiation,2.7499063859873273e-12,7.0,1.0
+regulation of telomerase RNA localization to Cajal body,2.7149594390583025e-12,1.0,1.0
+negative regulation of ribosome biogenesis,2.6209822703163742e-12,1.0,1.0
+regulation of heart rate,2.6016908730188492e-12,4.0,1.0
+negative regulation of cellular component organization,2.5734309626856807e-12,12.0,1.0
+peptidyl-proline dioxygenase activity,2.5332891806898228e-12,2.0,1.0
+adenylate cyclase activity,2.4182413515427298e-12,3.0,1.0
+secretion by cell,2.354708159343441e-12,7.0,1.0
+regulation of muscle tissue development,2.3295662550510076e-12,2.0,1.0
+RNA polymerase III general transcription initiation factor activity,2.3069098694672743e-12,1.0,1.0
+multi-eIF complex,2.2731475235170074e-12,1.0,2.0
+hedgehog family protein binding,2.270573083747984e-12,1.0,1.0
+dynein complex binding,2.227205096199075e-12,1.0,1.0
+profilin binding,2.173133496875107e-12,1.0,1.0
+actin filament-based movement,2.143423067094676e-12,4.0,1.0
+vesicle-mediated intercellular transport,2.095295489377429e-12,1.0,2.0
+heart valve morphogenesis,2.0707938675922233e-12,5.0,1.0
+female sex differentiation,2.058787369292969e-12,2.0,1.0
+Sertoli cell differentiation,2.032667611870841e-12,1.0,1.0
+negative regulation of biosynthetic process,1.935520155738769e-12,3.0,2.0
+protein-fructosamine 3-kinase activity,1.9298859933815907e-12,1.0,1.0
+mismatch repair complex binding,1.9070424600602127e-12,4.0,1.0
+muramyl dipeptide binding,1.8978385396833257e-12,1.0,1.0
+actin cytoskeleton organization,1.8817772380960366e-12,8.0,1.0
+positive regulation of biosynthetic process,1.844587097260475e-12,4.0,2.0
+SREBP-SCAP-Insig complex,1.7861237636576144e-12,1.0,2.0
+sperm flagellum assembly,1.7759179944311184e-12,1.0,2.0
+regulation of postsynaptic membrane neurotransmitter receptor levels,1.7618216638724473e-12,5.0,1.0
+regulation of small molecule metabolic process,1.7267309584107912e-12,6.0,2.0
+positive regulation of cellular component biogenesis,1.6744352030679353e-12,12.0,1.0
+methylosome,1.629760324455251e-12,1.0,1.0
+blood vessel remodeling,1.5706084471117222e-12,2.0,1.0
+very-low-density lipoprotein particle clearance,1.533369821604772e-12,1.0,1.0
+tyrosine binding,1.5321154620012876e-12,1.0,1.0
+box H/ACA scaRNP complex,1.4407735099611268e-12,1.0,2.0
+morphogenesis of a branching epithelium,1.3306179872328187e-12,6.0,1.0
+dendritic shaft,1.3217853069572492e-12,1.0,1.0
+response to toxic substance,1.2515865661017635e-12,4.0,1.0
+salt transmembrane transporter activity,1.230425396281219e-12,33.0,1.0
+"transferase activity, transferring alkyl or aryl (other than methyl) groups",1.2261231613527704e-12,16.0,1.0
+mRNA cap methyltransferase complex,1.1851226537578912e-12,1.0,1.0
+nuclear origin of replication recognition complex,1.1802315325621851e-12,1.0,2.0
+"transferase activity, transferring nitrogenous groups",1.1672036163059248e-12,1.0,1.0
+nephron morphogenesis,1.1134457682943374e-12,4.0,1.0
+tumor necrosis factor superfamily cytokine production,1.1043852635685877e-12,1.0,1.0
+heme metabolic process,1.0933138939721442e-12,3.0,1.0
+ribonuclease H2 complex,1.0698171078278195e-12,1.0,2.0
+chitin binding,1.054973524849127e-12,1.0,1.0
+cell activation involved in immune response,1.0226619179154708e-12,1.0,3.0
+negative regulation of retrograde trans-synaptic signaling by neuropeptide,9.569710062128725e-13,1.0,1.0
+xenobiotic transmembrane transporter activity,9.073579854609083e-13,2.0,1.0
+t-UTP complex,8.872878805701635e-13,2.0,1.0
+Golgi vesicle transport,8.668243187515833e-13,10.0,1.0
+lateral ventricle development,8.427011154485203e-13,1.0,1.0
+comma-shaped body morphogenesis,8.262588222272176e-13,1.0,1.0
+S-adenosyl-L-methionine binding,8.163671767678458e-13,1.0,1.0
+phosphatase regulator activity,7.372917918902585e-13,3.0,1.0
+endocytosis involved in viral entry into host cell,7.360346070620356e-13,1.0,1.0
+central nervous system morphogenesis,7.304453426375947e-13,1.0,1.0
+peptidase activity,6.963234266338092e-13,11.0,2.0
+regulation protein catabolic process at postsynapse,6.852662297305892e-13,1.0,1.0
+dentinogenesis,6.814769571723738e-13,1.0,1.0
+monosaccharide metabolic process,6.795859987470535e-13,3.0,1.0
+B cell costimulation,6.700566881560034e-13,1.0,1.0
+regulation of cellular response to insulin stimulus,6.675121692221902e-13,1.0,2.0
+centrosomal corona,6.305619059622674e-13,1.0,1.0
+RNA polymerase II CTD heptapeptide repeat modifying activity,6.246660674428285e-13,2.0,1.0
+organic cyclic compound metabolic process,6.175519362006383e-13,10.0,1.0
+floppase activity,6.097914755368814e-13,4.0,1.0
+lipid homeostasis,5.799217734761078e-13,4.0,1.0
+heart growth,5.765091643906642e-13,3.0,1.0
+striated muscle adaptation,5.755176299265979e-13,2.0,1.0
+determination of adult lifespan,5.639586866539951e-13,1.0,1.0
+axis specification,5.526117518122513e-13,6.0,1.0
+negative regulation by host of viral transcription,5.427982564679624e-13,1.0,1.0
+cytoplasmic side of membrane,5.332530807622172e-13,6.0,1.0
+response to radiation,5.201958790225147e-13,2.0,1.0
+vesicle fusion,5.095179475080478e-13,9.0,1.0
+lipid metabolic process,5.092153739210677e-13,4.0,2.0
+amide transmembrane transporter activity,4.968470644582088e-13,14.0,1.0
+intracellular transport of virus,4.901052790437132e-13,3.0,2.0
+positive regulation of mucus secretion,4.896357212974682e-13,1.0,1.0
+pigment granule organization,4.835987665984684e-13,2.0,1.0
+"eukaryotic translation initiation factor 3 complex, eIF3e",4.825371073001387e-13,1.0,1.0
+regulation of production of molecular mediator of immune response,4.792500374141888e-13,2.0,1.0
+nuclear ubiquitin ligase complex,4.778441453096711e-13,4.0,1.0
+positive regulation of macromolecule metabolic process,4.641842609209503e-13,4.0,1.0
+sperm DNA condensation,4.612667693552779e-13,1.0,1.0
+DNA replication factor A complex,4.357039982574288e-13,1.0,1.0
+negative regulation of DNA binding,4.196813988196888e-13,2.0,1.0
+GARP complex,4.173200256171677e-13,1.0,1.0
+biotin-protein ligase activity,4.1472233509556495e-13,4.0,1.0
+post-anal tail morphogenesis,4.0838742057510007e-13,1.0,1.0
+positive regulation of superoxide dismutase activity,3.9884573342783617e-13,1.0,1.0
+response to topologically incorrect protein,3.8968273671152287e-13,3.0,1.0
+negative regulation of hair follicle development,3.8465183808171995e-13,1.0,2.0
+molybdopterin cofactor metabolic process,3.748888443543178e-13,1.0,1.0
+negative regulation of sequestering of calcium ion,3.7141091788480983e-13,1.0,1.0
+positive regulation of oocyte development,3.6593588533318085e-13,1.0,1.0
+cell proliferation involved in kidney development,3.5406461663302923e-13,3.0,1.0
+viral budding via host ESCRT complex,3.5084685340488216e-13,1.0,1.0
+postsynaptic endosome,3.5077991428466973e-13,2.0,1.0
+negative regulation of dense core granule biogenesis,3.4719881187801026e-13,1.0,1.0
+interleukin-1 production,3.47049982668132e-13,3.0,1.0
+9+0 motile cilium,3.4678304151224885e-13,1.0,1.0
+immunological synapse,3.409550194810973e-13,1.0,1.0
+mammary gland branching involved in thelarche,3.3413290110215265e-13,1.0,1.0
+transcription export complex 2,3.292689654475349e-13,1.0,1.0
+positive regulation of ferrous iron binding,3.225837268953555e-13,1.0,1.0
+nuclear aryl hydrocarbon receptor complex,3.20228276341332e-13,1.0,1.0
+manchette assembly,3.1206291016820133e-13,1.0,1.0
+osteoblast differentiation,3.1167045780056685e-13,6.0,1.0
+dioxygenase activity,3.0810692498738956e-13,2.0,1.0
+retina morphogenesis in camera-type eye,3.048651374534606e-13,4.0,1.0
+negative regulation of monoatomic ion transport,3.0310760413720385e-13,5.0,1.0
+epithelial cell differentiation involved in prostate gland development,2.985714384255491e-13,2.0,1.0
+female meiosis chromosome segregation,2.728329489933281e-13,1.0,1.0
+regulation of epithelial cell migration,2.713558823012788e-13,2.0,1.0
+visual behavior,2.591506452491744e-13,2.0,1.0
+positive regulation of hormone secretion,2.550223360495793e-13,2.0,1.0
+neurotransmitter receptor transport,2.5072151812165397e-13,4.0,1.0
+regulation of cytokine production,2.3818491294272137e-13,17.0,2.0
+cartilage condensation,2.3581144920871613e-13,1.0,1.0
+guanyl-nucleotide exchange factor complex,2.2927100113090596e-13,1.0,1.0
+muscle cell cellular homeostasis,2.1878502184035883e-13,1.0,1.0
+hair follicle morphogenesis,2.0657132224379785e-13,1.0,1.0
+anchoring collagen complex,2.0502401923204116e-13,3.0,1.0
+negative regulation of gonad development,2.0493381403779828e-13,2.0,3.0
+protein sequestering activity,2.0416534198121367e-13,1.0,1.0
+transport,2.0101493293307456e-13,16.0,1.0
+forebrain-midbrain boundary formation,2.002751881028737e-13,1.0,1.0
+retromer complex binding,1.959326671953211e-13,1.0,1.0
+BRCA1-B complex,1.952092590257516e-13,1.0,1.0
+chromatin-protein adaptor activity,1.9037749432346382e-13,1.0,1.0
+protein refolding,1.900574182691704e-13,1.0,1.0
+multivesicular body sorting pathway,1.7501087521283556e-13,3.0,1.0
+genitalia morphogenesis,1.7463521291579906e-13,4.0,1.0
+regulation of neurotransmitter receptor activity,1.6369959096951582e-13,4.0,1.0
+extrinsic component of plasma membrane,1.511525142668059e-13,3.0,1.0
+positive regulation of cartilage development,1.4480150918429585e-13,1.0,2.0
+chaperone-mediated autophagy,1.4422039142232637e-13,4.0,1.0
+BRCA1-C complex,1.397138493844311e-13,1.0,1.0
+lens induction in camera-type eye,1.3817784109841266e-13,1.0,1.0
+negative regulation of muscle adaptation,1.346878192112442e-13,2.0,3.0
+organic substance biosynthetic process,1.2730060049020222e-13,8.0,2.0
+very-low-density lipoprotein particle receptor activity,1.1240875954955657e-13,1.0,1.0
+T cell tolerance induction,1.1020745634368165e-13,3.0,1.0
+serotonin binding,1.0792661066218327e-13,1.0,2.0
+1-alkyl-2-acetylglycerophosphocholine esterase complex,1.012441292057704e-13,1.0,1.0
+ciliary pocket membrane,1.0081238062439755e-13,1.0,1.0
+regulation of response to cytokine stimulus,9.925801744475337e-14,2.0,1.0
+"retromer, cargo-selective complex",9.26359445054186e-14,1.0,1.0
+hydrocarbon metabolic process,8.868049447632949e-14,2.0,1.0
+condensin complex,8.771400868890546e-14,1.0,1.0
+face morphogenesis,8.595714553487781e-14,1.0,1.0
+mRNA cap binding complex binding,8.335629091773568e-14,1.0,1.0
+myelin sheath,8.140628870945529e-14,1.0,1.0
+response to hormone,8.002906757077978e-14,9.0,1.0
+connective tissue replacement,7.953178115596198e-14,3.0,1.0
+oviduct epithelium development,7.889013764583367e-14,1.0,1.0
+mammary gland alveolus development,7.860948953960094e-14,1.0,1.0
+thiamine binding,7.82706714526286e-14,1.0,2.0
+low-density lipoprotein particle clearance,7.752964863766068e-14,3.0,1.0
+positive regulation of muscle adaptation,7.712913646884876e-14,1.0,3.0
+laminin-5 complex,7.597226406672697e-14,1.0,1.0
+regulation of retina development in camera-type eye,7.422885260937144e-14,1.0,1.0
+translation activator activity,7.390729201978727e-14,1.0,1.0
+thalamus development,7.372854180888776e-14,1.0,1.0
+cytoplasmic cyclin-dependent protein kinase holoenzyme complex,7.324370514754807e-14,1.0,1.0
+positive regulation of artery morphogenesis,7.172549616931746e-14,1.0,1.0
+macrophage homeostasis,7.079306572227361e-14,1.0,2.0
+"hydrolase activity, acting on glycosyl bonds",7.048175348358865e-14,2.0,1.0
+regulation of protein folding,6.984387962041089e-14,2.0,2.0
+Arp2/3 complex binding,6.384310430297563e-14,1.0,1.0
+"chromosome, centromeric region",6.130213640079166e-14,2.0,1.0
+DNA helicase activity,5.758433047006208e-14,9.0,2.0
+extraembryonic membrane development,5.754657235419099e-14,2.0,1.0
+single fertilization,5.377414965891245e-14,1.0,1.0
+nucleosome,5.3145037907440466e-14,2.0,1.0
+establishment or maintenance of cytoskeleton polarity,5.2644107514202026e-14,2.0,1.0
+translation initiation ternary complex,5.098981760277689e-14,1.0,2.0
+positive regulation of anterior head development,5.098212289728216e-14,1.0,1.0
+sulfur compound metabolic process,5.007123406676867e-14,16.0,1.0
+granular component,4.9082661919299925e-14,1.0,1.0
+catalytic step 1 spliceosome,4.6258616363506935e-14,1.0,2.0
+vacuole,4.536419066681277e-14,7.0,1.0
+COP9 signalosome,4.5049657565170926e-14,1.0,1.0
+hair follicle cell proliferation,4.497791833414558e-14,1.0,1.0
+protein complex involved in cell-matrix adhesion,4.4830690291787594e-14,3.0,1.0
+cysteine-type endopeptidase regulator activity involved in apoptotic process,4.460253902370561e-14,2.0,1.0
+apical plasma membrane,4.338309899352117e-14,4.0,1.0
+beta selection,4.280781993592879e-14,1.0,1.0
+oxidised low-density lipoprotein particle receptor activity,4.2640891608332977e-14,1.0,1.0
+nail development,4.239852202033305e-14,1.0,1.0
+negative regulation of protein transport,4.2176170233869596e-14,2.0,1.0
+lipid storage,4.020967486785384e-14,4.0,1.0
+heart valve development,3.986087974553555e-14,2.0,1.0
+cellular metabolic compound salvage,3.9752025086998284e-14,4.0,1.0
+histone deacetylase regulator activity,3.8711116084136554e-14,1.0,1.0
+establishment of organelle localization,3.8148585897844825e-14,9.0,2.0
+negative regulation of creatine transmembrane transporter activity,3.783588526797279e-14,1.0,1.0
+negative regulation of transferase activity,3.683908846375587e-14,9.0,2.0
+transforming growth factor beta production,3.588230754234976e-14,3.0,1.0
+THO complex,3.4708573292745975e-14,1.0,1.0
+pyrimidine-containing compound transmembrane transport,3.4667025046991956e-14,4.0,1.0
+I band,3.424950318786093e-14,1.0,1.0
+protein disulfide isomerase activity,3.3856447291612685e-14,1.0,1.0
+Leydig cell differentiation,3.1590233353855704e-14,1.0,1.0
+transcription regulator inhibitor activity,3.1076455735063854e-14,1.0,1.0
+cytoplasmic sequestering of transcription factor,2.980852179988484e-14,1.0,1.0
+cleavage body,2.933562354312595e-14,1.0,1.0
+mitotic spindle midzone,2.919949693954083e-14,1.0,1.0
+mediator complex,2.7885099906365505e-14,1.0,1.0
+Rad51B-Rad51C-Rad51D-XRCC2 complex,2.7422521361987228e-14,1.0,2.0
+axonogenesis involved in innervation,2.7001181217320376e-14,1.0,1.0
+ciliary body morphogenesis,2.6423954199151764e-14,1.0,1.0
+telencephalon development,2.5178809560217258e-14,3.0,1.0
+lamin filament,2.477047647223364e-14,1.0,1.0
+male anatomical structure morphogenesis,2.4355417484733028e-14,1.0,2.0
+positive regulation of lyase activity,2.4042217304283053e-14,4.0,2.0
+kinase regulator activity,2.391675945125478e-14,5.0,1.0
+dynein heavy chain binding,2.388419165341839e-14,1.0,1.0
+nucleoside binding,2.336416124081999e-14,2.0,2.0
+ovarian follicle development,2.294998897206739e-14,1.0,2.0
+positive regulation of ATPase-coupled calcium transmembrane transporter activity,2.207449807841229e-14,1.0,1.0
+TFIID-class transcription factor complex binding,2.1645343986270507e-14,1.0,1.0
+atrioventricular canal morphogenesis,2.1624793637852842e-14,1.0,1.0
+regulation of epithelial cell proliferation involved in prostate gland development,2.1325575805779227e-14,1.0,2.0
+BRISC complex,2.0925326194601532e-14,1.0,1.0
+positive regulation of morphogenesis of an epithelium,2.0497931701120026e-14,4.0,1.0
+chemokine production,2.031887041183899e-14,3.0,1.0
+basolateral part of cell,1.981365827653332e-14,1.0,1.0
+fat cell proliferation,1.9503376300890586e-14,4.0,1.0
+negative regulation of cell cycle process,1.78792979341169e-14,13.0,1.0
+dystrophin-associated glycoprotein complex,1.7865814541838932e-14,2.0,1.0
+cyclin binding,1.717819634385519e-14,1.0,1.0
+asymmetric cell division,1.707988343287788e-14,4.0,1.0
+intramolecular transferase activity,1.6917980090927506e-14,3.0,1.0
+anagen,1.675231506945504e-14,3.0,1.0
+activation of meiosis involved in egg activation,1.6523556248971427e-14,1.0,1.0
+"RNA polymerase II, holoenzyme",1.6491149520566922e-14,8.0,1.0
+negative regulation of keratinocyte differentiation,1.5681073695430477e-14,1.0,1.0
+methionine adenosyltransferase complex,1.448059584376898e-14,1.0,1.0
+regulation of neuronal action potential,1.3835966092222052e-14,1.0,1.0
+cytoplasmic microtubule bundle,1.2866479054928851e-14,1.0,2.0
+killing of cells of another organism,1.250947016095093e-14,2.0,1.0
+myeloid leukocyte activation,1.2320255288905572e-14,4.0,1.0
+endoplasmic reticulum-endosome membrane contact site,1.2274454080417352e-14,1.0,1.0
+BRCA1-A complex,1.2107611754809976e-14,1.0,1.0
+cellular component disassembly involved in execution phase of apoptosis,1.1787265372474098e-14,1.0,1.0
+hindbrain development,1.1781190829303521e-14,2.0,1.0
+regulation of transmembrane transporter activity,1.1109332995904248e-14,2.0,2.0
+nucleobase-containing small molecule metabolic process,1.0917182021532135e-14,5.0,1.0
+regulation of blood pressure,1.0382657322297813e-14,4.0,1.0
+cell volume homeostasis,1.0361863753915137e-14,3.0,1.0
+negative regulation of lipid metabolic process,9.681309200130737e-15,7.0,1.0
+microtubule cytoskeleton organization,9.645400644433188e-15,11.0,1.0
+immunoglobulin production,9.227478409791807e-15,4.0,1.0
+extracellular matrix protein binding,8.904357439640368e-15,1.0,1.0
+ankyrin-1 complex,8.885806102845136e-15,1.0,1.0
+negative regulation of endocytosis,8.753069154776892e-15,4.0,1.0
+attachment of spindle microtubules to kinetochore,8.59983815878096e-15,4.0,1.0
+positive regulation of multicellular organism growth,8.314539922235963e-15,1.0,2.0
+hematopoietic or lymphoid organ development,7.974712909165955e-15,4.0,1.0
+complement-dependent cytotoxicity,7.974489938634079e-15,1.0,1.0
+quaternary ammonium group binding,7.952896018544947e-15,1.0,1.0
+response to tumor cell,7.908253773019938e-15,4.0,1.0
+post-embryonic camera-type eye development,7.686247470786528e-15,1.0,1.0
+cis-trans isomerase activity,7.515760673638605e-15,2.0,1.0
+apolipoprotein binding,7.338975301877557e-15,1.0,1.0
+electron transfer activity,7.126948669631083e-15,4.0,1.0
+appendage morphogenesis,7.047047346328627e-15,1.0,1.0
+regulation of transmembrane transport,6.94991714463288e-15,2.0,2.0
+phosphatase complex,6.615103129403735e-15,1.0,1.0
+ATP-dependent FeS chaperone activity,6.520561648874891e-15,1.0,1.0
+detection of abiotic stimulus,6.084066239772874e-15,3.0,2.0
+regulation of circadian sleep/wake cycle,6.016448510228874e-15,2.0,1.0
+chromosome organization involved in meiotic cell cycle,5.925840550376391e-15,3.0,1.0
+fibrillar collagen trimer,5.619662020247983e-15,4.0,1.0
+lipopolysaccharide binding,5.601433743395956e-15,1.0,2.0
+clathrin-coated pit,5.467600504963106e-15,1.0,1.0
+transcription coactivator activity,5.36744858193477e-15,1.0,1.0
+lamin binding,5.349563673180814e-15,1.0,1.0
+carbohydrate derivative transmembrane transporter activity,5.31194224131801e-15,8.0,1.0
+embryo implantation,4.9818909498289134e-15,1.0,1.0
+polyol transmembrane transport,4.96676640905636e-15,4.0,1.0
+macrolide binding,4.461329431368738e-15,1.0,1.0
+fusion of sperm to egg plasma membrane involved in single fertilization,3.673737376882385e-15,1.0,1.0
+Fc-gamma receptor I complex binding,3.5297047148625434e-15,1.0,1.0
+pancreatic juice secretion,3.4325313440162924e-15,2.0,1.0
+somatic diversification of immune receptors via somatic mutation,3.317874511191867e-15,1.0,1.0
+ferrochelatase activity,3.223744886473938e-15,1.0,1.0
+inorganic molecular entity transmembrane transporter activity,3.1542526036014583e-15,6.0,1.0
+network-forming collagen trimer,3.1338769079190166e-15,1.0,1.0
+bone remodeling,2.8489661840356997e-15,3.0,1.0
+platelet-derived growth factor complex,2.7506616304136583e-15,1.0,1.0
+positive regulation of cell killing,2.736816920049308e-15,2.0,2.0
+uropod,2.60147591951972e-15,1.0,1.0
+urate metabolic process,2.5592449555072427e-15,1.0,1.0
+exploration behavior,2.387392487065802e-15,1.0,1.0
+serine hydrolase activity,2.27800469240204e-15,1.0,1.0
+TFIIF-class transcription factor complex binding,2.1201597496910298e-15,1.0,1.0
+chromosome segregation,2.0112590273908008e-15,4.0,1.0
+eukaryotic translation initiation factor 2B complex,1.7566252016719353e-15,1.0,1.0
+nuclear replisome,1.6681700161520233e-15,1.0,1.0
+mediator complex binding,1.6673208249698283e-15,1.0,1.0
+negative regulation of adiponectin secretion,1.6592612530335623e-15,1.0,1.0
+regulation of chemotaxis,1.4100831783748172e-15,3.0,1.0
+centrosome cycle,1.370610377611983e-15,2.0,1.0
+NLRP3 inflammasome complex,1.3397436328638634e-15,1.0,1.0
+meiosis I cell cycle process,1.2758647859161863e-15,8.0,1.0
+pattern recognition receptor activity,1.2452131236087771e-15,3.0,1.0
+positive regulation of gonad development,1.1917036846319597e-15,1.0,3.0
+skeletal muscle satellite cell activation,1.1547596533477607e-15,1.0,1.0
+positive regulation of production of molecular mediator of immune response,1.1323005098211001e-15,4.0,1.0
+transcription elongation factor complex,1.0794604367447875e-15,6.0,2.0
+centrosome separation,1.0760475202757868e-15,1.0,1.0
+mesaxon,1.0717322634154306e-15,1.0,1.0
+nuclear pore nuclear basket,1.0522229520331535e-15,1.0,1.0
+nerve growth factor production,1.0257475940924437e-15,1.0,1.0
+structural constituent of myelin sheath,1.0110214923596269e-15,1.0,1.0
+serotonin secretion by platelet,1.0072609765541778e-15,1.0,1.0
+regulation of cellular response to growth factor stimulus,9.774362234599657e-16,4.0,1.0
+response to hydrostatic pressure,9.453888866124e-16,1.0,1.0
+box H/ACA snoRNP complex,8.766645472552427e-16,1.0,2.0
+mitochondrial iron-sulfur cluster assembly complex,8.763540474944715e-16,1.0,1.0
+positive regulation of cyclase activity,8.188191045769317e-16,2.0,2.0
+centriole elongation,8.083067335624353e-16,2.0,1.0
+cell communication by chemical coupling,7.74722995958419e-16,1.0,1.0
+regulation of lipid localization,7.5718562789660355e-16,1.0,1.0
+positive regulation of DNA topoisomerase (ATP-hydrolyzing) activity,7.555371357604214e-16,1.0,1.0
+regulation of the force of heart contraction,7.029165001373414e-16,4.0,1.0
+histamine binding,6.973021242742901e-16,1.0,1.0
+amyloid-beta complex,6.597648738369325e-16,1.0,1.0
+cellular detoxification of nitrogen compound,4.911827255422281e-16,1.0,2.0
+digestive system process,4.395302679220229e-16,5.0,2.0
+MutSalpha complex,4.3764815745212616e-16,1.0,2.0
+protein-hormone receptor activity,4.2895118672909404e-16,7.0,1.0
+virion assembly,3.787290683551436e-16,1.0,1.0
+external side of plasma membrane,3.7341885154760455e-16,2.0,2.0
+positive regulation of meiotic cell cycle,3.5593326730551113e-16,1.0,2.0
+cell adhesion involved in heart morphogenesis,3.186719244293649e-16,2.0,1.0
+regulation protein catabolic process at presynapse,2.891243417944088e-16,1.0,1.0
+kinetochore binding,2.2986840899751587e-16,1.0,1.0
+nuclear DNA-directed RNA polymerase complex,1.949288005009438e-16,4.0,1.0
+muscle hyperplasia,1.758076062053875e-16,2.0,1.0
+organic hydroxy compound metabolic process,1.584008874314004e-16,12.0,1.0
+organic cation transmembrane transporter activity,1.4662526422518367e-16,8.0,1.0
+defense response,1.4113971695185188e-16,3.0,1.0
+L-type voltage-gated calcium channel complex,1.2783966827962535e-16,1.0,1.0
+positive regulation of muscle tissue development,1.0913093422369723e-16,2.0,1.0
+interleukin-10 production,1.0480463753737349e-16,3.0,1.0
+canonical glycolysis,1.0318950032602963e-16,1.0,1.0
+KICSTOR complex,1.0074683703269009e-16,1.0,1.0
+forebrain morphogenesis,9.907314958160001e-17,1.0,1.0
+nuclear pore inner ring,8.541514114741059e-17,1.0,1.0
+transcription export complex,8.123138991894023e-17,1.0,1.0
+cerebellar cortex morphogenesis,7.320954116083569e-17,1.0,1.0
+elongator holoenzyme complex,6.544467986507728e-17,1.0,2.0
+response to oxygen levels,6.163549519351589e-17,3.0,1.0
+cell fate commitment involved in pattern specification,5.432577984776834e-17,1.0,1.0
+modulation by symbiont of entry into host,5.278345389960838e-17,2.0,1.0
+estrogen metabolic process,5.145693376015411e-17,2.0,1.0
+amyloid-beta clearance by transcytosis,4.8643697256934896e-17,1.0,2.0
+cytokinetic process,4.7863563811283826e-17,3.0,1.0
+extracellular matrix structural constituent conferring tensile strength,4.7348571600924244e-17,1.0,1.0
+meiotic chromosome separation,4.703071855911037e-17,2.0,1.0
+fibronectin binding,4.68298734884081e-17,1.0,1.0
+optic cup structural organization,4.400069338841899e-17,1.0,1.0
+protein maturation by protein folding,4.057759102524756e-17,1.0,1.0
+submandibular salivary gland formation,3.947290120972711e-17,1.0,1.0
+negative regulation of membrane hyperpolarization,3.946712581738534e-17,1.0,1.0
+regulation of cellular response to stress,3.652824265498614e-17,12.0,1.0
+cranial nerve formation,3.4632358322734804e-17,4.0,1.0
+vesicle docking,2.865931736965343e-17,2.0,1.0
+sister chromatid cohesion,2.769770772165712e-17,4.0,1.0
+pigment catabolic process,2.5921956756934017e-17,1.0,1.0
+endocardium development,2.2600181438475644e-17,1.0,1.0
+ER-nucleus signaling pathway,2.2533993235632302e-17,4.0,1.0
+neural retina development,2.0674913213446994e-17,3.0,1.0
+regulation of exocytic insertion of neurotransmitter receptor to postsynaptic membrane,2.0413104832504267e-17,1.0,1.0
+negative regulation of collagen binding,1.544376939515745e-17,1.0,1.0
+detection of chemical stimulus,1.487497771757016e-17,4.0,2.0
+negative regulation of leukocyte activation,1.4687372921732087e-17,7.0,2.0
+CORVET complex,1.463006474906248e-17,1.0,1.0
+mitochondrial permeability transition pore complex,1.4412010141698202e-17,1.0,1.0
+structural constituent of eye lens,1.4239477334679024e-17,1.0,1.0
+platelet formation,1.3332363267527851e-17,1.0,1.0
+regulation of body fluid levels,1.3014534146756966e-17,6.0,1.0
+interleukin-5 production,1.2693135409286106e-17,3.0,1.0
+regulation of programmed cell death,1.2114372226386078e-17,3.0,1.0
+dendritic spine,1.1828374441728414e-17,2.0,1.0
+nucleobase transmembrane transporter activity,1.1248706074834443e-17,2.0,1.0
+negative regulation of cyclase activity,1.0541874640020939e-17,1.0,2.0
+regulation of cell growth,9.869704714947344e-18,2.0,2.0
+negative regulation of ion transmembrane transporter activity,9.512683172625326e-18,5.0,1.0
+intracellular chemical homeostasis,8.942132666495235e-18,9.0,2.0
+positive regulation of protein localization,8.29685379326337e-18,16.0,1.0
+laminin binding,7.247793640603354e-18,2.0,2.0
+chromosome passenger complex,6.38787105406836e-18,1.0,1.0
+response to nicotine,5.36508148779092e-18,2.0,1.0
+aryl hydrocarbon receptor complex,5.013186301052996e-18,1.0,2.0
+cytokine production involved in immune response,5.007932677615064e-18,3.0,3.0
+DNA polymerase complex,3.3933337528526208e-18,3.0,1.0
+regulation of intracellular pH,2.585031249799776e-18,3.0,1.0
+fumarate reductase complex,2.5576409996887426e-18,1.0,1.0
+positive regulation of ion transmembrane transporter activity,2.396450608027836e-18,7.0,1.0
+insemination,2.3469123165707084e-18,1.0,3.0
+negative regulation of lymphangiogenesis,2.2409806214265428e-18,1.0,1.0
+lactoperoxidase activity,1.8143900146116696e-18,1.0,1.0
+G1 to G0 transition,1.7509730078199807e-18,3.0,1.0
+vesicle-mediated transport between endosomal compartments,1.627332048084287e-18,2.0,1.0
+positive regulation of DNA repair,1.5762615286198986e-18,5.0,1.0
+centrosome duplication,1.4959143869600346e-18,3.0,1.0
+negative regulation of respiratory burst,1.3847297197505496e-18,1.0,2.0
+sno(s)RNA-containing ribonucleoprotein complex,1.3172292725487964e-18,2.0,1.0
+negative regulation of mitochondrial fusion,1.2376278322474164e-18,1.0,1.0
+regulation of appetite,1.08032296898129e-18,2.0,1.0
+Knl1/Spc105 complex,1.0453786671039714e-18,1.0,1.0
+"circadian sleep/wake cycle, sleep",9.777913426954288e-19,2.0,1.0
+negative regulation of amine transport,7.10465773415819e-19,2.0,1.0
+response to lipoprotein particle,6.156423043378042e-19,1.0,1.0
+peptidase regulator activity,5.871023082045596e-19,3.0,1.0
+oxidoreductase complex,5.276260054563705e-19,4.0,1.0
+intraciliary transport particle B binding,5.036437802344893e-19,1.0,1.0
+Scrib-APC-beta-catenin complex,4.789338735180819e-19,1.0,1.0
+mitotic checkpoint complex,4.377986627215994e-19,1.0,2.0
+FK506 binding,3.7727462240990774e-19,1.0,1.0
+cell projection organization,3.2175181051720926e-19,6.0,1.0
+prostate gland epithelium morphogenesis,2.4945826326764137e-19,4.0,1.0
+positive regulation of endocytosis,2.292015217014503e-19,6.0,1.0
+calcium- and calmodulin-dependent protein kinase complex,1.7145891746998668e-19,1.0,2.0
+chromatin loop anchoring activity,1.0651586018547521e-19,1.0,1.0
+protein-lipid complex binding,7.826210339740981e-20,1.0,1.0
+positive regulation of respiratory gaseous exchange,6.763590507021812e-20,1.0,2.0
+protease inhibitor complex,5.222388051927784e-20,1.0,1.0
+negative regulation of immune effector process,4.512561914599444e-20,7.0,2.0
+dendritic cell homeostasis,3.041457632569009e-20,1.0,1.0
+ADP-ribosylarginine hydrolase activity,1.3788195962916227e-20,1.0,1.0
+synaptonemal complex,6.201668980839963e-21,1.0,1.0
+fatty acid peroxidase activity,5.177241511291751e-21,1.0,1.0
+regulation of lyase activity,4.9642703490129415e-21,1.0,2.0
+meiotic spindle organization,4.682981373115995e-21,1.0,1.0
+reactive oxygen species biosynthetic process,4.508268271428604e-21,5.0,1.0
+DNA/RNA helicase activity,3.550952734759604e-21,2.0,3.0
+positive regulation by host of viral transcription,3.2580177671086048e-21,1.0,1.0
+microtubule-based peroxisome localization,2.367583536766912e-21,1.0,1.0
+PML body,2.264451715235853e-21,1.0,1.0
+SMN complex,1.9409345638659556e-21,1.0,1.0
+interleukin-6 production,1.688380839700551e-21,3.0,1.0
+tetracycline transmembrane transport,1.1637531250850724e-21,1.0,1.0
+cysteine-type endopeptidase activity involved in execution phase of apoptosis,1.1107491232730055e-21,2.0,1.0
+stomach development,8.708614372413346e-22,2.0,1.0
+X11-like protein binding,6.395149926066121e-22,1.0,1.0
+mitochondrial crista,4.484936699484602e-22,1.0,1.0
+"oxidoreductase activity, acting on CH-OH group of donors",2.178734705895069e-22,9.0,1.0
+peroxynitrite isomerase activity,1.7413459871548597e-22,1.0,1.0
+ribonucleotide binding,1.6047959753380148e-22,2.0,1.0
+macromolecule metabolic process,1.1141203893600293e-22,4.0,1.0
+collagen fibril binding,7.354687163892059e-23,1.0,1.0
+vesicle tethering,4.452120584819204e-23,2.0,1.0
+negative regulation of ectoderm development,4.06838831131798e-23,1.0,1.0
+activin binding,1.9878266132423994e-23,1.0,1.0
+circulatory system process,1.7539182146974038e-23,4.0,1.0
+cell cycle phase transition,8.305331557854217e-24,7.0,1.0
+regulation of acrosomal vesicle exocytosis,7.042550644077705e-24,1.0,2.0
+"eukaryotic translation initiation factor 3 complex, eIF3m",1.790330901265061e-24,1.0,1.0
+hormone catabolic process,3.2685981419969377e-25,4.0,2.0
+PeBoW complex,6.82590355443378e-27,1.0,1.0
+cellular component organization,4.306259044599552e-27,16.0,1.0
+regulation of anatomical structure size,2.5748688226950757e-27,3.0,1.0
+PcG protein complex,2.363834645935656e-27,3.0,1.0
+positive regulation of blood circulation,2.672438864613443e-29,1.0,1.0
+embryonic cleavage,3.6109974788082654e-31,1.0,1.0
+regulation of polysome binding,2.6259338456713812e-45,1.0,1.0
+positive regulation of secretion,0.0,4.0,1.0
+positive regulation of cellular response to transforming growth factor beta stimulus,0.0,1.0,1.0
+positive regulation of growth rate,0.0,1.0,1.0
+positive regulation of relaxation of muscle,0.0,1.0,1.0
+positive regulation of hh target transcription factor activity,0.0,1.0,1.0
+positive regulation of embryonic development,0.0,2.0,2.0
+positive regulation of histamine secretion by mast cell,0.0,1.0,1.0
+positive regulation of hepatocyte differentiation,0.0,1.0,1.0
+photoreceptor cell maintenance,0.0,1.0,1.0
+phototransduction,0.0,1.0,1.0
+positive regulation of cellular response to heat,0.0,1.0,2.0
+positive regulation of heat generation,0.0,1.0,1.0
+positive regulation of digestive system process,0.0,3.0,1.0
+photoreceptor disc membrane,0.0,1.0,1.0
+positive regulation of high-density lipoprotein particle assembly,0.0,1.0,1.0
+positive regulation of glutamate neurotransmitter secretion in response to membrane depolarization,0.0,1.0,1.0
+phosphorus-oxygen lyase activity,0.0,2.0,1.0
+positive regulation of cellular response to macrophage colony-stimulating factor stimulus,0.0,1.0,1.0
+positive regulation of determination of dorsal identity,0.0,1.0,2.0
+positive regulation of hair cycle,0.0,1.0,1.0
+plasma lipoprotein particle,0.0,3.0,1.0
+positive regulation of cellular response to drug,0.0,1.0,1.0
+plasma lipoprotein particle remodeling,0.0,4.0,2.0
+positive regulation of helicase activity,0.0,1.0,3.0
+positive regulation of sequestering of calcium ion,0.0,1.0,1.0
+positive regulation of respiratory burst involved in inflammatory response,0.0,1.0,1.0
+positive regulation of protein transport,0.0,4.0,1.0
+photoreceptor inner segment membrane,0.0,1.0,1.0
+photoreceptor outer segment membrane,0.0,1.0,1.0
+positive regulation of cilium movement,0.0,1.0,1.0
+positive regulation of sclerotome development,0.0,1.0,1.0
+phosphorylase kinase complex,0.0,1.0,1.0
+positive regulation of receptor recycling,0.0,1.0,1.0
+photoreceptor connecting cilium,0.0,1.0,1.0
+positive regulation of gonadotropin secretion,0.0,2.0,1.0
+pigment granule localization,0.0,2.0,1.0
+positive regulation of cellular response to hypoxia,0.0,1.0,2.0
+pinceau fiber,0.0,1.0,1.0
+positive regulation of regulation of vascular associated smooth muscle cell membrane depolarization,0.0,1.0,1.0
+positive regulation of biomineral tissue development,0.0,2.0,1.0
+plasma membrane selenite transport,0.0,1.0,1.0
+positive regulation of germ cell proliferation,0.0,1.0,2.0
+positive regulation of cardiac ventricle development,0.0,1.0,2.0
+positive regulation of cytokine activity,0.0,1.0,1.0
+positive regulation of adiponectin secretion,0.0,1.0,1.0
+positive regulation of activated T cell autonomous cell death,0.0,1.0,1.0
+positive regulation of actin filament-based movement,0.0,2.0,1.0
+positive regulation of lipid storage,0.0,2.0,1.0
+positive regulation of acrosomal vesicle exocytosis,0.0,1.0,2.0
+positive regulation of meiotic DNA double-strand break formation,0.0,1.0,1.0
+positive regulation of execution phase of apoptosis,0.0,1.0,1.0
+positive regulation of ligase activity,0.0,3.0,2.0
+positive regulation of melanosome transport,0.0,1.0,2.0
+positive regulation of membrane repolarization during ventricular cardiac muscle cell action potential,0.0,1.0,1.0
+positive regulation of mesenchymal cell proliferation involved in ureter development,0.0,1.0,1.0
+positive regulation of metanephric ureteric bud development,0.0,1.0,1.0
+positive regulation of leukotriene production involved in inflammatory response,0.0,1.0,1.0
+positive regulation of mitochondrial depolarization,0.0,1.0,1.0
+positive regulation of P-type sodium:potassium-exchanging transporter activity,0.0,1.0,1.0
+positive regulation of NMDA glutamate receptor activity,0.0,1.0,1.0
+positive regulation of leukocyte activation,0.0,4.0,2.0
+positive regulation of mitochondrial outer membrane permeabilization involved in apoptotic signaling pathway,0.0,1.0,1.0
+positive regulation of epithelial tube formation,0.0,1.0,1.0
+positive regulation of Golgi lumen acidification,0.0,1.0,1.0
+positive regulation of monoatomic ion transport,0.0,4.0,1.0
+positive regulation of epithelial to mesenchymal transition,0.0,1.0,1.0
+positive regulation of cell adhesion molecule production,0.0,1.0,2.0
+positive regulation of calcium-dependent ATPase activity,0.0,1.0,2.0
+positive regulation of maternal process involved in parturition,0.0,1.0,2.0
+positive regulation of amine transport,0.0,2.0,1.0
+positive regulation of fertilization,0.0,1.0,2.0
+positive regulation of flagellated sperm motility,0.0,1.0,1.0
+positive regulation of cytosolic calcium ion concentration,0.0,2.0,1.0
+positive regulation of basement membrane assembly involved in embryonic body morphogenesis,0.0,1.0,1.0
+positive regulation of lymphangiogenesis,0.0,1.0,1.0
+positive regulation of blood coagulation,0.0,2.0,1.0
+positive regulation of fibrinolysis,0.0,1.0,1.0
+positive regulation of bone development,0.0,1.0,2.0
+positive regulation of atrial cardiac muscle cell action potential,0.0,1.0,1.0
+positive regulation of mammary gland epithelial cell proliferation,0.0,1.0,2.0
+positive regulation of low-density lipoprotein receptor activity,0.0,1.0,1.0
+positive regulation of bone resorption,0.0,1.0,1.0
+positive regulation of mammary stem cell proliferation,0.0,1.0,2.0
+positive regulation of branching morphogenesis of a nerve,0.0,1.0,2.0
+positive regulation of long-term synaptic depression,0.0,1.0,1.0
+positive regulation of locomotion involved in locomotory behavior,0.0,1.0,2.0
+positive regulation of lipoprotein particle clearance,0.0,3.0,2.0
+positive regulation of antral ovarian follicle growth,0.0,1.0,1.0
+positive regulation of antigen processing and presentation,0.0,1.0,2.0
+positive regulation of lipid transporter activity,0.0,1.0,2.0
+positive regulation of animal organ morphogenesis,0.0,3.0,2.0
+positive regulation of androgen receptor activity,0.0,1.0,2.0
+positive regulation of mast cell apoptotic process,0.0,1.0,1.0
+positive regulation of amyloid-beta clearance,0.0,1.0,2.0
+positive regulation of branching involved in ureteric bud morphogenesis,0.0,1.0,1.0
+positive regulation of lens fiber cell differentiation,0.0,1.0,1.0
+positive regulation of CREB transcription factor activity,0.0,1.0,1.0
+positive regulation of detection of glucose,0.0,1.0,1.0
+positive regulation of kidney development,0.0,2.0,2.0
+positive regulation of cell division,0.0,2.0,2.0
+polyamine transmembrane transporter activity,0.0,4.0,1.0
+positive regulation of ossification,0.0,1.0,2.0
+positive regulation of ovarian follicle development,0.0,1.0,2.0
+polyamine transmembrane transport,0.0,4.0,1.0
+positive regulation of epidermal growth factor-activated receptor activity,0.0,1.0,1.0
+positive regulation of immunological synapse formation,0.0,1.0,1.0
+positive regulation of ovulation,0.0,1.0,2.0
+positive regulation of endothelial tube morphogenesis,0.0,1.0,1.0
+polkadots,0.0,1.0,1.0
+polar body extrusion after meiotic divisions,0.0,1.0,1.0
+positive regulation of oxidoreductase activity,0.0,5.0,2.0
+positive regulation of parathyroid hormone secretion,0.0,1.0,1.0
+podosome ring,0.0,1.0,1.0
+positive regulation of parkin-mediated stimulation of mitophagy in response to mitochondrial depolarization,0.0,1.0,1.0
+plus-end-directed microtubule motor activity,0.0,1.0,1.0
+plus-end directed microfilament motor activity,0.0,1.0,1.0
+positive regulation of penile erection,0.0,1.0,2.0
+positive regulation of peroxidase activity,0.0,2.0,2.0
+positive regulation of pigment cell differentiation,0.0,1.0,1.0
+positive regulation of polysome binding,0.0,1.0,1.0
+platelet-derived growth factor production,0.0,2.0,1.0
+positive regulation of post-transcriptional gene silencing by RNA,0.0,1.0,1.0
+"positive regulation of circadian sleep/wake cycle, wakefulness",0.0,1.0,1.0
+plasmacytoid dendritic cell activation,0.0,1.0,1.0
+polycystin complex,0.0,1.0,1.0
+positive regulation of coagulation,0.0,1.0,2.0
+positive regulation of intestinal epithelial cell development,0.0,1.0,1.0
+polysaccharide digestion,0.0,1.0,1.0
+positive regulation of epithelial cell proliferation involved in prostate gland development,0.0,1.0,3.0
+positive regulation of keratinocyte differentiation,0.0,1.0,1.0
+positive regulation of cell cycle,0.0,2.0,2.0
+positive regulation of muscle contraction,0.0,2.0,1.0
+positive regulation of muscle hypertrophy,0.0,1.0,1.0
+positive regulation of muscle organ development,0.0,1.0,2.0
+positive regulation of isotype switching,0.0,3.0,1.0
+positive regulation of isomerase activity,0.0,1.0,2.0
+pore-forming activity,0.0,1.0,1.0
+pore complex,0.0,2.0,1.0
+polysaccharide localization,0.0,1.0,1.0
+positive regulation of neuron projection arborization,0.0,1.0,1.0
+positive regulation of intracellular mRNA localization,0.0,1.0,1.0
+polysaccharide binding,0.0,3.0,1.0
+positive regulation of neurotransmitter transport,0.0,1.0,1.0
+positive regulation of neurotrophin production,0.0,1.0,2.0
+positive regulation of neutrophil apoptotic process,0.0,1.0,1.0
+polypeptide N-acetylgalactosaminyltransferase activity,0.0,1.0,1.0
+positive regulation of norepinephrine uptake,0.0,1.0,1.0
+positive regulation of nucleobase-containing compound transport,0.0,2.0,1.0
+positive regulation of oocyte maturation,0.0,1.0,1.0
+positive regulation of corticotropin secretion,0.0,1.0,1.0
+positive regulation of epidermis development,0.0,1.0,1.0
+positive regulation of organ growth,0.0,1.0,2.0
+positive regulation of cellular response to oxidative stress,0.0,1.0,1.0
+'de novo' protein folding,0.0,2.0,1.0
+positive regulation of sodium-dependent phosphate transport,0.0,1.0,1.0
+sperm axoneme assembly,0.0,1.0,2.0
+spermatid nucleus differentiation,0.0,1.0,1.0
+sperm principal piece,0.0,1.0,1.0
+sperm mitochondrial sheath assembly,0.0,1.0,1.0
+sperm mitochondrial sheath,0.0,1.0,1.0
+sperm individualization,0.0,1.0,1.0
+sperm head plasma membrane,0.0,1.0,1.0
+sperm fibrous sheath,0.0,1.0,1.0
+sperm entry,0.0,1.0,1.0
+sperm end piece,0.0,1.0,1.0
+sperm ejaculation,0.0,1.0,1.0
+sperm connecting piece,0.0,1.0,1.0
+sperm capacitation,0.0,1.0,2.0
+sperm annulus,0.0,1.0,1.0
+response to caloric restriction,0.0,1.0,1.0
+spectrin binding,0.0,1.0,1.0
+spectrin,0.0,1.0,1.0
+specification of symmetry,0.0,1.0,1.0
+specification of axis polarity,0.0,1.0,1.0
+somatic stem cell population maintenance,0.0,3.0,1.0
+somatic sex determination,0.0,2.0,1.0
+soluble NSF attachment protein activity,0.0,1.0,1.0
+snRNA-activating protein complex,0.0,1.0,1.0
+smooth muscle adaptation,0.0,2.0,1.0
+small molecule catabolic process,0.0,4.0,2.0
+skeletal muscle fiber adaptation,0.0,1.0,1.0
+single-species biofilm formation in or on host organism,0.0,1.0,1.0
+spermatid nucleus elongation,0.0,1.0,1.0
+spermatogenesis,0.0,1.0,1.0
+spermidine binding,0.0,1.0,1.0
+sphingolipid transporter activity,0.0,2.0,1.0
+structural constituent of bone,0.0,1.0,1.0
+stromal-epithelial cell signaling involved in prostate gland development,0.0,1.0,1.0
+striated muscle myosin thick filament,0.0,1.0,2.0
+striated muscle dense body,0.0,1.0,1.0
+stress response to acid chemical,0.0,1.0,1.0
+sterol transporter activity,0.0,2.0,1.0
+sterol sensor activity,0.0,1.0,1.0
+sterol 14-demethylase activity,0.0,1.0,1.0
+steroid dehydrogenase activity,0.0,1.0,1.0
+stereocilium tip,0.0,1.0,1.0
+stereocilium shaft,0.0,1.0,1.0
+stereocilium bundle,0.0,1.0,1.0
+stereocilium base,0.0,1.0,1.0
+stereocilium,0.0,1.0,1.0
+stereocilia ankle link complex,0.0,1.0,1.0
+stereocilia ankle link,0.0,1.0,1.0
+startle response,0.0,1.0,1.0
+splicing factor binding,0.0,1.0,1.0
+spindle pole centrosome,0.0,1.0,1.0
+spindle organization,0.0,3.0,1.0
+spindle midzone assembly,0.0,1.0,2.0
+spindle localization,0.0,1.0,2.0
+spindle elongation,0.0,1.0,2.0
+spindle assembly involved in female meiosis,0.0,1.0,1.0
+sphingosine hydroxylase activity,0.0,1.0,1.0
+signaling adaptor activity,0.0,3.0,1.0
+signal transduction involved in regulation of gene expression,0.0,1.0,1.0
+signal peptidase complex,0.0,1.0,2.0
+"retrograde transport, plasma membrane to Golgi",0.0,1.0,1.0
+retinol metabolic process,0.0,5.0,1.0
+retinoic acid metabolic process,0.0,2.0,1.0
+retina development in camera-type eye,0.0,2.0,1.0
+resveratrol binding,0.0,1.0,1.0
+response to water deprivation,0.0,1.0,1.0
+response to transition metal nanoparticle,0.0,1.0,1.0
+response to symbiont,0.0,1.0,1.0
+response to psychosocial stress,0.0,1.0,1.0
+response to pain,0.0,1.0,1.0
+response to pH,0.0,2.0,1.0
+response to odorant,0.0,1.0,1.0
+response to nutrient,0.0,2.0,1.0
+response to nitrosative stress,0.0,1.0,1.0
+response to nematode,0.0,1.0,1.0
+response to muscle inactivity involved in regulation of muscle adaptation,0.0,1.0,1.0
+response to magnetism,0.0,1.0,1.0
+response to lectin,0.0,1.0,1.0
+response to immobilization stress,0.0,1.0,1.0
+response to hyperoxia,0.0,1.0,1.0
+response to herbicide,0.0,1.0,1.0
+response to gravity,0.0,1.0,1.0
+response to food,0.0,1.0,1.0
+response to external biotic stimulus,0.0,3.0,2.0
+response to environmental enrichment,0.0,1.0,1.0
+response to electrical stimulus,0.0,1.0,1.0
+retinol transmembrane transporter activity,0.0,1.0,1.0
+"retrograde transporter complex, Golgi to ER",0.0,1.0,1.0
+siderophore-iron transmembrane transporter activity,0.0,1.0,1.0
+"retromer, tubulation complex",0.0,1.0,1.0
+siderophore metabolic process,0.0,1.0,1.0
+short-chain collagen trimer,0.0,1.0,1.0
+sex differentiation,0.0,1.0,1.0
+serpin family protein binding,0.0,1.0,1.0
+serotonin receptor complex,0.0,2.0,1.0
+serine-pyruvate aminotransferase complex,0.0,1.0,1.0
+sequestering of zinc ion,0.0,1.0,1.0
+sequestering of iron ion,0.0,1.0,1.0
+seminal vesicle morphogenesis,0.0,1.0,1.0
+seminal vesicle epithelium development,0.0,1.0,1.0
+selenotransferase activity,0.0,1.0,1.0
+selenium binding,0.0,1.0,1.0
+sebum secreting cell proliferation,0.0,2.0,1.0
+scavenger receptor activity,0.0,1.0,1.0
+saliva secretion,0.0,2.0,1.0
+ryanodine receptor complex,0.0,1.0,1.0
+roof plate formation,0.0,1.0,1.0
+ripoptosome,0.0,1.0,2.0
+ribonucleoside-diphosphate reductase complex,0.0,1.0,1.0
+riboflavin binding,0.0,1.0,1.0
+rhythmic behavior,0.0,1.0,1.0
+rhombomere structural organization,0.0,2.0,1.0
+rhombomere formation,0.0,2.0,1.0
+rhombomere development,0.0,5.0,1.0
+retrotransposition,0.0,1.0,1.0
+structural constituent of chromatin,0.0,1.0,1.0
+structural constituent of egg coat,0.0,1.0,1.0
+structural constituent of nuclear pore,0.0,1.0,1.0
+vacuolar localization,0.0,1.0,1.0
+uterine wall breakdown,0.0,1.0,1.0
+uropod membrane,0.0,1.0,1.0
+urokinase plasminogen activator receptor activity,0.0,1.0,1.0
+urea transmembrane transport,0.0,1.0,1.0
+urea metabolic process,0.0,1.0,1.0
+upper tip-link density,0.0,1.0,1.0
+unconventional myosin complex,0.0,2.0,1.0
+umbilical cord morphogenesis,0.0,1.0,1.0
+ubiquitin-protein transferase regulator activity,0.0,2.0,1.0
+ubiquitin recycling,0.0,1.0,1.0
+ubiquitin activating enzyme activity,0.0,1.0,1.0
+ubiquinone biosynthesis complex,0.0,1.0,1.0
+type III interferon production,0.0,3.0,1.0
+tumor necrosis factor receptor superfamily complex,0.0,1.0,1.0
+tubulin-tyrosine ligase activity,0.0,1.0,1.0
+tubulin-dependent ATPase activity,0.0,1.0,1.0
+tubular endosome,0.0,1.0,1.0
+tube formation,0.0,1.0,1.0
+trophectodermal cell proliferation,0.0,1.0,1.0
+triglyceride-rich lipoprotein particle clearance,0.0,2.0,1.0
+triglyceride binding,0.0,1.0,1.0
+tricarboxylic acid cycle enzyme complex,0.0,1.0,2.0
+transmembrane transporter binding,0.0,1.0,1.0
+transmembrane monodehydroascorbate reductase activity,0.0,1.0,1.0
+transmembrane collagen trimer,0.0,1.0,1.0
+uterus morphogenesis,0.0,1.0,1.0
+vacuolar transmembrane transport,0.0,2.0,1.0
+translation release factor complex,0.0,1.0,1.0
+vacuole-isolation membrane contact site,0.0,1.0,1.0
+zinc ion sequestering activity,0.0,1.0,1.0
+zinc ion sensor activity,0.0,1.0,1.0
+xenobiotic metabolic process,0.0,4.0,1.0
+xenobiotic export from cell,0.0,1.0,2.0
+voltage-gated calcium channel activity involved in regulation of presynaptic cytosolic calcium levels,0.0,1.0,1.0
+vitellogenesis,0.0,1.0,1.0
+vitamin transmembrane transport,0.0,6.0,1.0
+vitamin metabolic process,0.0,1.0,1.0
+vitamin E binding,0.0,1.0,1.0
+viral translational termination-reinitiation,0.0,1.0,1.0
+viral protein processing,0.0,1.0,1.0
+viral capsid secondary envelopment,0.0,1.0,1.0
+viral budding from plasma membrane,0.0,1.0,1.0
+viral RNA genome packaging,0.0,1.0,1.0
+vesicle-mediated transport in synapse,0.0,1.0,1.0
+vesicle-mediated cholesterol transport,0.0,2.0,1.0
+vesicle uncoating,0.0,1.0,1.0
+"vesicle targeting, to, from or within Golgi",0.0,3.0,1.0
+vesicle localization,0.0,2.0,1.0
+vesicle docking involved in exocytosis,0.0,1.0,1.0
+very-low-density lipoprotein particle binding,0.0,1.0,1.0
+very long-chain fatty acid-CoA ligase activity,0.0,1.0,1.0
+ventral midline development,0.0,1.0,1.0
+vascular endothelial growth factor production,0.0,2.0,1.0
+varicosity,0.0,1.0,1.0
+translocon complex,0.0,2.0,2.0
+transketolase or transaldolase activity,0.0,3.0,1.0
+structural constituent of postsynaptic actin cytoskeleton,0.0,1.0,1.0
+temperature homeostasis,0.0,2.0,1.0
+tear secretion,0.0,1.0,1.0
+tapasin binding,0.0,1.0,1.0
+tRNA-intron endonuclease complex,0.0,1.0,1.0
+synaptic vesicle targeting,0.0,1.0,2.0
+synaptic vesicle budding,0.0,2.0,1.0
+synaptic vesicle,0.0,2.0,1.0
+synaptic cleft,0.0,1.0,1.0
+synapse maturation,0.0,1.0,1.0
+synapse assembly involved in innervation,0.0,1.0,1.0
+symbiont cell surface,0.0,1.0,1.0
+swimming,0.0,1.0,1.0
+suramin binding,0.0,1.0,3.0
+sulfur carrier activity,0.0,1.0,1.0
+sulfiredoxin activity,0.0,1.0,1.0
+sulfate binding,0.0,1.0,1.0
+substantia propria of cornea development,0.0,1.0,1.0
+subpallium development,0.0,2.0,1.0
+subcortical maternal complex,0.0,1.0,1.0
+subapical part of cell,0.0,1.0,1.0
+structural constituent of synapse-associated extracellular matrix,0.0,1.0,1.0
+structural constituent of skin epidermis,0.0,1.0,1.0
+structural constituent of ribosome,0.0,1.0,1.0
+structural constituent of presynaptic active zone,0.0,1.0,2.0
+structural constituent of presynapse,0.0,1.0,2.0
+structural constituent of postsynaptic intermediate filament cytoskeleton,0.0,1.0,1.0
+telomere maintenance via semi-conservative replication,0.0,2.0,1.0
+tendon formation,0.0,1.0,1.0
+transferrin receptor activity,0.0,1.0,1.0
+terminal bouton,0.0,1.0,1.0
+transferase complex,0.0,5.0,1.0
+transcription regulator activator activity,0.0,1.0,1.0
+transcription preinitiation complex,0.0,1.0,1.0
+transcription elongation factor activity,0.0,1.0,1.0
+transcription corepressor activity,0.0,1.0,1.0
+trachea submucosa development,0.0,1.0,1.0
+trabecula morphogenesis,0.0,2.0,1.0
+tooth eruption,0.0,1.0,1.0
+tolerance induction to self antigen,0.0,2.0,1.0
+tolerance induction to lipopolysaccharide,0.0,1.0,1.0
+tolerance induction dependent upon immune response,0.0,1.0,1.0
+thyroxine 5-deiodinase activity,0.0,1.0,1.0
+thyroxine 5'-deiodinase activity,0.0,1.0,1.0
+thyroid hormone metabolic process,0.0,2.0,1.0
+thyroid hormone binding,0.0,1.0,1.0
+thrombospondin receptor activity,0.0,1.0,1.0
+third ventricle development,0.0,1.0,1.0
+thioester metabolic process,0.0,1.0,1.0
+thiocyanate peroxidase activity,0.0,1.0,1.0
+thigmotaxis,0.0,1.0,1.0
+thermotaxis,0.0,1.0,1.0
+thermosensory behavior,0.0,1.0,1.0
+tetraspanin-enriched microdomain,0.0,1.0,1.0
+tetrahydrofolyl-poly(glutamate) polymer binding,0.0,1.0,1.0
+tertiary branching involved in mammary gland duct morphogenesis,0.0,1.0,1.0
+response to cisplatin,0.0,1.0,1.0
+response to arsenic-containing substance,0.0,2.0,1.0
+positive regulation of stem cell population maintenance,0.0,1.0,3.0
+protein kinase CK2 complex,0.0,1.0,1.0
+protein-disulfide reductase activity,0.0,3.0,1.0
+protein-containing complex localization to centriolar satellite,0.0,1.0,1.0
+protein-RNA adaptor activity,0.0,3.0,1.0
+protein-N-terminal asparagine amidohydrolase activity,0.0,1.0,1.0
+protein xylosyltransferase activity,0.0,1.0,1.0
+protein transport within lipid bilayer,0.0,2.0,1.0
+protein transmembrane transport,0.0,1.0,1.0
+protein tag activity,0.0,1.0,1.0
+protein secretion by platelet,0.0,1.0,1.0
+protein prenyltransferase activity,0.0,2.0,1.0
+protein phosphatase type 1 complex,0.0,1.0,1.0
+protein methylesterase activity,0.0,1.0,1.0
+protein folding in endoplasmic reticulum,0.0,1.0,1.0
+response to antipsychotic drug,0.0,1.0,1.0
+protein exit from endoplasmic reticulum,0.0,4.0,1.0
+protein deglycase activity,0.0,1.0,1.0
+protein complex involved in cell-cell adhesion,0.0,1.0,1.0
+protein catabolic process at postsynapse,0.0,1.0,1.0
+protein adenylylhydrolase activity,0.0,1.0,1.0
+protein N-acetylglucosaminyltransferase complex,0.0,1.0,1.0
+proteasome-activating activity,0.0,1.0,1.0
+proteasome storage granule,0.0,1.0,1.0
+proteasome regulatory particle binding,0.0,1.0,1.0
+proteasome localization,0.0,1.0,1.0
+proteasome core complex binding,0.0,1.0,1.0
+proteasome complex,0.0,1.0,1.0
+protein-glutamic acid ligase activity,0.0,1.0,1.0
+protein-glutamine gamma-glutamyltransferase activity,0.0,2.0,1.0
+protein-glutamine glutaminase activity,0.0,1.0,1.0
+protein-glutaryllysine deglutarylase activity,0.0,1.0,1.0
+regulation of Golgi lumen acidification,0.0,1.0,1.0
+regulation of GABA-A receptor activity,0.0,1.0,1.0
+regulation of DNA stability,0.0,1.0,1.0
+regulation of ATPase-coupled calcium transmembrane transporter activity,0.0,1.0,1.0
+regulation by virus of viral protein levels in host cell,0.0,1.0,2.0
+reflex,0.0,6.0,1.0
+reelin complex,0.0,1.0,1.0
+reciprocal meiotic recombination,0.0,5.0,1.0
+receptor transactivation,0.0,1.0,1.0
+radial spoke head 2,0.0,1.0,1.0
+radial spoke head 1,0.0,1.0,1.0
+racemase and epimerase activity,0.0,4.0,1.0
+pyruvate dehydrogenase (lipoamide) phosphatase complex,0.0,1.0,1.0
+putrescine binding,0.0,1.0,1.0
+purine-containing compound transmembrane transport,0.0,9.0,1.0
+proximal portion of axoneme,0.0,1.0,1.0
+"proton-transporting two-sector ATPase complex, proton-transporting domain",0.0,1.0,1.0
+proton-transporting two-sector ATPase complex,0.0,1.0,1.0
+"proton-transporting ATP synthase activity, rotational mechanism",0.0,1.0,1.0
+protein-tyrosine sulfotransferase activity,0.0,1.0,1.0
+protein-ribulosamine 3-kinase activity,0.0,1.0,1.0
+protein-membrane adaptor activity,0.0,1.0,1.0
+protein-malonyllysine demalonylase activity,0.0,1.0,1.0
+protein-lysine 6-oxidase activity,0.0,1.0,1.0
+protein-glycine ligase activity,0.0,1.0,1.0
+proteasome binding,0.0,1.0,1.0
+proteasome activator complex,0.0,1.0,1.0
+prostate gland stromal morphogenesis,0.0,1.0,2.0
+postsynaptic cytoskeleton,0.0,3.0,1.0
+post-embryonic animal morphogenesis,0.0,1.0,2.0
+post-chaperonin tubulin folding pathway,0.0,1.0,1.0
+positive regulation of voltage-gated potassium channel activity involved in atrial cardiac muscle cell action potential repolarization,0.0,1.0,1.0
+positive regulation of viral translation,0.0,1.0,2.0
+positive regulation of viral transcription,0.0,1.0,2.0
+positive regulation of viral genome replication,0.0,1.0,2.0
+positive regulation of vesicle fusion,0.0,1.0,1.0
+positive regulation of vesicle docking,0.0,1.0,1.0
+positive regulation of very-low-density lipoprotein particle remodeling,0.0,1.0,1.0
+positive regulation of vasoconstriction,0.0,1.0,1.0
+positive regulation of vasculature development,0.0,1.0,2.0
+positive regulation of vascular associated smooth muscle cell dedifferentiation,0.0,1.0,2.0
+positive regulation of ureter smooth muscle cell differentiation,0.0,1.0,1.0
+positive regulation of type B pancreatic cell development,0.0,1.0,1.0
+positive regulation of trophoblast cell migration,0.0,1.0,4.0
+positive regulation of transport across blood-brain barrier,0.0,1.0,2.0
+positive regulation of translational initiation in response to stress,0.0,2.0,1.0
+positive regulation of transforming growth factor beta activation,0.0,1.0,1.0
+positive regulation of transformation of host cell by virus,0.0,1.0,1.0
+positive regulation of transcytosis,0.0,1.0,4.0
+positive regulation of syncytium formation by plasma membrane fusion,0.0,2.0,1.0
+positive regulation of synaptic vesicle transport,0.0,1.0,3.0
+positive regulation of synaptic vesicle recycling,0.0,1.0,1.0
+positive regulation of synaptic vesicle clustering,0.0,1.0,1.0
+positive regulation of steroid hormone secretion,0.0,2.0,1.0
+posterior midgut development,0.0,1.0,1.0
+postsynaptic cytosol,0.0,1.0,1.0
+prostaglandin secretion involved in immune response,0.0,1.0,1.0
+postsynaptic dense core vesicle exocytosis,0.0,1.0,1.0
+propionate metabolic process,0.0,2.0,1.0
+pronuclear fusion,0.0,1.0,1.0
+programmed cell death involved in cell development,0.0,1.0,1.0
+progesterone secretion,0.0,1.0,2.0
+progesterone metabolic process,0.0,1.0,1.0
+procollagen glucosyltransferase activity,0.0,1.0,1.0
+procentriole replication complex,0.0,1.0,1.0
+procentriole,0.0,1.0,1.0
+proacrosomal vesicle fusion,0.0,1.0,1.0
+prevention of polyspermy,0.0,1.0,1.0
+presynaptic signal transduction,0.0,1.0,1.0
+presynaptic modulation of chemical synaptic transmission,0.0,2.0,1.0
+presynaptic endocytosis,0.0,1.0,1.0
+presynaptic cytosol,0.0,1.0,1.0
+presynaptic cytoskeleton,0.0,2.0,1.0
+presynaptic active zone cytoplasmic component,0.0,1.0,1.0
+preprotein binding,0.0,1.0,1.0
+prenylation,0.0,1.0,1.0
+prefoldin complex,0.0,1.0,1.0
+prechordal plate formation,0.0,1.0,1.0
+preantral ovarian follicle growth,0.0,1.0,2.0
+pre-snoRNP complex,0.0,1.0,1.0
+postsynaptic neurotransmitter receptor cycle,0.0,1.0,1.0
+postsynaptic endocytosis,0.0,1.0,1.0
+postsynaptic endocytic zone cytoplasmic component,0.0,1.0,1.0
+regulation of RNA stability,0.0,4.0,1.0
+regulation of acrosome reaction,0.0,1.0,2.0
+regulation of action potential firing pattern,0.0,1.0,1.0
+regulation of stem cell population maintenance,0.0,1.0,3.0
+regulation of skeletal muscle contraction via regulation of action potential,0.0,1.0,1.0
+regulation of single-species biofilm formation in or on host organism,0.0,1.0,1.0
+regulation of sequestering of calcium ion,0.0,1.0,2.0
+regulation of response to stress,0.0,4.0,2.0
+regulation of response to drug,0.0,1.0,1.0
+regulation of respiratory gaseous exchange,0.0,1.0,2.0
+regulation of respiratory burst,0.0,1.0,2.0
+regulation of reciprocal meiotic recombination,0.0,1.0,1.0
+regulation of receptor recycling,0.0,1.0,1.0
+regulation of receptor localization to synapse,0.0,1.0,1.0
+"regulation of proton-transporting ATPase activity, rotational mechanism",0.0,1.0,1.0
+regulation of proteinase activated receptor activity,0.0,1.0,1.0
+regulation of protein complex stability,0.0,1.0,1.0
+regulation of prostatic bud formation,0.0,1.0,1.0
+regulation of primary metabolic process,0.0,2.0,2.0
+regulation of presynaptic cytosolic calcium ion concentration,0.0,2.0,1.0
+regulation of postsynaptic neurotransmitter receptor internalization,0.0,1.0,1.0
+regulation of postsynaptic neurotransmitter receptor diffusion trapping,0.0,1.0,1.0
+regulation of postsynaptic cytosolic calcium ion concentration,0.0,5.0,1.0
+regulation of phenotypic switching,0.0,1.0,2.0
+regulation of penile erection,0.0,1.0,2.0
+regulation of oxidoreductase activity,0.0,2.0,2.0
+regulation of organ growth,0.0,1.0,2.0
+regulation of opsonization,0.0,1.0,1.0
+regulation of neutrophil apoptotic process,0.0,1.0,1.0
+regulation of somitogenesis,0.0,1.0,1.0
+regulation of superoxide dismutase activity,0.0,1.0,1.0
+regulation of neurotransmitter receptor localization to postsynaptic specialization membrane,0.0,1.0,1.0
+regulation of synapse maturation,0.0,1.0,1.0
+response to antineoplastic agent,0.0,1.0,1.0
+response to anesthetic,0.0,1.0,1.0
+response to acid chemical,0.0,1.0,1.0
+response to TNF agonist,0.0,1.0,1.0
+respiratory system process,0.0,3.0,2.0
+respiratory chain complex,0.0,1.0,2.0
+respiratory burst involved in inflammatory response,0.0,1.0,1.0
+respiratory burst involved in defense response,0.0,1.0,2.0
+replisome,0.0,1.0,2.0
+replication fork protection complex,0.0,1.0,1.0
+replacement ossification,0.0,1.0,1.0
+renal outer medulla development,0.0,1.0,1.0
+renal cortex development,0.0,1.0,1.0
+regulation of viral transcription,0.0,1.0,2.0
+regulation of vesicle docking,0.0,1.0,2.0
+regulation of vascular associated smooth muscle cell dedifferentiation,0.0,1.0,2.0
+regulation of trophoblast cell migration,0.0,1.0,2.0
+regulation of translational fidelity,0.0,2.0,1.0
+regulation of transforming growth factor beta activation,0.0,1.0,1.0
+regulation of tolerance induction,0.0,1.0,2.0
+regulation of system process,0.0,3.0,2.0
+regulation of syncytium formation by plasma membrane fusion,0.0,1.0,1.0
+regulation of synaptic vesicle clustering,0.0,1.0,1.0
+regulation of synaptic signaling by nitric oxide,0.0,1.0,1.0
+regulation of synapse structure or activity,0.0,2.0,1.0
+"regulation of neurotransmitter receptor transport, endosome to postsynaptic membrane",0.0,1.0,1.0
+regulation of muscle adaptation,0.0,2.0,2.0
+regulation of action potential firing threshold,0.0,1.0,1.0
+regulation of flagellated sperm motility,0.0,1.0,1.0
+regulation of fear response,0.0,1.0,1.0
+regulation of exocyst localization,0.0,1.0,1.0
+regulation of epidermis development,0.0,1.0,1.0
+regulation of epidermal growth factor-activated receptor activity,0.0,1.0,1.0
+regulation of developmental pigmentation,0.0,1.0,2.0
+"regulation of development, heterochronic",0.0,1.0,1.0
+regulation of dermatome development,0.0,2.0,1.0
+regulation of dense core granule exocytosis,0.0,3.0,1.0
+regulation of cytokine activity,0.0,1.0,1.0
+regulation of cold-induced thermogenesis,0.0,1.0,2.0
+regulation of cellular response to very-low-density lipoprotein particle stimulus,0.0,1.0,2.0
+regulation of cellular response to testosterone stimulus,0.0,1.0,2.0
+regulation of cellular response to X-ray,0.0,1.0,2.0
+regulation of cell shape,0.0,1.0,1.0
+regulation of cell differentiation involved in embryonic placenta development,0.0,1.0,1.0
+regulation of cell activation,0.0,2.0,3.0
+regulation of catabolic process,0.0,5.0,2.0
+regulation of calcium ion transport into cytosol,0.0,2.0,1.0
+regulation of blood coagulation,0.0,1.0,1.0
+regulation of biosynthetic process,0.0,2.0,2.0
+regulation of behavior,0.0,3.0,2.0
+regulation of antigen processing and presentation,0.0,1.0,2.0
+regulation of amyloid-beta clearance,0.0,1.0,2.0
+regulation of adaxial/abaxial pattern formation,0.0,1.0,1.0
+regulation of activation-induced cell death of T cells,0.0,1.0,1.0
+regulation of female receptivity,0.0,2.0,1.0
+regulation of fusion of sperm to egg plasma membrane,0.0,1.0,2.0
+regulation of multicellular organism growth,0.0,1.0,2.0
+regulation of germ cell proliferation,0.0,1.0,2.0
+regulation of mucus secretion,0.0,1.0,1.0
+regulation of morphogenesis of a branching structure,0.0,5.0,2.0
+regulation of mesoderm development,0.0,1.0,1.0
+regulation of mesenchymal cell proliferation involved in prostate gland development,0.0,1.0,2.0
+regulation of membrane repolarization during action potential,0.0,1.0,2.0
+regulation of membrane permeability,0.0,4.0,1.0
+regulation of membrane lipid distribution,0.0,2.0,1.0
+regulation of membrane hyperpolarization,0.0,1.0,1.0
+regulation of melanosome transport,0.0,1.0,1.0
+regulation of meiotic cell cycle,0.0,1.0,2.0
+regulation of mature B cell apoptotic process,0.0,1.0,1.0
+regulation of mast cell apoptotic process,0.0,1.0,1.0
+regulation of macromolecule metabolic process,0.0,3.0,1.0
+regulation of locomotor rhythm,0.0,1.0,1.0
+regulation of locomotion involved in locomotory behavior,0.0,1.0,2.0
+regulation of lipoprotein particle clearance,0.0,1.0,2.0
+regulation of lipid transporter activity,0.0,1.0,2.0
+regulation of killing of cells of another organism,0.0,1.0,1.0
+regulation of hormone levels,0.0,1.0,1.0
+regulation of high-density lipoprotein particle assembly,0.0,1.0,1.0
+regulation of hemopoiesis,0.0,2.0,1.0
+regulation of helicase activity,0.0,1.0,3.0
+regulation of heat generation,0.0,1.0,1.0
+regulation of hair cycle,0.0,2.0,1.0
+regulation of growth rate,0.0,1.0,1.0
+phosphopyruvate hydratase complex,0.0,1.0,2.0
+negative regulation of actin filament severing,0.0,1.0,1.0
+phosphoprotein binding,0.0,1.0,1.0
+cerebellum morphogenesis,0.0,1.0,1.0
+centrosome localization,0.0,2.0,1.0
+cerebellar Purkinje cell layer formation,0.0,1.0,1.0
+cerebellar Purkinje cell layer morphogenesis,0.0,1.0,1.0
+cerebellar Purkinje cell layer structural organization,0.0,1.0,1.0
+cerebellar granular layer development,0.0,1.0,1.0
+cerebellar granular layer morphogenesis,0.0,1.0,1.0
+cerebellum structural organization,0.0,1.0,1.0
+cell proliferation involved in heart morphogenesis,0.0,4.0,1.0
+cerebellum vasculature morphogenesis,0.0,1.0,1.0
+cerebral cortex development,0.0,2.0,1.0
+cerebrospinal fluid secretion,0.0,1.0,1.0
+channel activator activity,0.0,1.0,2.0
+channel inhibitor activity,0.0,1.0,2.0
+chaperonin-containing T-complex,0.0,1.0,1.0
+centriole-centriole cohesion,0.0,2.0,1.0
+centriole replication,0.0,3.0,1.0
+centriole,0.0,1.0,1.0
+centriolar subdistal appendage,0.0,1.0,1.0
+centriolar satellite,0.0,1.0,1.0
+centralspindlin complex,0.0,1.0,1.0
+central tolerance induction,0.0,1.0,1.0
+central nervous system formation,0.0,1.0,1.0
+cellular response to redox state,0.0,1.0,1.0
+cellular response to endogenous stimulus,0.0,3.0,1.0
+cellular pigment accumulation,0.0,1.0,3.0
+cellular nitrogen compound metabolic process,0.0,1.0,2.0
+cellular detoxification of metal ion,0.0,1.0,2.0
+cellular detoxification of aldehyde,0.0,2.0,1.0
+cellular component biogenesis,0.0,5.0,1.0
+cellular catabolic process,0.0,9.0,2.0
+cellular aromatic compound metabolic process,0.0,10.0,1.0
+chemosensory behavior,0.0,1.0,2.0
+chiasma,0.0,1.0,1.0
+chiasma assembly,0.0,1.0,1.0
+classical-complement-pathway C3/C5 convertase complex,0.0,1.0,2.0
+corpus callosum development,0.0,1.0,1.0
+coreceptor activity,0.0,1.0,1.0
+copper chaperone activity,0.0,1.0,1.0
+connective tissue growth factor production,0.0,2.0,1.0
+cone photoreceptor outer segment,0.0,1.0,1.0
+complement component C1q complex,0.0,1.0,1.0
+complement component C1 complex,0.0,1.0,1.0
+common myeloid progenitor cell proliferation,0.0,1.0,1.0
+collagen type VI trimer,0.0,1.0,1.0
+cold-induced thermogenesis,0.0,1.0,1.0
+cohesin loading,0.0,1.0,1.0
+cochlea development,0.0,1.0,1.0
+cloaca development,0.0,1.0,1.0
+clathrin-uncoating ATPase activity,0.0,1.0,1.0
+circadian temperature homeostasis,0.0,1.0,1.0
+cholesterol-protein transferase activity,0.0,1.0,2.0
+circadian regulation of translation,0.0,1.0,1.0
+circadian behavior,0.0,3.0,1.0
+ciliary transition fiber,0.0,1.0,1.0
+ciliary tip,0.0,1.0,1.0
+ciliary rootlet,0.0,1.0,1.0
+ciliary inversin compartment,0.0,1.0,1.0
+ciliary basal body,0.0,1.0,1.0
+chromosome passenger complex localization to spindle midzone,0.0,1.0,1.0
+chromosome movement towards spindle pole,0.0,1.0,1.0
+chromosome attachment to the nuclear envelope,0.0,1.0,1.0
+chorionic trophoblast cell proliferation,0.0,2.0,1.0
+choriogonadotropin hormone binding,0.0,1.0,1.0
+chondroitin sulfate proteoglycan binding,0.0,1.0,1.0
+chondrocyte proliferation,0.0,2.0,1.0
+cellular alkene metabolic process,0.0,1.0,1.0
+cell proliferation in bone marrow,0.0,2.0,1.0
+cranial skeletal system development,0.0,1.0,1.0
+bile acid transmembrane transporter activity,0.0,2.0,1.0
+basement membrane collagen trimer,0.0,3.0,1.0
+basophil homeostasis,0.0,1.0,2.0
+beta-2-microglobulin binding,0.0,1.0,1.0
+beta-N-acetylhexosaminidase complex,0.0,1.0,1.0
+beta-catenin destruction complex binding,0.0,1.0,1.0
+bile acid receptor activity,0.0,1.0,1.0
+biological process involved in interaction with host,0.0,1.0,1.0
+cell differentiation involved in embryonic placenta development,0.0,2.0,1.0
+blastocyst formation,0.0,2.0,1.0
+blastocyst growth,0.0,1.0,1.0
+blood coagulation,0.0,1.0,1.0
+body morphogenesis,0.0,1.0,1.0
+bone growth,0.0,1.0,1.0
+branching morphogenesis of a nerve,0.0,1.0,1.0
+basal tubulobulbar complex,0.0,1.0,1.0
+basal transcription machinery binding,0.0,1.0,1.0
+basal cortex,0.0,1.0,1.0
+basal body patch,0.0,1.0,1.0
+azole transmembrane transporter activity,0.0,2.0,1.0
+azole transmembrane transport,0.0,2.0,1.0
+axonemal microtubule,0.0,1.0,1.0
+axonemal central pair projection,0.0,1.0,1.0
+axonemal central apparatus,0.0,1.0,1.0
+axonemal basal plate,0.0,1.0,1.0
+axon target recognition,0.0,1.0,1.0
+axon initial segment,0.0,1.0,1.0
+axon hillock,0.0,1.0,1.0
+axolemma,0.0,1.0,1.0
+attachment of meiotic spindle microtubules to kinetochore,0.0,1.0,1.0
+atrioventricular canal development,0.0,1.0,1.0
+asialoglycoprotein receptor activity,0.0,1.0,1.0
+brassinosteroid metabolic process,0.0,1.0,1.0
+brush border,0.0,1.0,1.0
+cAMP-dependent protein kinase complex,0.0,1.0,1.0
+carbon-sulfur lyase activity,0.0,9.0,1.0
+cell dedifferentiation,0.0,1.0,2.0
+cell cycle DNA replication,0.0,1.0,1.0
+cell adhesion involved in sprouting angiogenesis,0.0,1.0,1.0
+catalytic step 2 spliceosome,0.0,1.0,2.0
+catalase activity,0.0,1.0,1.0
+catagen,0.0,3.0,1.0
+carnitine transmembrane transport,0.0,2.0,1.0
+cargo receptor ligand activity,0.0,1.0,1.0
+cardiogenic plate morphogenesis,0.0,1.0,1.0
+cardiac muscle tissue growth,0.0,2.0,1.0
+cardiac chamber formation,0.0,2.0,1.0
+cardiac chamber development,0.0,2.0,1.0
+cardiac Troponin complex,0.0,1.0,1.0
+carboxy-terminal domain protein kinase complex,0.0,2.0,1.0
+carbon-oxygen lyase activity,0.0,3.0,1.0
+calcium ion binding involved in regulation of cytosolic calcium ion concentration,0.0,2.0,1.0
+carbon-carbon lyase activity,0.0,2.0,1.0
+carbon monoxide binding,0.0,1.0,1.0
+carbon dioxide transmembrane transporter activity,0.0,1.0,1.0
+carbon dioxide transmembrane transport,0.0,1.0,1.0
+carbohydrate transmembrane transporter activity,0.0,2.0,1.0
+carbohydrate transmembrane transport,0.0,3.0,1.0
+carbohydrate metabolic process,0.0,6.0,2.0
+canonical Wnt signaling pathway involved in regulation of cell proliferation,0.0,1.0,1.0
+calmodulin dependent kinase signaling pathway,0.0,1.0,1.0
+calmodulin binding,0.0,1.0,1.0
+calcium-dependent carbohydrate binding,0.0,1.0,1.0
+calcium ion sequestering activity,0.0,1.0,1.0
+calcium ion sensor activity,0.0,1.0,1.0
+calcium ion import into sarcoplasmic reticulum,0.0,1.0,1.0
+cranial nerve structural organization,0.0,4.0,1.0
+cross-receptor inhibition within G protein-coupled receptor heterodimer,0.0,1.0,1.0
+general adaptation syndrome,0.0,1.0,1.0
+execution phase of necroptosis,0.0,1.0,1.0
+estrogen binding,0.0,1.0,1.0
+ether metabolic process,0.0,1.0,2.0
+eukaryotic translation elongation factor 1 complex,0.0,1.0,1.0
+eukaryotic translation initiation factor 2 complex,0.0,1.0,1.0
+eukaryotic translation initiation factor 4F complex,0.0,1.0,1.0
+excretion,0.0,3.0,1.0
+exocyst assembly,0.0,1.0,1.0
+endothelin production,0.0,1.0,1.0
+exon-exon junction complex,0.0,1.0,1.0
+exon-exon junction complex binding,0.0,1.0,1.0
+exon-exon junction subcomplex mago-y14,0.0,1.0,1.0
+"extracellular matrix constituent, lubricant activity",0.0,1.0,1.0
+extracellular matrix structural constituent conferring compression resistance,0.0,1.0,1.0
+extracellular matrix-cell signaling,0.0,1.0,2.0
+establishment or maintenance of polarity of follicular epithelium,0.0,1.0,1.0
+establishment or maintenance of neuroblast polarity,0.0,1.0,1.0
+establishment or maintenance of monopolar cell polarity,0.0,1.0,1.0
+establishment or maintenance of bipolar cell polarity,0.0,1.0,1.0
+establishment of tissue polarity,0.0,1.0,1.0
+establishment of sister chromatid cohesion,0.0,2.0,1.0
+establishment of protein-containing complex localization to telomere,0.0,1.0,2.0
+establishment of RNA localization,0.0,2.0,1.0
+epsilon DNA polymerase complex,0.0,1.0,1.0
+epithelium migration,0.0,1.0,1.0
+epithelial cell proliferation involved in prostatic bud elongation,0.0,1.0,1.0
+epithelial cell morphogenesis involved in placental branching,0.0,1.0,1.0
+epithelial cell maturation involved in prostate gland development,0.0,1.0,1.0
+epidermal cell division,0.0,1.0,1.0
+epicardium morphogenesis,0.0,1.0,1.0
+eosinophil homeostasis,0.0,1.0,2.0
+enzyme-substrate adaptor activity,0.0,2.0,1.0
+extracellular organelle,0.0,1.0,2.0
+eye pigmentation,0.0,1.0,1.0
+fatty acid alpha-hydroxylase activity,0.0,1.0,1.0
+formaldehyde metabolic process,0.0,2.0,1.0
+gamma-tubulin small complex,0.0,1.0,1.0
+gamma-secretase complex,0.0,1.0,1.0
+gamma-catenin binding,0.0,1.0,1.0
+gamma DNA polymerase complex,0.0,1.0,1.0
+gamete generation,0.0,2.0,2.0
+galactoside binding,0.0,1.0,1.0
+futile creatine cycle,0.0,1.0,1.0
+fusion of virus membrane with host plasma membrane,0.0,1.0,1.0
+fungiform papilla morphogenesis,0.0,1.0,1.0
+fungiform papilla development,0.0,1.0,1.0
+fucosylation,0.0,2.0,1.0
+fourth ventricle development,0.0,1.0,1.0
+formation of anatomical boundary,0.0,1.0,1.0
+formate metabolic process,0.0,1.0,1.0
+foregut morphogenesis,0.0,1.0,1.0
+fatty acid binding,0.0,1.0,1.0
+forebrain ventricular zone progenitor cell division,0.0,1.0,1.0
+follicular dendritic cell activation,0.0,1.0,1.0
+folic acid receptor activity,0.0,1.0,1.0
+floor plate formation,0.0,1.0,1.0
+flippase activity,0.0,2.0,1.0
+fibroblast growth factor production,0.0,2.0,1.0
+fibroblast activation,0.0,1.0,1.0
+fibrinogen binding,0.0,1.0,1.0
+ferritin receptor activity,0.0,1.0,1.0
+ferric iron binding,0.0,1.0,1.0
+female sex determination,0.0,1.0,1.0
+female meiotic nuclear division,0.0,2.0,1.0
+fatty acid transmembrane transporter activity,0.0,2.0,1.0
+fatty acid elongase complex,0.0,1.0,2.0
+entrainment of circadian clock,0.0,1.0,2.0
+endothelial microparticle,0.0,1.0,1.0
+cuticular plate,0.0,1.0,1.0
+dentate gyrus development,0.0,1.0,1.0
+denatured protein binding,0.0,1.0,1.0
+dendritic cell antigen processing and presentation,0.0,4.0,1.0
+dendritic spine head,0.0,1.0,1.0
+dendritic spine neck,0.0,1.0,1.0
+dendritic transport of ribonucleoprotein complex,0.0,1.0,1.0
+dense core granule priming,0.0,1.0,1.0
+deoxyhypusine monooxygenase activity,0.0,1.0,1.0
+endosome to lysosome transport,0.0,3.0,1.0
+deoxyribonucleotide binding,0.0,1.0,1.0
+dermatome development,0.0,2.0,1.0
+descending aorta development,0.0,1.0,1.0
+descending thin limb development,0.0,1.0,1.0
+detection of biotic stimulus,0.0,2.0,2.0
+detection of endogenous stimulus,0.0,1.0,2.0
+deltoid tuberosity development,0.0,1.0,1.0
+delta DNA polymerase complex,0.0,1.0,1.0
+decidualization,0.0,1.0,1.0
+cytosolic tRNA wobble base thiouridylase complex,0.0,1.0,3.0
+cytosolic ribosome,0.0,2.0,1.0
+cytosolic aryl hydrocarbon receptor complex,0.0,1.0,1.0
+cytosol to endoplasmic reticulum transport,0.0,1.0,1.0
+cytosol to Golgi apparatus transport,0.0,2.0,1.0
+cytoskeletal protein-membrane anchor activity,0.0,1.0,1.0
+cytosine C-5 DNA demethylase activity,0.0,1.0,1.0
+cytoplasmic side of nuclear pore,0.0,1.0,1.0
+cytoplasmic U snRNP body,0.0,1.0,2.0
+cytoplasmic RNA surveillance,0.0,1.0,1.0
+cytokine precursor processing,0.0,1.0,1.0
+cytochrome complex,0.0,1.0,1.0
+cyclin-dependent protein kinase activating kinase holoenzyme complex,0.0,1.0,1.0
+cyclase regulator activity,0.0,1.0,1.0
+detection of stimulus involved in sensory perception,0.0,1.0,1.0
+detoxification of cadmium ion,0.0,1.0,1.0
+detoxification of hydrogen peroxide,0.0,1.0,1.0
+dynein light intermediate chain binding,0.0,1.0,1.0
+endoplasmic reticulum palmitoyltransferase complex,0.0,1.0,1.0
+endoplasmic reticulum localization,0.0,2.0,1.0
+endoplasmic reticulum chaperone complex,0.0,1.0,1.0
+endoplasmic reticulum Sec complex,0.0,1.0,2.0
+endocrine pancreas development,0.0,3.0,1.0
+endocardium formation,0.0,1.0,1.0
+embryonic process involved in female pregnancy,0.0,1.0,1.0
+embryonic camera-type eye formation,0.0,2.0,1.0
+electron transfer flavoprotein complex,0.0,1.0,1.0
+egg coat formation,0.0,1.0,1.0
+egg activation,0.0,1.0,1.0
+ectopic germ cell programmed cell death,0.0,1.0,1.0
+ectodermal placode development,0.0,1.0,1.0
+early viral transcription,0.0,1.0,1.0
+dynein complex,0.0,1.0,2.0
+detoxification of mercury ion,0.0,1.0,1.0
+dynactin complex,0.0,1.0,1.0
+doxorubicin metabolic process,0.0,1.0,1.0
+double-strand break repair involved in meiotic recombination,0.0,1.0,1.0
+dolichyl-phosphate-mannose-protein mannosyltransferase activity,0.0,1.0,1.0
+distal portion of axoneme,0.0,1.0,1.0
+direct ossification,0.0,1.0,1.0
+dinitrosyl-iron complex binding,0.0,1.0,1.0
+dimethylallyl diphosphate metabolic process,0.0,1.0,1.0
+dihydrolipoyllysine-residue succinyltransferase activity,0.0,1.0,1.0
+dihydrolipoyllysine-residue acetyltransferase activity,0.0,1.0,1.0
+diet induced thermogenesis,0.0,1.0,1.0
+diencephalon morphogenesis,0.0,1.0,1.0
+development of secondary sexual characteristics,0.0,2.0,1.0
+detoxification of zinc ion,0.0,1.0,1.0
+ascorbate homeostasis,0.0,1.0,1.0
+ascending aorta morphogenesis,0.0,1.0,1.0
+ascending aorta development,0.0,1.0,1.0
+GLI-SUFU complex,0.0,1.0,1.0
+G-protein gamma-subunit binding,0.0,1.0,1.0
+G1 phase,0.0,1.0,1.0
+GAIT complex,0.0,1.0,1.0
+GATOR1 complex,0.0,1.0,1.0
+GATOR2 complex,0.0,1.0,1.0
+GET complex,0.0,1.0,1.0
+GPI-anchor transamidase complex,0.0,1.0,2.0
+Derlin-1 retrotranslocation complex,0.0,1.0,2.0
+GTP-dependent protein binding,0.0,1.0,1.0
+Gemini of coiled bodies,0.0,1.0,1.0
+Golgi localization,0.0,2.0,1.0
+Golgi to secretory granule transport,0.0,1.0,1.0
+Golgi transport complex,0.0,1.0,1.0
+HAUS complex,0.0,1.0,1.0
+G-protein beta/gamma-subunit complex,0.0,1.0,1.0
+G protein activity,0.0,1.0,1.0
+Fanconi anaemia nuclear complex,0.0,1.0,1.0
+FBXO family protein binding,0.0,1.0,1.0
+FAT10 activating enzyme activity,0.0,1.0,1.0
+FAR/SIN/STRIPAK complex,0.0,1.0,1.0
+FANCM-MHF complex,0.0,1.0,1.0
+Elg1 RFC-like complex,0.0,1.0,1.0
+ESCRT-0 complex,0.0,1.0,1.0
+ESCRT III complex,0.0,1.0,2.0
+ESCRT II complex,0.0,1.0,2.0
+ESCRT I complex,0.0,1.0,2.0
+ER ubiquitin ligase complex,0.0,1.0,2.0
+EKC/KEOPS complex,0.0,1.0,1.0
+EARP complex,0.0,1.0,1.0
+Dsl1/NZR complex,0.0,1.0,2.0
+Dom34-Hbs1 complex,0.0,1.0,1.0
+HIR complex,0.0,1.0,1.0
+HSP90-CDC37 chaperone complex,0.0,1.0,1.0
+I-kappaB/NF-kappaB complex,0.0,1.0,1.0
+MAML1-RBP-Jkappa- ICN1 complex,0.0,1.0,1.0
+NF-kappaB complex,0.0,1.0,1.0
+NEDD8 activating enzyme activity,0.0,1.0,1.0
+NADPH peroxidase activity,0.0,1.0,1.0
+Myb complex,0.0,1.0,1.0
+MutSbeta complex,0.0,1.0,2.0
+Mullerian duct regression,0.0,1.0,2.0
+Mre11 complex,0.0,1.0,1.0
+Mpp10 complex,0.0,1.0,1.0
+Mon1-Ccz1 complex,0.0,1.0,1.0
+MWP complex,0.0,1.0,1.0
+MMXD complex,0.0,1.0,1.0
+MIS12/MIND type complex,0.0,1.0,1.0
+MCM8-MCM9 complex,0.0,1.0,1.0
+MCM complex binding,0.0,1.0,1.0
+Lsm2-8 complex,0.0,1.0,1.0
+IPAF inflammasome complex,0.0,1.0,1.0
+Lsm1-7-Pat1 complex,0.0,1.0,1.0
+Leydig cell proliferation,0.0,1.0,1.0
+Lewy body corona,0.0,1.0,1.0
+Lewy body core,0.0,1.0,1.0
+Las1 complex,0.0,1.0,1.0
+Ku70:Ku80 complex,0.0,1.0,1.0
+Ire1 complex,0.0,1.0,2.0
+IkappaB kinase complex binding,0.0,1.0,1.0
+IkappaB kinase complex,0.0,1.0,1.0
+IgM immunoglobulin complex,0.0,1.0,1.0
+ISG15 activating enzyme activity,0.0,1.0,1.0
+IRES-dependent viral translational initiation,0.0,1.0,1.0
+IRE1-TRAF2-ASK1 complex,0.0,1.0,2.0
+IRE1-RACK1-PP2A complex,0.0,1.0,1.0
+Derlin-1-VIMP complex,0.0,1.0,2.0
+Dbf4-dependent protein kinase complex,0.0,1.0,1.0
+arsenate reductase activity,0.0,1.0,1.0
+ATP-dependent protein binding,0.0,1.0,1.0
+ASTRA complex,0.0,1.0,1.0
+ATP-dependent DNA damage sensor activity,0.0,1.0,2.0
+ATP-dependent DNA/DNA annealing activity,0.0,1.0,1.0
+ATP-dependent chromatin remodeler activity,0.0,1.0,1.0
+ATP-dependent histone chaperone activity,0.0,1.0,1.0
+ATP-dependent peptidase activity,0.0,1.0,1.0
+ATP-dependent protein disaggregase activity,0.0,1.0,1.0
+DUBm complex,0.0,2.0,1.0
+ATP-dependent protein folding chaperone,0.0,1.0,1.0
+ATPase-coupled monoatomic cation transmembrane transporter activity,0.0,6.0,1.0
+AnxA2-p11 complex,0.0,1.0,1.0
+Arp2/3 protein complex,0.0,1.0,1.0
+B cell homeostatic proliferation,0.0,1.0,1.0
+B cell receptor complex,0.0,1.0,1.0
+ASAP complex,0.0,1.0,1.0
+AP-type membrane coat adaptor complex,0.0,4.0,1.0
+AP-3 adaptor complex binding,0.0,1.0,1.0
+AP-2 adaptor complex binding,0.0,1.0,1.0
+AP-1 adaptor complex binding,0.0,1.0,1.0
+AIP1-IRE1 complex,0.0,1.0,1.0
+AIM2 inflammasome complex,0.0,1.0,1.0
+ADP-ribosylglutamate hydrolase activity,0.0,1.0,1.0
+ADP-ribosyl cyclase activity,0.0,1.0,1.0
+ADP-D-ribose binding,0.0,1.0,2.0
+A band,0.0,1.0,1.0
+"6-phosphofructo-2-kinase/fructose-2,6-biphosphatase complex",0.0,1.0,1.0
+4-hydroxybutyrate receptor activity,0.0,1.0,1.0
+4-aminobutyrate transaminase complex,0.0,1.0,1.0
+3M complex,0.0,1.0,1.0
+"3-methylcrotonyl-CoA carboxylase complex, mitochondrial",0.0,1.0,1.0
+3'-phosphoadenosine 5'-phosphosulfate binding,0.0,1.0,1.0
+B cell tolerance induction,0.0,2.0,1.0
+BAD-BCL-2 complex,0.0,1.0,1.0
+BAK complex,0.0,1.0,1.0
+CRLF-CLCF1 complex,0.0,1.0,1.0
+DNA-dependent protein kinase-DNA ligase 4 complex,0.0,1.0,1.0
+DNA-dependent protein kinase complex,0.0,1.0,1.0
+DNA transposition,0.0,1.0,1.0
+DNA topoisomerase III-beta-TDRD3 complex,0.0,1.0,1.0
+DNA recombinase complex,0.0,1.0,1.0
+DNA recombinase auxiliary factor complex,0.0,1.0,1.0
+DNA ligase IV complex,0.0,1.0,1.0
+DNA ligase III-XRCC1 complex,0.0,1.0,2.0
+DNA demethylase activity,0.0,1.0,1.0
+DNA clamp unloader activity,0.0,1.0,2.0
+DNA clamp loader activity,0.0,1.0,1.0
+DBIRD complex,0.0,1.0,1.0
+CURI complex,0.0,1.0,1.0
+CSF1-CSF1R complex,0.0,1.0,1.0
+CRD-mediated mRNA stability complex,0.0,1.0,1.0
+BAT3 complex,0.0,1.0,1.0
+COPII receptor activity,0.0,1.0,1.0
+CNTFR-CLCF1 complex,0.0,1.0,1.0
+CIA complex,0.0,1.0,1.0
+CCR4-NOT complex binding,0.0,1.0,1.0
+CAK-ERCC2 complex,0.0,1.0,1.0
+CAF-1 complex,0.0,1.0,1.0
+CAAX-protein geranylgeranyltransferase complex,0.0,1.0,1.0
+C21-steroid hormone biosynthetic process,0.0,2.0,1.0
+Bcl3-Bcl10 complex,0.0,1.0,1.0
+BRCA2-MAGE-D1 complex,0.0,1.0,1.0
+BLOC-2 complex binding,0.0,1.0,1.0
+BBSome binding,0.0,1.0,1.0
+BAX complex,0.0,1.0,1.0
+BAT3 complex binding,0.0,1.0,1.0
+NLRP1 inflammasome complex,0.0,1.0,1.0
+NLRP6 inflammasome complex,0.0,1.0,1.0
+NLS-dependent protein nuclear import complex,0.0,1.0,1.0
+activin A complex,0.0,1.0,1.0
+actin cap,0.0,1.0,1.0
+actin filament binding,0.0,2.0,1.0
+actin filament severing,0.0,1.0,1.0
+activation of innate immune response,0.0,1.0,1.0
+activation of prostate induction by androgen receptor signaling pathway,0.0,1.0,2.0
+active transmembrane transporter activity,0.0,3.0,1.0
+actomyosin contractile ring organization,0.0,2.0,1.0
+NOS2-CD74 complex,0.0,1.0,1.0
+acyl binding,0.0,1.0,1.0
+acyl carnitine transmembrane transport,0.0,1.0,1.0
+acyl carrier activity,0.0,1.0,1.0
+acyltransferase activity,0.0,1.0,1.0
+adaptive immune memory response,0.0,3.0,1.0
+adenyl-nucleotide exchange factor activity,0.0,1.0,1.0
+acrosomal matrix,0.0,1.0,1.0
+acetolactate synthase complex,0.0,1.0,1.0
+acetate metabolic process,0.0,2.0,1.0
+acetate ester transmembrane transporter activity,0.0,1.0,1.0
+[protein]-asparagine 3-dioxygenase activity,0.0,1.0,1.0
+Wnt-protein binding,0.0,1.0,1.0
+Wnt signalosome,0.0,1.0,1.0
+WASH complex,0.0,1.0,1.0
+VEGF-A complex,0.0,1.0,1.0
+VCP-NSFL1C complex,0.0,1.0,1.0
+VCP-NPL4-UFD1 AAA ATPase complex,0.0,1.0,3.0
+UTP-C complex,0.0,1.0,1.0
+USH2 complex,0.0,1.0,1.0
+URM1 activating enzyme activity,0.0,1.0,1.0
+UFM1 activating enzyme activity,0.0,1.0,1.0
+UDP-N-acetylglucosamine transferase complex,0.0,1.0,3.0
+U2AF complex,0.0,1.0,1.0
+adiponectin binding,0.0,1.0,2.0
+adrenal cortex development,0.0,1.0,1.0
+adrenal cortex formation,0.0,1.0,1.0
+angiostatin binding,0.0,1.0,1.0
+arginyl-tRNA--protein transferase activity,0.0,1.0,1.0
+arachidonic acid metabolite production involved in inflammatory response,0.0,1.0,1.0
+apoptotic process involved in luteolysis,0.0,1.0,1.0
+apoptosome,0.0,1.0,1.0
+apolipoprotein B mRNA editing enzyme complex,0.0,1.0,1.0
+apical tubulobulbar complex,0.0,1.0,1.0
+apical pole of neuron,0.0,1.0,1.0
+antral ovarian follicle growth,0.0,1.0,3.0
+antigen processing and presentation of peptide or polysaccharide antigen via MHC class II,0.0,2.0,1.0
+antigen processing and presentation of peptide antigen,0.0,4.0,1.0
+antigen processing and presentation of exogenous antigen,0.0,2.0,1.0
+antigen processing and presentation of endogenous antigen,0.0,1.0,1.0
+antigen processing and presentation following phagocytosis,0.0,1.0,1.0
+animal organ formation,0.0,6.0,1.0
+angiogenin-PRI complex,0.0,1.0,1.0
+advanced glycation end-product receptor activity,0.0,1.0,1.0
+androgen metabolic process,0.0,2.0,1.0
+androgen binding,0.0,1.0,1.0
+anaphase-promoting complex binding,0.0,1.0,1.0
+amyloid-beta clearance by cellular catabolic process,0.0,1.0,1.0
+ammon gyrus development,0.0,1.0,1.0
+aminoacyl-tRNA synthetase multienzyme complex,0.0,1.0,2.0
+amino acid metabolic process,0.0,9.0,1.0
+amine transmembrane transporter activity,0.0,1.0,1.0
+amide catabolic process,0.0,5.0,1.0
+alpha-catenin binding,0.0,1.0,1.0
+alpha-2 macroglobulin receptor activity,0.0,1.0,1.0
+alkanesulfonate binding,0.0,1.0,1.0
+aldosterone metabolic process,0.0,1.0,2.0
+aggressive behavior,0.0,2.0,1.0
+TTT Hsp90 cochaperone complex,0.0,1.0,1.0
+TSC1-TSC2 complex binding,0.0,1.0,1.0
+TSC1-TSC2 complex,0.0,1.0,1.0
+RNA polymerase I transcription regulator complex,0.0,2.0,2.0
+Rix1 complex,0.0,1.0,1.0
+RecQ family helicase-topoisomerase III complex,0.0,1.0,1.0
+Rad51C-XRCC3 complex,0.0,1.0,2.0
+Rad17 RFC-like complex,0.0,1.0,1.0
+Rab-protein geranylgeranyltransferase complex,0.0,1.0,1.0
+RZZ complex,0.0,1.0,1.0
+RPAP3/R2TP/prefoldin-like complex,0.0,1.0,1.0
+RNA-templated viral transcription,0.0,1.0,1.0
+RNA-3'-phosphate cyclase activity,0.0,1.0,1.0
+RNA sequestering activity,0.0,1.0,1.0
+RNA polymerase III transcription regulator complex,0.0,2.0,1.0
+RNA polymerase II transcription repressor complex,0.0,4.0,1.0
+RNA polymerase II sequence-specific DNA-binding transcription factor recruiting activity,0.0,1.0,1.0
+RNA polymerase II general transcription initiation factor activity,0.0,1.0,1.0
+RNA polymerase I general transcription initiation factor activity,0.0,1.0,1.0
+S-adenosylmethionine metabolic process,0.0,2.0,1.0
+RNA nuclear export complex,0.0,1.0,1.0
+RNA helicase activity,0.0,2.0,2.0
+RAVE complex,0.0,1.0,1.0
+R2TP complex,0.0,1.0,1.0
+PCSK9-LDLR complex,0.0,1.0,1.0
+PCSK9-AnxA2 complex,0.0,1.0,1.0
+PCNA-p21 complex,0.0,1.0,1.0
+PCNA complex,0.0,1.0,1.0
+PAN complex,0.0,1.0,1.0
+P-type transmembrane transporter activity,0.0,1.0,1.0
+P-TEFb complex binding,0.0,1.0,1.0
+NuRD complex binding,0.0,1.0,1.0
+NuA4 histone acetyltransferase complex binding,0.0,1.0,1.0
+Ndc80 complex,0.0,1.0,1.0
+S-adenosyl-L-methionine transmembrane transport,0.0,2.0,1.0
+S-nitrosoglutathione binding,0.0,1.0,1.0
+TRC complex,0.0,1.0,1.0
+Shu complex,0.0,1.0,1.0
+TRAMP complex,0.0,1.0,1.0
+TRAF2-GSTP1 complex,0.0,1.0,1.0
+TORC2 complex binding,0.0,1.0,1.0
+TFIIH-class transcription factor complex binding,0.0,1.0,1.0
+TCR signalosome,0.0,1.0,1.0
+TAP complex binding,0.0,1.0,1.0
+TAP complex,0.0,1.0,2.0
+TAP binding,0.0,2.0,1.0
+T cell receptor binding,0.0,1.0,1.0
+T cell antigen processing and presentation,0.0,1.0,1.0
+Swi5-Swi2 complex,0.0,1.0,1.0
+Swi5-Sfr1 complex,0.0,1.0,2.0
+Spemann organizer formation,0.0,1.0,2.0
+Slx1-Slx4 complex,0.0,1.0,1.0
+Sertoli cell proliferation,0.0,1.0,1.0
+S-shaped body morphogenesis,0.0,1.0,1.0
+Sertoli cell fate commitment,0.0,1.0,1.0
+Sertoli cell development,0.0,1.0,1.0
+Sec62/Sec63 complex,0.0,1.0,2.0
+Sec61 translocon complex binding,0.0,1.0,1.0
+Schmidt-Lanterman incisure,0.0,1.0,1.0
+SUMO activating enzyme complex,0.0,1.0,2.0
+SUMO activating enzyme activity,0.0,1.0,1.0
+SREBP-SCAP complex,0.0,1.0,1.0
+SOSS complex,0.0,1.0,1.0
+SNARE binding,0.0,1.0,1.0
+SNAP receptor activity,0.0,1.0,1.0
+SMN-Gemin2 complex,0.0,1.0,1.0
+SMC loading complex,0.0,1.0,1.0
+SCF ubiquitin ligase complex binding,0.0,1.0,1.0
+gap junction-mediated intercellular transport,0.0,1.0,1.0
+genomic imprinting,0.0,2.0,1.0
+phosphopantothenoylcysteine decarboxylase complex,0.0,1.0,2.0
+negative regulation of organic acid transport,0.0,3.0,1.0
+negative regulation of nervous system process,0.0,1.0,1.0
+negative regulation of neuron projection arborization,0.0,1.0,1.0
+negative regulation of neurotransmitter transport,0.0,1.0,1.0
+negative regulation of nitrogen compound metabolic process,0.0,2.0,2.0
+negative regulation of nucleobase-containing compound transport,0.0,1.0,1.0
+negative regulation of oocyte development,0.0,1.0,1.0
+negative regulation of ovarian follicle development,0.0,1.0,2.0
+negative regulation of lipid binding,0.0,1.0,2.0
+negative regulation of oxidative phosphorylation uncoupler activity,0.0,1.0,1.0
+negative regulation of oxidoreductase activity,0.0,3.0,2.0
+negative regulation of parkin-mediated stimulation of mitophagy in response to mitochondrial depolarization,0.0,1.0,2.0
+negative regulation of penile erection,0.0,1.0,2.0
+negative regulation of plasma lipoprotein oxidation,0.0,1.0,1.0
+negative regulation of production of molecular mediator of immune response,0.0,2.0,1.0
+negative regulation of muscle hypertrophy,0.0,2.0,1.0
+negative regulation of muscle contraction,0.0,2.0,1.0
+negative regulation of multicellular organism growth,0.0,1.0,2.0
+negative regulation of mucus secretion,0.0,1.0,1.0
+negative regulation of morphogenesis of an epithelium,0.0,1.0,1.0
+negative regulation of mitochondrial fission,0.0,1.0,1.0
+negative regulation of mitochondrial depolarization,0.0,1.0,1.0
+negative regulation of mini excitatory postsynaptic potential,0.0,1.0,1.0
+negative regulation of metanephric comma-shaped body morphogenesis,0.0,1.0,1.0
+negative regulation of metanephric S-shaped body morphogenesis,0.0,1.0,1.0
+negative regulation of mesenchymal cell proliferation involved in ureter development,0.0,1.0,2.0
+negative regulation of mast cell apoptotic process,0.0,1.0,1.0
+negative regulation of macromolecule metabolic process,0.0,3.0,1.0
+negative regulation of lyase activity,0.0,2.0,2.0
+negative regulation of long-term synaptic depression,0.0,1.0,1.0
+negative regulation of locomotion involved in locomotory behavior,0.0,1.0,2.0
+negative regulation of lipid transport,0.0,1.0,2.0
+negative regulation of prostatic bud formation,0.0,1.0,1.0
+negative regulation of protein binding,0.0,4.0,2.0
+negative regulation of receptor recycling,0.0,1.0,1.0
+negative regulation of toll-like receptor 5 signaling pathway,0.0,1.0,1.0
+neural fold formation,0.0,1.0,1.0
+neural fold elevation formation,0.0,1.0,1.0
+neural crest formation,0.0,2.0,1.0
+nerve development,0.0,2.0,1.0
+nephron development,0.0,3.0,1.0
+negative regulation of viral transcription,0.0,1.0,2.0
+negative regulation of vesicle fusion,0.0,1.0,1.0
+negative regulation of ventricular cardiac muscle cell action potential,0.0,1.0,1.0
+negative regulation of vasoconstriction,0.0,1.0,1.0
+negative regulation of ureter smooth muscle cell differentiation,0.0,1.0,1.0
+negative regulation of type B pancreatic cell development,0.0,1.0,1.0
+negative regulation of trophoblast cell migration,0.0,1.0,3.0
+negative regulation of translational initiation in response to stress,0.0,1.0,1.0
+negative regulation of toll-like receptor signaling pathway,0.0,2.0,1.0
+negative regulation of toll-like receptor 2 signaling pathway,0.0,1.0,1.0
+negative regulation of relaxation of muscle,0.0,1.0,1.0
+negative regulation of tissue remodeling,0.0,1.0,2.0
+negative regulation of thyroid gland epithelial cell proliferation,0.0,1.0,2.0
+negative regulation of telomere maintenance in response to DNA damage,0.0,1.0,1.0
+negative regulation of syncytium formation by plasma membrane fusion,0.0,1.0,1.0
+negative regulation of synaptic vesicle clustering,0.0,1.0,1.0
+negative regulation of synaptic transmission,0.0,5.0,1.0
+negative regulation of synapse maturation,0.0,1.0,1.0
+negative regulation of sodium-dependent phosphate transport,0.0,1.0,1.0
+negative regulation of single-species biofilm formation,0.0,1.0,2.0
+negative regulation of short-term synaptic potentiation,0.0,1.0,1.0
+negative regulation of response to oxidative stress,0.0,1.0,1.0
+negative regulation of response to biotic stimulus,0.0,4.0,2.0
+negative regulation of renal phosphate excretion,0.0,1.0,1.0
+negative regulation of renal albumin absorption,0.0,1.0,1.0
+negative regulation of lipid storage,0.0,2.0,1.0
+negative regulation of ligase activity,0.0,1.0,2.0
+neuroblast division,0.0,3.0,1.0
+negative regulation of branching morphogenesis of a nerve,0.0,1.0,2.0
+negative regulation of apoptotic process involved in development,0.0,3.0,1.0
+negative regulation of behavior,0.0,1.0,2.0
+negative regulation of binding of sperm to zona pellucida,0.0,1.0,2.0
+negative regulation of bone development,0.0,1.0,2.0
+negative regulation of bone trabecula formation,0.0,1.0,1.0
+negative regulation of branching involved in ureteric bud morphogenesis,0.0,1.0,1.0
+negative regulation of calcium ion binding,0.0,1.0,1.0
+negative regulation of leukocyte migration,0.0,6.0,2.0
+negative regulation of cell activation,0.0,3.0,3.0
+negative regulation of cell communication,0.0,1.0,2.0
+negative regulation of cell differentiation involved in embryonic placenta development,0.0,1.0,1.0
+negative regulation of cellular response to hypoxia,0.0,1.0,2.0
+negative regulation of cellular response to testosterone stimulus,0.0,1.0,2.0
+negative regulation of chemotaxis,0.0,6.0,1.0
+negative regulation of antigen processing and presentation,0.0,3.0,2.0
+negative regulation of activation-induced cell death of T cells,0.0,1.0,1.0
+"1-(4-iodo-2,5-dimethoxyphenyl)propan-2-amine binding",0.0,1.0,2.0
+negative regulation of Wnt signaling pathway involved in heart development,0.0,1.0,2.0
+negative regulation of Wnt protein secretion,0.0,1.0,1.0
+negative regulation of NMDA glutamate receptor activity,0.0,1.0,1.0
+negative regulation of NF-kappaB transcription factor activity,0.0,1.0,1.0
+negative regulation of GTPase activity,0.0,1.0,1.0
+negative regulation of GTP binding,0.0,1.0,1.0
+negative regulation of DNA repair,0.0,1.0,1.0
+negative regulation of CREB transcription factor activity,0.0,1.0,1.0
+negative regulation of ATPase-coupled calcium transmembrane transporter activity,0.0,1.0,1.0
+negative regulation of 3'-UTR-mediated mRNA stabilization,0.0,1.0,1.0
+negative regulation by virus of viral protein levels in host cell,0.0,1.0,1.0
+negative regulation by host of viral glycoprotein metabolic process,0.0,1.0,2.0
+negative regulation by host of viral genome replication,0.0,1.0,2.0
+negative regulation by host of viral exo-alpha-sialidase activity,0.0,1.0,1.0
+"negative regulation of circadian sleep/wake cycle, sleep",0.0,2.0,1.0
+negative regulation of coagulation,0.0,1.0,2.0
+negative regulation of corticotropin secretion,0.0,1.0,1.0
+negative regulation of germ cell proliferation,0.0,1.0,2.0
+negative regulation of lens fiber cell differentiation,0.0,1.0,1.0
+negative regulation of kidney development,0.0,2.0,2.0
+negative regulation of isotype switching,0.0,2.0,1.0
+negative regulation of intralumenal vesicle formation,0.0,1.0,1.0
+negative regulation of intracellular transport,0.0,3.0,2.0
+negative regulation of insulin secretion involved in cellular response to glucose stimulus,0.0,1.0,1.0
+negative regulation of hormone metabolic process,0.0,1.0,2.0
+negative regulation of hh target transcription factor activity,0.0,1.0,1.0
+negative regulation of hepatocyte differentiation,0.0,1.0,1.0
+negative regulation of hemopoiesis,0.0,1.0,2.0
+negative regulation of helicase activity,0.0,1.0,3.0
+negative regulation of hair cycle,0.0,1.0,1.0
+negative regulation of gonadotropin secretion,0.0,2.0,1.0
+negative regulation of germinal center formation,0.0,1.0,1.0
+negative regulation of flagellated sperm motility,0.0,1.0,1.0
+negative regulation of corticotropin-releasing hormone receptor activity,0.0,1.0,1.0
+negative regulation of fibroblast growth factor receptor signaling pathway involved in neural plate anterior/posterior pattern formation,0.0,1.0,1.0
+negative regulation of fibrinolysis,0.0,1.0,1.0
+negative regulation of execution phase of apoptosis,0.0,1.0,1.0
+negative regulation of establishment of protein-containing complex localization to telomere,0.0,1.0,1.0
+negative regulation of establishment of Sertoli cell barrier,0.0,1.0,1.0
+negative regulation of establishment of RNA localization to telomere,0.0,1.0,1.0
+negative regulation of epithelial to mesenchymal transition,0.0,2.0,1.0
+negative regulation of epidermis development,0.0,1.0,1.0
+negative regulation of epidermal growth factor-activated receptor activity,0.0,1.0,1.0
+negative regulation of entry of bacterium into host cell,0.0,1.0,1.0
+negative regulation of embryonic development,0.0,1.0,2.0
+negative regulation of dendritic spine development,0.0,1.0,1.0
+negative regulation of dendrite development,0.0,1.0,1.0
+negative regulation of cytosolic calcium ion concentration,0.0,1.0,1.0
+neural plate pattern specification,0.0,1.0,1.0
+neurofilament,0.0,1.0,1.0
+geranylgeranyl reductase activity,0.0,1.0,1.0
+pICln-Sm protein complex,0.0,1.0,2.0
+oxidoreduction-driven active transmembrane transporter activity,0.0,4.0,2.0
+oxygen carrier activity,0.0,1.0,1.0
+oxygen metabolic process,0.0,2.0,1.0
+oxygen sensor activity,0.0,1.0,1.0
+pH elevation,0.0,1.0,1.0
+pH reduction,0.0,1.0,1.0
+palmitoyl hydrolase activity,0.0,1.0,1.0
+ovarian follicle atresia,0.0,1.0,1.0
+paraferritin complex,0.0,1.0,1.0
+paramesonephric duct development,0.0,1.0,1.0
+paranode region of axon,0.0,1.0,1.0
+paraspeckles,0.0,1.0,1.0
+parental behavior,0.0,1.0,1.0
+parturition,0.0,1.0,2.0
+"oxidoreductase activity, acting on the aldehyde or oxo group of donors",0.0,3.0,1.0
+"oxidoreductase activity, acting on the CH-NH2 group of donors",0.0,1.0,1.0
+"oxidoreductase activity, acting on the CH-CH group of donors",0.0,5.0,1.0
+"oxidoreductase activity, acting on single donors with incorporation of molecular oxygen",0.0,1.0,1.0
+"oxidoreductase activity, acting on other nitrogenous compounds as donors",0.0,1.0,1.0
+"oxidoreductase activity, acting on metal ions",0.0,2.0,1.0
+"oxidoreductase activity, acting on iron-sulfur proteins as donors",0.0,1.0,1.0
+"oxidoreductase activity, acting on diphenols and related substances as donors",0.0,3.0,1.0
+"oxidoreductase activity, acting on a sulfur group of donors",0.0,2.0,1.0
+"oxidoreductase activity, acting on a heme group of donors",0.0,1.0,1.0
+"oxidoreductase activity, acting on NAD(P)H",0.0,4.0,1.0
+"oxidoreductase activity, acting on CH or CH2 groups",0.0,1.0,1.0
+oxidised low-density lipoprotein particle clearance,0.0,1.0,1.0
+oxidative demethylation,0.0,1.0,1.0
+oxidative RNA demethylase activity,0.0,3.0,1.0
+ovulation from ovarian follicle,0.0,1.0,1.0
+ovulation,0.0,1.0,1.0
+passive transmembrane transporter activity,0.0,1.0,1.0
+pattern specification involved in kidney development,0.0,1.0,1.0
+penetration of cumulus oophorus,0.0,1.0,1.0
+peptidyltransferase activity,0.0,1.0,1.0
+phosphopantetheine binding,0.0,1.0,2.0
+phospholipid-hydroperoxide glutathione peroxidase activity,0.0,1.0,1.0
+pheromone binding,0.0,1.0,1.0
+phenylalanine-tRNA ligase complex,0.0,1.0,2.0
+phagophore assembly site membrane,0.0,1.0,2.0
+phagocytic cup,0.0,1.0,1.0
+peripheral B cell selection,0.0,1.0,1.0
+perinucleolar compartment,0.0,1.0,1.0
+perinuclear theca,0.0,1.0,1.0
+perinuclear endoplasmic reticulum membrane,0.0,1.0,1.0
+perinuclear endoplasmic reticulum lumen,0.0,1.0,1.0
+perichromatin fibrils,0.0,1.0,1.0
+pericentriolar material,0.0,1.0,1.0
+pericellular basket,0.0,1.0,1.0
+peptidylamidoglycolate lyase activity,0.0,1.0,1.0
+penetration of zona pellucida,0.0,1.0,2.0
+peptidyl-lysine modification to peptidyl-hypusine,0.0,1.0,1.0
+peptidyl-lysine 5-dioxygenase activity,0.0,1.0,1.0
+peptidyl-lysine 4-dioxygenase activity,0.0,1.0,1.0
+peptidyl-lysine 3-dioxygenase activity,0.0,1.0,1.0
+peptidyl-histidine dioxygenase activity,0.0,1.0,1.0
+peptidyl-cysteine S-nitrosylase activity,0.0,1.0,1.0
+peptidyl-aspartic acid 3-dioxygenase activity,0.0,1.0,1.0
+peptidyl-arginine 3-dioxygenase activity,0.0,1.0,1.0
+peptide-O-fucosyltransferase activity,0.0,1.0,1.0
+peptide receptor activity,0.0,4.0,1.0
+peptide hormone processing,0.0,8.0,1.0
+peptide hormone binding,0.0,3.0,1.0
+peptidase complex,0.0,4.0,1.0
+penile erection,0.0,1.0,1.0
+ovarian follicle rupture,0.0,1.0,1.0
+ovarian cumulus expansion,0.0,1.0,2.0
+neuronal signal transduction,0.0,1.0,1.0
+nuclear import signal receptor activity,0.0,1.0,1.0
+notochord regression,0.0,1.0,1.0
+nuclear RNA export factor complex,0.0,1.0,1.0
+nuclear RNA-directed RNA polymerase complex,0.0,1.0,1.0
+nuclear cyclin-dependent protein kinase holoenzyme complex,0.0,2.0,1.0
+nuclear exosome (RNase complex),0.0,1.0,1.0
+nuclear export signal receptor activity,0.0,1.0,1.0
+nuclear pore central transport channel,0.0,1.0,1.0
+outer mitochondrial membrane protein complex,0.0,1.0,2.0
+nuclear pore cytoplasmic filaments,0.0,1.0,1.0
+nuclear pore localization,0.0,1.0,1.0
+nuclear pore outer ring,0.0,1.0,1.0
+nuclear pre-replicative complex,0.0,1.0,4.0
+nuclear proteasome complex,0.0,1.0,1.0
+nuclear replication fork,0.0,1.0,1.0
+notochord formation,0.0,1.0,1.0
+non-lytic viral release,0.0,1.0,1.0
+non-canonical inflammasome complex,0.0,1.0,1.0
+nodal binding,0.0,1.0,1.0
+nitrogen utilization,0.0,2.0,1.0
+nitric-oxide synthase regulator activity,0.0,1.0,1.0
+nitric oxide storage,0.0,1.0,1.0
+nitric oxide production involved in inflammatory response,0.0,1.0,1.0
+nitric oxide binding,0.0,1.0,1.0
+neutrophil homeostasis,0.0,2.0,2.0
+neurotrophin receptor activity,0.0,2.0,1.0
+neurotransmitter transmembrane transporter activity,0.0,1.0,1.0
+neurotransmitter reuptake,0.0,1.0,1.0
+neurotransmitter receptor transport postsynaptic membrane to endosome,0.0,1.0,1.0
+neurotransmitter receptor regulator activity,0.0,1.0,1.0
+neurotransmitter receptor internalization,0.0,1.0,1.0
+neuronal stem cell population maintenance,0.0,1.0,1.0
+nuclear steroid receptor activity,0.0,2.0,1.0
+nuclear telomere cap complex,0.0,2.0,1.0
+nucleobase-containing compound transmembrane transporter activity,0.0,3.0,1.0
+opsin binding,0.0,1.0,1.0
+otolith development,0.0,1.0,1.0
+other organism cell membrane,0.0,1.0,1.0
+ossification involved in bone remodeling,0.0,1.0,1.0
+ossification involved in bone maturation,0.0,1.0,1.0
+osmolarity-sensing monoatomic cation channel activity,0.0,1.0,1.0
+ornithine decarboxylase regulator activity,0.0,2.0,1.0
+organophosphate ester transmembrane transporter activity,0.0,2.0,1.0
+organic substance catabolic process,0.0,8.0,2.0
+organic acid metabolic process,0.0,1.0,3.0
+organic acid binding,0.0,1.0,1.0
+organelle localization by membrane tethering,0.0,4.0,2.0
+orbitofrontal cortex development,0.0,1.0,1.0
+optic cup formation involved in camera-type eye development,0.0,1.0,1.0
+opsonization,0.0,1.0,2.0
+oocyte maturation,0.0,1.0,2.0
+nucleolar ribonuclease P complex,0.0,1.0,1.0
+omegasome,0.0,1.0,1.0
+oligosaccharyltransferase complex binding,0.0,1.0,1.0
+oligosaccharyltransferase complex,0.0,2.0,2.0
+oligosaccharide binding,0.0,1.0,1.0
+olfactory pit development,0.0,1.0,1.0
+olfactory lobe development,0.0,1.0,1.0
+olfactory cortex development,0.0,1.0,1.0
+olfactory bulb mitral cell layer development,0.0,1.0,1.0
+nucleus-vacuole junction,0.0,1.0,1.0
+nucleotide-sugar transmembrane transport,0.0,1.0,1.0
+nucleotide transmembrane transport,0.0,8.0,1.0
+nucleoside-triphosphatase regulator activity,0.0,1.0,1.0
+nucleoside transmembrane transport,0.0,2.0,1.0
+nucleolus organizer region,0.0,1.0,1.0
+nascent polypeptide-associated complex,0.0,1.0,1.0
+myosin filament,0.0,1.0,1.0
+mycotoxin catabolic process,0.0,1.0,1.0
+interleukin-13 production,0.0,2.0,1.0
+inorganic ion transmembrane transport,0.0,2.0,1.0
+insulin-like growth factor binding protein complex,0.0,2.0,2.0
+integrator complex,0.0,1.0,1.0
+integrin binding,0.0,1.0,1.0
+interchromatin granule,0.0,1.0,1.0
+interleukin-12 complex,0.0,1.0,1.0
+interleukin-15 production,0.0,1.0,1.0
+"hydrolase activity, acting on ether bonds",0.0,1.0,1.0
+interleukin-17 production,0.0,2.0,1.0
+interleukin-18 production,0.0,2.0,1.0
+interleukin-21 production,0.0,1.0,1.0
+interleukin-23 complex,0.0,1.0,1.0
+interleukin-23 production,0.0,2.0,1.0
+interleukin-3 production,0.0,2.0,1.0
+inner kinetochore,0.0,1.0,1.0
+initiation of primordial ovarian follicle growth,0.0,1.0,1.0
+inhibin binding,0.0,1.0,1.0
+inhibin B complex,0.0,1.0,1.0
+inhibin A complex,0.0,1.0,1.0
+import across plasma membrane,0.0,6.0,1.0
+immunological memory formation process,0.0,2.0,1.0
+immunoglobulin transcytosis in epithelial cells,0.0,2.0,1.0
+immunoglobulin binding,0.0,4.0,1.0
+immune response-regulating signaling pathway,0.0,2.0,1.0
+immune response-activating signaling pathway,0.0,2.0,1.0
+immune response involved in response to exogenous dsRNA,0.0,1.0,1.0
+immune response in gut-associated lymphoid tissue,0.0,1.0,1.0
+immune complex formation,0.0,1.0,1.0
+icosanoid transmembrane transporter activity,0.0,1.0,2.0
+hypoxia-inducible factor-1alpha signaling pathway,0.0,1.0,1.0
+hypothalamus development,0.0,1.0,1.0
+interleukin-33 production,0.0,1.0,1.0
+intracellular canaliculus,0.0,1.0,1.0
+intracellular ferritin complex,0.0,1.0,2.0
+kinesin complex,0.0,3.0,1.0
+lateral wall of outer hair cell,0.0,1.0,1.0
+lateral element,0.0,1.0,1.0
+lateral cell cortex,0.0,1.0,1.0
+late viral transcription,0.0,1.0,1.0
+late recombination nodule,0.0,1.0,1.0
+late endosome to vacuole transport,0.0,2.0,1.0
+late endosome to Golgi transport,0.0,1.0,1.0
+laminin-8 complex,0.0,1.0,1.0
+laminin-2 complex,0.0,1.0,1.0
+laminin-1 complex,0.0,1.0,1.0
+lactam metabolic process,0.0,1.0,1.0
+labyrinthine layer development,0.0,3.0,1.0
+kinocilium,0.0,1.0,2.0
+kinetochore adaptor activity,0.0,1.0,1.0
+kidney vasculature morphogenesis,0.0,1.0,1.0
+intraciliary transport,0.0,3.0,1.0
+keratinocyte activation,0.0,1.0,1.0
+keratin filament binding,0.0,1.0,1.0
+katanin complex,0.0,1.0,2.0
+juxtaparanode region of axon,0.0,1.0,1.0
+junctional membrane complex,0.0,1.0,1.0
+isoprenoid binding,0.0,1.0,1.0
+iron chaperone activity,0.0,1.0,1.0
+iris morphogenesis,0.0,1.0,1.0
+intramolecular oxidoreductase activity,0.0,5.0,1.0
+intramolecular lyase activity,0.0,1.0,1.0
+intramembrane lipid transporter activity,0.0,1.0,1.0
+intraciliary transport particle B,0.0,1.0,1.0
+intraciliary transport particle A binding,0.0,1.0,1.0
+intraciliary transport particle A,0.0,1.0,1.0
+hydroxyapatite binding,0.0,1.0,1.0
+"hydrolase activity, acting on ester bonds",0.0,5.0,1.0
+muscle thin filament tropomyosin,0.0,1.0,1.0
+glycosylphosphatidylinositol-mannosyltransferase I complex,0.0,1.0,1.0
+glycerophosphate shuttle,0.0,1.0,1.0
+glycocalyx,0.0,1.0,1.0
+glycogen debranching enzyme activity,0.0,1.0,1.0
+glycogen granule,0.0,1.0,1.0
+glycosylated region protein binding,0.0,1.0,2.0
+glycosylphosphatidylinositol-N-acetylglucosaminyltransferase (GPI-GnT) complex,0.0,1.0,2.0
+gonad morphogenesis,0.0,1.0,1.0
+"hydrolase activity, acting on carbon-sulfur bonds",0.0,1.0,1.0
+gonadal mesoderm development,0.0,1.0,1.0
+granulocyte macrophage colony-stimulating factor production,0.0,2.0,1.0
+granzyme A production,0.0,1.0,1.0
+granzyme B production,0.0,1.0,1.0
+granzyme-mediated programmed cell death signaling pathway,0.0,1.0,1.0
+grooming behavior,0.0,1.0,1.0
+glycerol-3-phosphate dehydrogenase complex,0.0,1.0,1.0
+glutathione-disulfide reductase (NADP) activity,0.0,1.0,1.0
+glutathione synthase activity,0.0,1.0,1.0
+glutathione peroxidase activity,0.0,1.0,1.0
+glutathione metabolic process,0.0,3.0,1.0
+glutathione dehydrogenase (ascorbate) activity,0.0,1.0,1.0
+glutamyl-tRNA(Gln) amidotransferase complex,0.0,1.0,2.0
+glutaminyl-peptide cyclotransferase activity,0.0,1.0,1.0
+glutamate-cysteine ligase complex,0.0,1.0,2.0
+glutamate binding,0.0,1.0,1.0
+glucosidase II complex,0.0,1.0,2.0
+glucose transporter complex,0.0,1.0,1.0
+glucose sensor activity,0.0,1.0,1.0
+glomerular basement membrane development,0.0,1.0,1.0
+glial cell-derived neurotrophic factor production,0.0,1.0,1.0
+germ-line sex determination,0.0,1.0,1.0
+germ cell proliferation,0.0,1.0,2.0
+growth cone membrane,0.0,1.0,1.0
+growth hormone receptor complex,0.0,1.0,1.0
+guanyl-nucleotide exchange factor adaptor activity,0.0,1.0,1.0
+hindgut morphogenesis,0.0,1.0,1.0
+"hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds",0.0,3.0,1.0
+"hydrolase activity, acting on acid sulfur-nitrogen bonds",0.0,1.0,1.0
+"hydrolase activity, acting on acid phosphorus-nitrogen bonds",0.0,2.0,1.0
+"hydrolase activity, acting on acid anhydrides",0.0,1.0,1.0
+hydrogen peroxide metabolic process,0.0,4.0,1.0
+hyaluranon cable,0.0,1.0,1.0
+host cell surface receptor binding,0.0,1.0,1.0
+hormone-mediated signaling pathway,0.0,7.0,1.0
+hormone biosynthetic process,0.0,4.0,2.0
+homologous chromosome orientation in meiotic metaphase I,0.0,1.0,1.0
+holocytochrome-c synthase activity,0.0,1.0,1.0
+histone pre-mRNA 3'end processing complex,0.0,1.0,2.0
+histone locus body,0.0,1.0,1.0
+histone acetyltransferase regulator activity,0.0,1.0,1.0
+hindbrain morphogenesis,0.0,1.0,1.0
+guanylate cyclase activity,0.0,1.0,1.0
+high-density lipoprotein particle receptor activity,0.0,1.0,1.0
+high-density lipoprotein particle clearance,0.0,1.0,1.0
+heterotrimeric G-protein binding,0.0,1.0,1.0
+heterocycle metabolic process,0.0,5.0,1.0
+hepoxilin A3 synthase activity,0.0,1.0,1.0
+hepatocyte growth factor production,0.0,1.0,1.0
+heparan sulfate proteoglycan binding,0.0,1.0,1.0
+heparan sulfate binding,0.0,1.0,1.0
+hemoglobin complex,0.0,1.0,1.0
+heme transmembrane transporter activity,0.0,1.0,1.0
+head morphogenesis,0.0,1.0,1.0
+hair cycle,0.0,1.0,1.0
+habenula development,0.0,1.0,1.0
+"guanylate cyclase complex, soluble",0.0,1.0,2.0
+leptomycin B binding,0.0,1.0,1.0
+leukocyte activation involved in immune response,0.0,2.0,1.0
+leukocyte adhesive activation,0.0,1.0,1.0
+microtubule stabilizing activity,0.0,1.0,1.0
+methyltransferase complex,0.0,3.0,1.0
+microprocessor complex,0.0,1.0,1.0
+microtubule nucleator activity,0.0,1.0,1.0
+microtubule organizing center organization,0.0,2.0,1.0
+microtubule plus end polymerase,0.0,1.0,2.0
+microtubule severing ATPase activity,0.0,1.0,1.0
+microtubule-based protein transport,0.0,1.0,1.0
+leukocyte degranulation,0.0,5.0,1.0
+microvillus,0.0,1.0,1.0
+midbrain-hindbrain boundary development,0.0,2.0,1.0
+migracytosis,0.0,1.0,1.0
+milk ejection reflex,0.0,1.0,1.0
+mineralocorticoid biosynthetic process,0.0,1.0,1.0
+minus-end directed microfilament motor activity,0.0,1.0,1.0
+methylcrotonoyl-CoA carboxylase complex,0.0,1.0,1.0
+methionine adenosyltransferase regulator activity,0.0,1.0,1.0
+metencephalon development,0.0,1.0,1.0
+mesoderm structural organization,0.0,1.0,1.0
+mesoderm migration involved in gastrulation,0.0,1.0,1.0
+mesenchymal smoothened signaling pathway involved in prostate gland development,0.0,1.0,1.0
+membranous septum morphogenesis,0.0,1.0,1.0
+membrane to membrane docking,0.0,1.0,1.0
+membrane protein dislocase activity,0.0,1.0,1.0
+membrane insertase activity,0.0,1.0,1.0
+membrane destabilizing activity,0.0,1.0,1.0
+membrane coat,0.0,2.0,2.0
+melatonin binding,0.0,1.0,2.0
+melanocyte-stimulating hormone receptor activity,0.0,1.0,1.0
+meiotic spindle pole,0.0,1.0,1.0
+meiotic spindle midzone assembly,0.0,1.0,1.0
+meiotic spindle midzone,0.0,1.0,1.0
+mitochondria-associated endoplasmic reticulum membrane,0.0,1.0,1.0
+mitochondrial DNA-directed RNA polymerase complex,0.0,1.0,1.0
+mitochondrial crista junction,0.0,1.0,1.0
+modified amino acid transmembrane transporter activity,0.0,12.0,1.0
+muscle system process,0.0,4.0,1.0
+muscle cell proliferation,0.0,1.0,1.0
+multicellular organismal locomotion,0.0,1.0,1.0
+mucus secretion,0.0,1.0,1.0
+motor behavior,0.0,1.0,1.0
+monooxygenase activity,0.0,12.0,1.0
+monocyte homeostasis,0.0,1.0,2.0
+monoatomic ion homeostasis,0.0,3.0,1.0
+molybdopterin synthase complex,0.0,1.0,2.0
+molybdopterin cofactor binding,0.0,1.0,1.0
+modulation by virus of host cellular process,0.0,1.0,2.0
+modulation by host of viral transcription,0.0,1.0,1.0
+modulation by host of viral RNA-binding transcription factor activity,0.0,1.0,1.0
+modulation by host of RNA binding by virus,0.0,1.0,1.0
+mitotic spindle astral microtubule end,0.0,1.0,1.0
+mitochondrial degradosome,0.0,1.0,1.0
+mitotic spindle assembly checkpoint MAD1-MAD2 complex,0.0,1.0,1.0
+mitotic cohesin complex,0.0,1.0,1.0
+mitotic cell cycle,0.0,4.0,1.0
+mitochondrion-derived vesicle mediated transport,0.0,1.0,1.0
+mitochondrion localization,0.0,2.0,1.0
+mitochondrial tricarboxylic acid cycle enzyme complex,0.0,3.0,1.0
+mitochondrial transmembrane transport,0.0,12.0,1.0
+mitochondrial ribonuclease P complex,0.0,1.0,1.0
+mitochondrial pyruvate dehydrogenase complex,0.0,1.0,1.0
+mitochondrial proton-transporting ATP synthase complex binding,0.0,1.0,1.0
+mitochondrial intermembrane space protein transporter complex,0.0,1.0,2.0
+mitochondrial inner membrane peptidase complex,0.0,1.0,1.0
+mitochondrial fatty acid beta-oxidation multienzyme complex,0.0,1.0,1.0
+mitochondrial endopeptidase Clp complex,0.0,1.0,1.0
+meiotic nuclear division,0.0,4.0,1.0
+meiotic metaphase chromosome alignment,0.0,1.0,1.0
+meiotic joint molecule formation,0.0,1.0,1.0
+lipopolysaccharide receptor complex,0.0,1.0,2.0
+lymphocyte anergy,0.0,1.0,1.0
+lymphangiogenesis,0.0,1.0,2.0
+luteolysis,0.0,1.0,1.0
+luteinization,0.0,1.0,1.0
+lung saccule development,0.0,2.0,1.0
+lung pattern specification process,0.0,1.0,1.0
+lung lobe morphogenesis,0.0,1.0,1.0
+lung growth,0.0,1.0,1.0
+lumenal side of membrane,0.0,3.0,1.0
+long-chain fatty acid-CoA ligase activity,0.0,3.0,1.0
+long-chain fatty acid transporter activity,0.0,1.0,1.0
+lipoyl(octanoyl) transferase activity,0.0,1.0,1.0
+lipoprotein particle mediated signaling,0.0,1.0,1.0
+lipoprotein particle,0.0,1.0,1.0
+lipoic acid binding,0.0,1.0,2.0
+mCRD-mediated mRNA stability complex,0.0,1.0,1.0
+lipid transfer activity,0.0,6.0,1.0
+lipid localization,0.0,1.0,1.0
+lipid glycosylation,0.0,1.0,1.0
+lipid digestion,0.0,1.0,1.0
+lipid antigen binding,0.0,2.0,2.0
+limb joint morphogenesis,0.0,1.0,1.0
+"ligase activity, forming phosphoric ester bonds",0.0,1.0,1.0
+"ligase activity, forming carbon-sulfur bonds",0.0,1.0,1.0
+"ligase activity, forming carbon-nitrogen bonds",0.0,10.0,1.0
+"ligase activity, forming carbon-carbon bonds",0.0,1.0,1.0
+ligamentous ossification,0.0,1.0,1.0
+leukocyte proliferation,0.0,7.0,1.0
+leukocyte migration involved in inflammatory response,0.0,1.0,1.0
+leukocyte mediated cytotoxicity,0.0,5.0,1.0
+lysophosphatidic acid binding,0.0,1.0,1.0
+mRNA cleavage factor complex,0.0,2.0,1.0
+meiotic cohesin complex,0.0,1.0,1.0
+mannosylation,0.0,1.0,1.0
+meiotic chromosome segregation,0.0,2.0,1.0
+meiotic chromosome movement towards spindle pole,0.0,1.0,1.0
+meiotic cell cycle phase transition,0.0,1.0,1.0
+meiotic cell cycle checkpoint signaling,0.0,3.0,1.0
+meiotic attachment of telomere to nuclear envelope,0.0,1.0,1.0
+meiotic DNA double-strand break processing,0.0,1.0,1.0
+mechanosensory behavior,0.0,1.0,1.0
+matrilin complex,0.0,1.0,1.0
+mating plug formation,0.0,1.0,1.0
+mating behavior,0.0,2.0,1.0
+mating,0.0,1.0,2.0
+maternal process involved in parturition,0.0,1.0,1.0
+maternal process involved in female pregnancy,0.0,1.0,1.0
+mannosyltransferase complex,0.0,1.0,1.0
+mammary gland involution,0.0,1.0,1.0
+mRNA editing complex,0.0,1.0,1.0
+mammalian oogenesis stage,0.0,1.0,1.0
+malonyl-CoA synthetase activity,0.0,1.0,1.0
+male sex determination,0.0,2.0,1.0
+male meiotic nuclear division,0.0,1.0,1.0
+male meiosis chromosome segregation,0.0,1.0,1.0
+maintenance of protein location,0.0,1.0,1.0
+maintenance of protein complex location,0.0,1.0,2.0
+macrophage tolerance induction,0.0,1.0,1.0
+macrophage migration inhibitory factor receptor complex,0.0,1.0,1.0
+macrophage colony-stimulating factor production,0.0,1.0,1.0
+macrophage antigen processing and presentation,0.0,1.0,1.0
+macromolecule transmembrane transporter activity,0.0,2.0,1.0
+macromolecule methylation,0.0,3.0,1.0
+macromolecule glycosylation,0.0,1.0,1.0
+zona pellucida receptor complex,0.0,1.0,1.0

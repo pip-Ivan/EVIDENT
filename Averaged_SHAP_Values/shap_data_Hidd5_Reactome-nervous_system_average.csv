@@ -1,0 +1,30 @@
+feature_name,importance,in_degree,out_degree
+Immune System,0.24846061024478905,3.0,1.0
+Gene expression (Transcription),0.12786128743991293,6.0,1.0
+Signal Transduction,0.10189409832187465,17.0,1.0
+Chromatin organization,0.08864006044515779,1.0,1.0
+Vesicle-mediated transport,0.06181046496036981,2.0,1.0
+Neuronal System,0.058497151260976696,4.0,1.0
+Metabolism of proteins,0.053218993119677815,8.0,1.0
+Metabolism,0.05280747491607054,15.0,1.0
+Disease,0.05159059579474273,12.0,1.0
+Cell Cycle,0.03354415365089029,4.0,1.0
+Developmental Biology,0.027579068485289533,14.0,1.0
+Cellular responses to stimuli,0.02288201822269177,2.0,1.0
+Organelle biogenesis and maintenance,0.01830637660415333,2.0,1.0
+Extracellular matrix organization,0.01190704645061199,9.0,1.0
+Metabolism of RNA,0.009496585051694938,12.0,1.0
+DNA Repair,0.009057169696499192,6.0,1.0
+DNA Replication,0.007701173400883721,2.0,1.0
+Hemostasis,0.0052376829627526714,7.0,1.0
+Transport of small molecules,0.003185990038059931,10.0,1.0
+Sensory Perception,0.0017284127810795098,4.0,1.0
+Reproduction,0.0015977352524345456,3.0,1.0
+Cell-Cell communication,0.00104399133759324,3.0,1.0
+Drug ADME,0.0007699727257865962,8.0,1.0
+Programmed Cell Death,0.00062114258708372,2.0,1.0
+Autophagy,0.00040005827829558,3.0,1.0
+Protein localization,0.00010527546684985,4.0,1.0
+Muscle contraction,5.541050377679725e-05,3.0,1.0
+Digestion and absorption,0.0,2.0,1.0
+Circadian Clock,0.0,3.0,1.0

@@ -1,0 +1,54 @@
+feature_name,importance,in_degree,out_degree
+binding,0.4446353771393271,35.0,1.0
+cellular anatomical entity,0.20602614642063832,165.0,1.0
+developmental process,0.11242616775526341,14.0,1.0
+multicellular organismal process,0.05071331888989654,38.0,1.0
+cellular process,0.041892280241880554,54.0,1.0
+transcription regulator activity,0.031149580209639954,4.0,1.0
+catalytic activity,0.030493908363667922,17.0,1.0
+ATP-dependent activity,0.021288119797527053,24.0,1.0
+response to stimulus,0.01933374385733816,15.0,1.0
+localization,0.01499320835883811,9.0,1.0
+molecular function regulator activity,0.005745533310840314,7.0,1.0
+negative regulation of biological process,0.0030291947159826935,30.0,1.0
+biological regulation,0.0023456425663227884,2.0,1.0
+growth,0.0023155615029175486,5.0,1.0
+locomotion,0.0022520701036771954,7.0,1.0
+molecular transducer activity,0.002114735105218169,1.0,1.0
+homeostatic process,0.0019110965866989671,4.0,1.0
+positive regulation of biological process,0.0018093035935664477,25.0,1.0
+biological process involved in interspecies interaction between organisms,0.001491112266936538,3.0,1.0
+immune system process,0.0013543271847614178,19.0,1.0
+regulation of biological process,0.000996101451681538,22.0,1.0
+protein-containing complex,0.0007460714935019706,147.0,1.0
+metabolic process,0.000493171704670628,23.0,1.0
+positive regulation of molecular function,0.0003946454338777319,7.0,1.0
+antioxidant activity,4.513116217443446e-05,6.0,1.0
+transporter activity,3.2298642432437686e-06,5.0,1.0
+reproductive process,9.392316505115932e-07,29.0,1.0
+pigmentation,1.8230601078266162e-07,4.0,1.0
+negative regulation of molecular function,2.706533249768671e-08,8.0,1.0
+viral process,2.3125851348880205e-08,21.0,1.0
+translation regulator activity,1.9655879996505753e-08,2.0,1.0
+regulation of molecular function,1.3514995676164426e-08,6.0,1.0
+rhythmic process,1.1678763370786077e-08,3.0,1.0
+molecular adaptor activity,4.2159843666575335e-09,2.0,1.0
+detoxification,6.58515931873728e-11,5.0,1.0
+cytoskeletal motor activity,3.639533428749646e-11,2.0,1.0
+cargo receptor activity,2.006743203326061e-11,10.0,1.0
+structural molecule activity,1.4270559144475e-12,12.0,1.0
+general transcription initiation factor activity,4.595878145520909e-13,3.0,1.0
+small molecule sensor activity,2.411890777028806e-13,6.0,1.0
+reproduction,0.0,1.0,1.0
+biological phase,0.0,2.0,1.0
+biological process involved in intraspecies interaction between organisms,0.0,1.0,1.0
+molecular template activity,0.0,1.0,1.0
+molecular tag activity,0.0,1.0,1.0
+protein-containing complex stabilizing activity,0.0,1.0,1.0
+protein-containing complex destabilizing activity,0.0,2.0,1.0
+protein folding chaperone,0.0,1.0,1.0
+membrane destabilizing activity,0.0,1.0,1.0
+modulation by host of viral molecular function,0.0,1.0,1.0
+pore-forming activity,0.0,1.0,1.0
+molecular carrier activity,0.0,6.0,1.0
+molecular sequestering activity,0.0,3.0,1.0

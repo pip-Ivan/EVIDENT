@@ -1,0 +1,31 @@
+mode,entity,entity_type,evidence_level,composite,lit_count,lit_max_relevance,lit_mean_relevance,disgenet_score,opentargets_score,clinical_trial,graph_degree,cross_view_support,n_papers,n_disease_assoc,n_opentargets,n_clinical_trials,n_graph_neighbors,best_relevance,best_similarity,best_final,best_selection,evidence_types
+retrieval_graph_llm,TCF4,gene,direct,0.6849,1.0,0.625,0.6,0.95,0.8491,1.0,0.3,0.0,5,3,1,3,9,12.5,0.9404,15.03,15.03,genetic_association=3;meta_analysis_or_systematic_review=1;mechanistic_pathway=1
+retrieval_graph_llm,DLGAP2,gene,pathway_level,0.485,1.0,0.5875,0.5625,0.7,0.3302,0.3333,0.2333,0.0,5,3,1,1,7,11.75,0.9418,14.42,14.42,genetic_association=4;indirect_or_weak=1
+retrieval_graph_llm,KANSL1,gene,direct,0.5976,1.0,0.575,0.5375,1.0,0.8147,0.3333,0.2333,0.0,5,10,1,1,7,11.5,0.9023,14.23,14.23,genetic_association=4;expression_evidence=1
+retrieval_graph_llm,CSMD1,gene,direct,0.5325,1.0,0.7375,0.63,0.6,0.5025,0.3333,0.2333,0.0,5,2,1,1,7,14.75,0.932,17.53,17.53,genetic_association=2;meta_analysis_or_systematic_review=2;clinical_biomarker=1
+retrieval_graph_llm,OTUD7A,gene,pathway_level,0.4368,1.0,0.65,0.575,0.4,0.462,0.0,0.2,0.0,5,2,1,0,6,13.0,0.9407,15.39,15.39,genetic_association=4;clinical_biomarker=1
+retrieval_graph_llm,ZDHHC8,gene,pathway_level,0.4654,1.0,0.6125,0.55,0.75,0.3696,0.0,0.2,0.0,5,2,1,0,6,12.25,0.9302,14.75,14.75,clinical_biomarker=2;genetic_association=1;mechanistic_pathway=1;meta_analysis_or_systematic_review=1
+retrieval_graph_llm,SETBP1,gene,direct,0.6307,1.0,0.625,0.56,0.65,0.815,1.0,0.3,0.0,5,2,1,3,9,12.5,0.9298,15.19,15.19,genetic_association=4;indirect_or_weak=1
+retrieval_graph_llm,ZDHHC2,gene,pathway_level,0.4463,1.0,0.575,0.53,0.6,0.4555,0.0,0.2,0.0,5,4,1,0,6,11.5,0.9332,14.06,14.06,genetic_association=3;clinical_biomarker=1;meta_analysis_or_systematic_review=1
+retrieval_graph_llm,PRODH,gene,direct,0.6053,1.0,0.5,0.4675,0.95,0.8184,0.6667,0.2667,0.0,5,7,1,2,8,10.0,0.9301,12.6,12.6,genetic_association=2;meta_analysis_or_systematic_review=1;expression_evidence=1;clinical_biomarker=1
+retrieval_graph_llm,DOK6,gene,pathway_level,0.3748,1.0,0.5875,0.5275,0.0,0.3189,0.3333,0.2333,0.0,5,0,1,1,7,11.75,0.9196,14.4,14.4,genetic_association=4;clinical_biomarker=1
+retrieval_graph_llm,learning or memory,go_term,inferred,0.2765,1.0,0.5875,0.39,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,11.75,0.9119,14.27,14.27,clinical_biomarker=2;expression_evidence=1;genetic_association=1;mechanistic_pathway=1
+retrieval_graph_llm,memory,go_term,pathway_level,0.3225,1.0,0.7125,0.6,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,14.25,0.9217,16.63,16.63,clinical_biomarker=5
+retrieval_graph_llm,synapse,go_term,pathway_level,0.3188,1.0,0.675,0.6375,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,13.5,0.9192,15.98,15.98,clinical_biomarker=2;genetic_association=1;mechanistic_pathway=1;expression_evidence=1
+retrieval_graph_llm,postsynaptic specialization,go_term,inferred,0.2395,1.0,0.4125,0.37,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,8.25,0.9156,10.87,10.87,genetic_association=2;mechanistic_pathway=2;clinical_biomarker=1
+retrieval_graph_llm,"regulation of translation at postsynapse, modulating synaptic transmission",go_term,weak_or_missing,0.0033,0.0,0.0,0.0,0.0,0.0,0.0,0.0333,0.0,0,0,0,0,1,0,0,0,0,
+retrieval_graph_llm,dendritic tree,go_term,inferred,0.2553,1.0,0.475,0.4025,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,9.5,0.9445,12.14,12.14,genetic_association=2;clinical_biomarker=2;expression_evidence=1
+retrieval_graph_llm,somatodendritic compartment,go_term,inferred,0.2615,1.0,0.4875,0.44,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,9.75,0.9166,12.43,12.43,clinical_biomarker=2;genetic_association=1;mechanistic_pathway=1;expression_evidence=1
+retrieval_graph_llm,positive regulation of neurotrophin TRK receptor signaling pathway,go_term,weak_or_missing,0.0033,0.0,0.0,0.0,0.0,0.0,0.0,0.0333,0.0,0,0,0,0,1,0,0,0,0,
+retrieval_graph_llm,neuron projection,go_term,inferred,0.2798,1.0,0.55,0.4975,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,11.0,0.901,13.41,13.41,genetic_association=3;clinical_biomarker=1;expression_evidence=1
+retrieval_graph_llm,distal axon,go_term,inferred,0.268,1.0,0.5125,0.455,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,10.25,0.9236,12.71,12.71,expression_evidence=2;mechanistic_pathway=1;genetic_association=1;clinical_biomarker=1
+retrieval_graph_llm,Transmission across Chemical Synapses,pathway,inferred,0.2608,1.0,0.5,0.4075,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,10.0,0.8925,12.41,12.41,genetic_association=3;expression_evidence=2
+retrieval_graph_llm,Neurotransmitter receptors and postsynaptic signal transmission,pathway,inferred,0.1394,0.4,0.3125,0.2687,0.0,0.0,0.0,0.1,0.0,2,0,0,0,3,6.25,0.9129,8.48,8.48,clinical_biomarker=1;mechanistic_pathway=1
+retrieval_graph_llm,Neuronal System,pathway,inferred,0.262,1.0,0.4875,0.445,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,9.75,0.9004,12.21,12.21,clinical_biomarker=2;expression_evidence=2;review_only=1
+retrieval_graph_llm,Postsynaptic nicotinic acetylcholine receptors,pathway,inferred,0.2375,1.0,0.4125,0.35,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,8.25,0.9356,10.55,10.55,mechanistic_pathway=3;genetic_association=1;indirect_or_weak=1
+retrieval_graph_llm,Axon guidance,pathway,inferred,0.296,1.0,0.625,0.51,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,12.5,0.9337,14.84,14.84,genetic_association=2;mechanistic_pathway=1;indirect_or_weak=1;expression_evidence=1
+retrieval_graph_llm,Signaling by NTRKs,pathway,weak_or_missing,0.0033,0.0,0.0,0.0,0.0,0.0,0.0,0.0333,0.0,0,0,0,0,1,0,0,0,0,
+retrieval_graph_llm,MECP2 regulates transcription factors,pathway,inferred,0.2314,0.8,0.475,0.3969,0.0,0.0,0.0,0.1667,0.0,4,0,0,0,5,9.5,0.9279,12.24,12.24,genetic_association=3;clinical_biomarker=1
+retrieval_graph_llm,Axonal growth inhibition (RHOA activation),pathway,inferred,0.2395,1.0,0.425,0.345,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,8.5,0.9601,10.89,10.89,genetic_association=2;clinical_biomarker=2;mechanistic_pathway=1
+retrieval_graph_llm,"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",pathway,weak_or_missing,0.0033,0.0,0.0,0.0,0.0,0.0,0.0,0.0333,0.0,0,0,0,0,1,0,0,0,0,
+retrieval_graph_llm,Nervous system development,pathway,pathway_level,0.3063,1.0,0.6375,0.5875,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,12.75,0.9127,15.41,15.41,expression_evidence=2;genetic_association=2;clinical_biomarker=1

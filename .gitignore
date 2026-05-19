@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.key
+
+# macOS
+.DS_Store
+
+# Large run outputs (keep only docs/ snapshot)
+output/
+ablation_output/
+neurocognitive_disorders/
+
+

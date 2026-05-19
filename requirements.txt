@@ -1,0 +1,12 @@
+pandas>=2.0
+openpyxl>=3.1
+requests>=2.31
+pydantic>=2.0
+python-dotenv>=1.0
+networkx>=3.0
+openai>=1.0
+matplotlib>=3.7
+pyvis>=0.3
+numpy>=1.24
+sentence-transformers>=2.2
+# Open Targets + ClinicalTrials.gov use requests (no extra key needed)

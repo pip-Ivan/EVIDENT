@@ -1,0 +1,4 @@
+feature_name,importance,in_degree,out_degree
+cellular_component,0.823838475784072,2.0,1.0
+molecular_function,0.12050466676118374,28.0,1.0
+biological_process,0.05565685745474426,23.0,1.0

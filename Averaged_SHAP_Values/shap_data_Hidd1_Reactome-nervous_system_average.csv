@@ -1,0 +1,1348 @@
+feature_name,importance,in_degree,out_degree
+Proline catabolism,0.1909370331363005,1.0,1.0
+HDL assembly,0.027250102526543356,5.0,1.0
+Axonal growth inhibition (RHOA activation),0.025349129943431685,8.0,1.0
+Postsynaptic nicotinic acetylcholine receptors,0.022060697283281104,9.0,1.0
+Ovarian tumor domain proteases,0.02100300345291535,37.0,1.0
+Melanin biosynthesis,0.018509628464239,2.0,1.0
+RET signaling,0.015076513148216139,37.0,1.0
+Formation of WDR5-containing histone-modifying complexes,0.014538605212234091,41.0,1.0
+Vitamin C (ascorbate) metabolism,0.01405807494093447,6.0,1.0
+CHL1 interactions,0.009838151474835093,8.0,1.0
+Gap junction assembly,0.00958868693980327,23.0,1.0
+AMPK inhibits chREBP transcriptional activation activity,0.008601513712808219,7.0,1.0
+LRR FLII-interacting protein 1 (LRRFIP1) activates type I IFN production,0.008274314986987347,4.0,1.0
+Regulation of actin dynamics for phagocytic cup formation,0.00778840606317902,57.0,1.0
+TLR3-mediated TICAM1-dependent programmed cell death,0.007390383675896071,5.0,1.0
+Interleukin-4 and Interleukin-13 signaling,0.007036707457800337,88.0,1.0
+Synthesis of PIPs at the ER membrane,0.006594519857318519,4.0,1.0
+Class I peroxisomal membrane protein import,0.00646680473577108,19.0,1.0
+MECP2 regulates transcription factors,0.006374045803134365,4.0,1.0
+TRAF3 deficiency - HSE,0.006312907958589596,2.0,1.0
+Synthesis of glycosylphosphatidylinositol (GPI),0.0061124965998173904,16.0,1.0
+Growth hormone receptor signaling,0.006101831092867952,19.0,1.0
+Cardiogenesis,0.006014200557525004,17.0,1.0
+Miscellaneous transport and binding events,0.006000131503162515,20.0,1.0
+Synthesis of PIPs at the Golgi membrane,0.005848215495927969,15.0,1.0
+PKMTs methylate histone lysines,0.00583401133013388,37.0,1.0
+Processing of DNA double-strand break ends,0.005281939103231629,59.0,1.0
+HATs acetylate histones,0.00527670912994776,72.0,1.0
+Myogenesis,0.005111972713715959,23.0,1.0
+Gap junction degradation,0.0049225549742296535,11.0,1.0
+Post NMDA receptor activation events,0.00476391337814034,73.0,1.0
+Synthesis of PIPs at the early endosome membrane,0.004748768157344782,16.0,1.0
+rRNA modification in the nucleus and cytosol,0.004508929985035069,55.0,1.0
+RUNX1 interacts with co-factors whose precise effect on RUNX1 targets is not known,0.00436673719953525,36.0,1.0
+E3 ubiquitin ligases ubiquitinate target proteins,0.00435998249424423,42.0,1.0
+Lactose synthesis,0.004296671265155786,1.0,1.0
+Meiotic synapsis,0.00428850837189538,27.0,1.0
+Oncogene Induced Senescence,0.004221459175984441,32.0,1.0
+SARS-CoV-2 Infection,0.004086724586024161,262.0,1.0
+Signaling by membrane-tethered fusions of PDGFRA or PDGFRB,0.00399163025076724,4.0,1.0
+A tetrasaccharide linker sequence is required for GAG synthesis,0.00396553638176396,25.0,2.0
+PPARA activates gene expression,0.0039000857056413402,105.0,1.0
+RHO GTPases Activate Formins,0.003786977119831384,126.0,1.0
+GPER1 signaling,0.0037692025403325904,41.0,1.0
+RNA Polymerase III Transcription Termination,0.0037153036042135573,22.0,1.0
+TP53 Regulates Metabolic Genes,0.00365896956015969,80.0,1.0
+COPII-mediated vesicle transport,0.003560564021793016,65.0,1.0
+Glutamate Neurotransmitter Release Cycle,0.003557703522750271,22.0,1.0
+FCERI mediated MAPK activation,0.003552039700489608,30.0,1.0
+Collagen degradation,0.0035327877858472604,47.0,1.0
+Negative regulation of NMDA receptor-mediated neuronal transmission,0.0035050853409331778,20.0,1.0
+Formation of the posterior neural plate,0.0033842097623316345,7.0,1.0
+Neurexins and neuroligins,0.00333457248712812,55.0,1.0
+Biosynthesis of maresins,0.003329614585107568,2.0,1.0
+CDC42 GTPase cycle,0.0032907694859913004,149.0,1.0
+RHO GTPases Activate WASPs and WAVEs,0.0031467892213824173,35.0,1.0
+Signalling to ERKs,0.00309719912557446,33.0,1.0
+Antigen processing: Ubiquitination & Proteasome degradation,0.00309443849974174,288.0,1.0
+Nuclear Events (kinase and transcription factor activation),0.00308257723276987,60.0,1.0
+Paracetamol ADME,0.0030649847046096998,17.0,1.0
+The activation of arylsulfatases,0.0030409175023644397,10.0,1.0
+Parasite infection,0.00303828337510976,56.0,1.0
+Transcriptional regulation of granulopoiesis,0.00297605438081514,28.0,1.0
+CRMPs in Sema3A signaling,0.002968152362667696,15.0,1.0
+UCH proteinases,0.0029216029894173824,83.0,1.0
+EGR2 and SOX10-mediated initiation of Schwann cell myelination,0.0028973363179334646,27.0,1.0
+EPHB-mediated forward signaling,0.0028879586537379027,41.0,1.0
+Proton-coupled monocarboxylate transport,0.002876672435291316,5.0,1.0
+FGFR1 mutant receptor activation,0.0027908313255655204,24.0,1.0
+HIV Life Cycle,0.0027746092679746684,139.0,1.0
+Regulation of TP53 Activity,0.002732682774859346,152.0,1.0
+SUMOylation of transcription cofactors,0.0027317428109402157,42.0,1.0
+Activation of the pre-replicative complex,0.0027231704224914676,30.0,1.0
+Tie2 Signaling,0.00269684573099411,17.0,1.0
+RAC1 GTPase cycle,0.002670682534889937,175.0,1.0
+COPI-dependent Golgi-to-ER retrograde traffic,0.0026601691415323397,90.0,1.0
+Estrogen-stimulated signaling through PRKCZ,0.002658607513046216,5.0,1.0
+Signaling by BMP,0.0026479687562545582,25.0,1.0
+Toll Like Receptor TLR6:TLR2 Cascade,0.00259687639669766,106.0,1.0
+"Synthesis, secretion, and inactivation of Glucose-dependent Insulinotropic Polypeptide (GIP)",0.0025921695329304694,7.0,1.0
+FCERI mediated Ca+2 mobilization,0.0025488805922785135,27.0,1.0
+DCC mediated attractive signaling,0.0025279295866607867,13.0,1.0
+RNA polymerase II transcribes snRNA genes,0.0025028027893404,69.0,1.0
+G1/S-Specific Transcription,0.0024761706447126676,29.0,1.0
+ChREBP activates metabolic gene expression,0.0024613317153602864,7.0,1.0
+Basigin interactions,0.002450907866472292,22.0,1.0
+Defective Mismatch Repair Associated With PMS2,0.0024449126509405775,1.0,1.0
+"Sensory perception of sweet, bitter, and umami (glutamate) taste",0.002436876536574438,15.0,1.0
+Formation of editosomes by ADAR proteins,0.0024248884435069213,1.0,1.0
+RNA Polymerase II Transcription Termination,0.00241966830971179,65.0,1.0
+RUNX2 regulates bone development,0.0024086434776943396,28.0,1.0
+Caspase-mediated cleavage of cytoskeletal proteins,0.0023679875337417897,11.0,1.0
+MyD88 dependent cascade initiated on endosome,0.0023546673538892,101.0,2.0
+RAC2 GTPase cycle,0.00231727140586064,84.0,1.0
+"TICAM1,TRAF6-dependent induction of TAK1 complex",0.00228727295155847,10.0,1.0
+Cargo recognition for clathrin-mediated endocytosis,0.0022643608365028,90.0,1.0
+Aspirin ADME,0.0022407690594623683,12.0,1.0
+Tight junction interactions,0.0022245132584031192,18.0,1.0
+HDR through Single Strand Annealing (SSA),0.002215969831922527,35.0,1.0
+Regulation of PLK1 Activity at G2/M Transition,0.0021902400000433,84.0,1.0
+SARS-CoV-1 Infection,0.0021843526395838525,133.0,1.0
+Kinesins,0.0021707785883048254,51.0,1.0
+Lipophagy,0.002166589700022461,7.0,1.0
+Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,0.0021641750148731842,81.0,1.0
+Defective B3GALTL causes PpS,0.002164040502627191,34.0,1.0
+ECM proteoglycans,0.00211867506014651,67.0,1.0
+mRNA Splicing - Major Pathway,0.0020760652342798275,198.0,1.0
+Anchoring of the basal body to the plasma membrane,0.0020718915649512322,91.0,1.0
+Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),0.0020413749155202034,90.0,1.0
+Mitochondrial translation initiation,0.0020280297862062127,87.0,1.0
+Defective CHSY1 causes TPBS,0.001998168657620887,7.0,1.0
+RHOBTB GTPase Cycle,0.0019822486391466746,34.0,1.0
+Assembly and cell surface presentation of NMDA receptors,0.001974239838909414,37.0,1.0
+Nephrin family interactions,0.0019724042776488896,20.0,1.0
+Downregulation of SMAD2/3:SMAD4 transcriptional activity,0.0019544047621135293,30.0,1.0
+RAC3 GTPase cycle,0.0019439117437562402,89.0,1.0
+Glycosphingolipid catabolism,0.0019233409659650193,31.0,1.0
+mRNA 3'-end processing,0.00186735665720863,56.0,1.0
+Downstream signal transduction,0.0018565286705478593,29.0,1.0
+Centrosome maturation,0.0018474035329227693,78.0,1.0
+Estrogen-dependent gene expression,0.0018427685505991037,87.0,1.0
+Surfactant metabolism,0.0018391999909560456,15.0,1.0
+B-WICH complex positively regulates rRNA expression,0.001822720605969492,28.0,1.0
+MyD88 cascade initiated on plasma membrane,0.0018039366313716576,94.0,2.0
+TP53 Regulates Transcription of DNA Repair Genes,0.00177690190623765,56.0,1.0
+MET receptor recycling,0.0017762614573696763,9.0,1.0
+Regulation of HSF1-mediated heat shock response,0.0017642467546270801,75.0,1.0
+Host Interactions of HIV factors,0.00174434107210637,122.0,1.0
+HDMs demethylate histones,0.001718465695977808,18.0,1.0
+RHOA GTPase cycle,0.0017163137008218497,140.0,1.0
+"SMAC, XIAP-regulated apoptotic response",0.0017140607482863182,6.0,1.0
+Sema4D in semaphorin signaling,0.0017131710164811568,23.0,1.0
+DNA Damage Recognition in GG-NER,0.0017022839821229992,37.0,1.0
+VLDLR internalisation and degradation,0.0016805728162486541,14.0,1.0
+RHOG GTPase cycle,0.0016757489983365275,69.0,1.0
+Recruitment of NuMA to mitotic centrosomes,0.001659975839199232,87.0,1.0
+Activation of anterior HOX genes in hindbrain development during early embryogenesis,0.0016481682397008473,56.0,1.0
+RNA Polymerase III Transcription Initiation From Type 1 Promoter,0.0016478995950457455,27.0,1.0
+Mitochondrial translation termination,0.00160832153427312,87.0,1.0
+RHO GTPases Activate NADPH Oxidases,0.0015932955787471357,20.0,1.0
+RNA Polymerase III Abortive And Retractive Initiation,0.00158557849660907,40.0,1.0
+Integrin cell surface interactions,0.0015804860862740707,74.0,1.0
+GABA B receptor activation,0.0015711226789298454,40.0,1.0
+Mitochondrial translation elongation,0.0015648417558511419,87.0,1.0
+Toll Like Receptor TLR1:TLR2 Cascade,0.0015645175185674965,107.0,1.0
+Serotonin Neurotransmitter Release Cycle,0.0015448679025210894,15.0,1.0
+MHC class II antigen presentation,0.00153096521772524,110.0,1.0
+RMTs methylate histone arginines,0.0015126834205320462,30.0,1.0
+RAB geranylgeranylation,0.0015124656736499947,56.0,1.0
+Translocation of SLC2A4 (GLUT4) to the plasma membrane,0.00150924760809812,65.0,1.0
+Impaired BRCA2 binding to RAD51,0.0014856863973839913,32.0,1.0
+EPH-ephrin mediated repulsion of cells,0.0014762777844629473,50.0,1.0
+Smooth Muscle Contraction,0.0014567185384949514,35.0,1.0
+Defective Mismatch Repair Associated With MLH1,0.0014301389770977264,1.0,1.0
+Defective SERPING1 causes hereditary angioedema,0.00141742102815135,2.0,1.0
+Constitutive Signaling by NOTCH1 PEST Domain Mutants,0.00140538928828986,57.0,1.0
+Regulation of expression of SLITs and ROBOs,0.00139371109076659,160.0,1.0
+Condensation of Prophase Chromosomes,0.001389447081764391,12.0,1.0
+IRS-related events triggered by IGF1R,0.00138854698403691,44.0,1.0
+PIWI-interacting RNA (piRNA) biogenesis,0.0013766693988888322,23.0,1.0
+Sema3A PAK dependent Axon repulsion,0.001373519414889935,15.0,1.0
+Ub-specific processing proteases,0.0013728346551997379,156.0,1.0
+Formation of xylulose-5-phosphate,0.001359111454501537,4.0,1.0
+Carnitine metabolism,0.0013401089216155263,12.0,1.0
+Synthesis of PC,0.0013396233381693223,25.0,1.0
+VEGFR2 mediated cell proliferation,0.0013346701537263921,18.0,1.0
+IFNG signaling activates MAPKs,0.0013157494265243386,7.0,1.0
+Keratan sulfate degradation,0.0013058157547921937,13.0,1.0
+Scavenging by Class A Receptors,0.00130206406774377,16.0,1.0
+NS1 Mediated Effects on Host Pathways,0.0012901301041806728,37.0,1.0
+Expression and translocation of olfactory receptors,0.0012866281020971967,7.0,1.0
+VxPx cargo-targeting to cilium,0.001279927544868637,18.0,1.0
+Glucagon-type ligand receptors,0.0012628865483711453,25.0,1.0
+Detoxification of Reactive Oxygen Species,0.0012509345620030031,31.0,1.0
+C6 deamination of adenosine,0.001232102899735779,1.0,1.0
+Amino acids regulate mTORC1,0.00121146330547396,46.0,1.0
+Methylation,0.0012022227754553223,11.0,1.0
+Sensory perception of salty taste,0.0011800014278202972,3.0,1.0
+Acetylcholine Neurotransmitter Release Cycle,0.001179080852768699,14.0,1.0
+mTORC1-mediated signalling,0.0011727768389747004,23.0,1.0
+RHOH GTPase cycle,0.0011714966897171239,33.0,1.0
+Activated NTRK2 signals through CDK5,0.001157141689844945,5.0,1.0
+Heme signaling,0.0011519266788936192,42.0,1.0
+Deactivation of the beta-catenin transactivating complex,0.0011426503068052067,41.0,1.0
+Gap-filling DNA repair synthesis and ligation in TC-NER,0.00113235828279891,62.0,1.0
+Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),0.0011293803227631501,111.0,1.0
+Activation of TRKA receptors,0.00112902846235999,5.0,1.0
+Interleukin-33 signaling,0.0011179409317661948,2.0,1.0
+"FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",0.0011096745077665007,25.0,1.0
+Activation of PPARGC1A (PGC-1alpha) by phosphorylation,0.0010898990180379451,8.0,1.0
+SUMOylation of transcription factors,0.00108834155321185,18.0,1.0
+Regulation of MECP2 expression and activity,0.001084120390769905,30.0,1.0
+mRNA Splicing - Minor Pathway,0.0010811853294763192,48.0,1.0
+RND3 GTPase cycle,0.0010649107688398382,38.0,1.0
+ALK mutants bind TKIs,0.00106450897094972,11.0,1.0
+Synthesis of PA,0.0010621204671521826,24.0,1.0
+MECP2 regulates transcription of neuronal ligands,0.0010419689867797854,7.0,1.0
+Vitamin B6 activation to pyridoxal phosphate,0.0010346240135931967,2.0,1.0
+MyD88-independent TLR4 cascade ,0.0010320942784709007,106.0,1.0
+SUMOylation of intracellular receptors,0.0010296958185229492,26.0,1.0
+SMAD2/SMAD3:SMAD4 heterotrimer regulates transcription,0.0010280548359209143,36.0,1.0
+RIP-mediated NFkB activation via ZBP1,0.0010229693392391774,15.0,1.0
+Recycling pathway of L1,0.0010222979323321836,40.0,1.0
+MASTL Facilitates Mitotic Progression,0.0010034508474764882,9.0,1.0
+Notch-HLH transcription pathway,0.000987791220544922,27.0,1.0
+TAK1-dependent IKK and NF-kappa-B activation  ,0.00097238573273929,42.0,1.0
+Potential therapeutics for SARS,0.000968511089029871,94.0,1.0
+Peptide ligand-binding receptors,0.0009623033865082129,123.0,1.0
+VEGFR2 mediated vascular permeability,0.0009428003495385891,26.0,1.0
+RHO GTPases activate PAKs,0.0009364942672232413,20.0,1.0
+EML4 and NUDC in mitotic spindle formation,0.0009324532148374493,104.0,1.0
+Constitutive Signaling by NOTCH1 HD+PEST Domain Mutants,0.0009273646972355623,57.0,1.0
+Transcriptional Regulation by E2F6,0.0009239601738000825,33.0,1.0
+Negative regulation of TCF-dependent signaling by DVL-interacting proteins,0.0009162650482642722,4.0,1.0
+RHOU GTPase cycle,0.0009138740545781376,40.0,1.0
+FOXO-mediated transcription of cell death genes,0.0009102078603942833,14.0,1.0
+GTP hydrolysis and joining of the 60S ribosomal subunit,0.0008982215126966751,108.0,1.0
+Gamma-carboxylation of protein precursors,0.0008953871640702242,6.0,1.0
+RHOC GTPase cycle,0.0008892943336524424,67.0,1.0
+RHOQ GTPase cycle,0.0008859057302417941,57.0,1.0
+Insulin processing,0.00088371243606856,21.0,1.0
+Sphingolipid de novo biosynthesis,0.000874411465658946,30.0,1.0
+AURKA Activation by TPX2,0.0008593981944135527,69.0,1.0
+RHOF GTPase cycle,0.0008548858888865424,41.0,1.0
+Assembly of active LPL and LIPC lipase complexes,0.0008545941770251078,12.0,1.0
+Activation of ATR in response to replication stress,0.0008524276990308497,35.0,1.0
+Defective C1GALT1C1 causes TNPS,0.0008437887202028023,8.0,1.0
+Cytochrome c-mediated apoptotic response,0.0008422683812766704,12.0,1.0
+Negative regulation of MAPK pathway,0.0008316381202382652,42.0,1.0
+EPHA-mediated growth cone collapse,0.0008243916088335503,28.0,1.0
+Synthesis of bile acids and bile salts,0.0008207210177988958,28.0,1.0
+MyD88:MAL(TIRAP) cascade initiated on plasma membrane,0.0008158587081384571,106.0,1.0
+Response of Mtb to phagocytosis,0.0008011209315286488,21.0,1.0
+Sensory processing of sound by inner hair cells of the cochlea,0.0007930753936898335,55.0,1.0
+TP53 Regulates Transcription of Cell Death Genes,0.0007822267436294753,39.0,1.0
+Intra-Golgi traffic,0.0007803690373963325,41.0,1.0
+Defective GALNT12 causes CRCS1,0.0007758157010196613,7.0,1.0
+Apoptotic cleavage of cell adhesion  proteins,0.0007678555066143348,8.0,1.0
+Signaling by moderate kinase activity BRAF mutants,0.0007595445818169943,42.0,1.0
+"Synthesis of IP2, IP, and Ins in the cytosol",0.0007594539840757564,12.0,1.0
+NPAS4 regulates expression of target genes,0.0007492422507215519,20.0,1.0
+Deregulated CDK5 triggers multiple neurodegenerative pathways in Alzheimer's disease models,0.0007456350677310002,19.0,1.0
+Ca2+ pathway,0.0007434420295528334,58.0,1.0
+FGFR3 ligand binding and activation,0.0007425109881900315,7.0,1.0
+RHOT2 GTPase cycle,0.0007419075169319883,6.0,1.0
+"WNT5A-dependent internalization of FZD2, FZD5 and ROR2",0.000740391859179943,12.0,1.0
+N-glycan trimming and elongation in the cis-Golgi,0.0007310303635828293,4.0,1.0
+SHC-related events triggered by IGF1R,0.0007298551647414008,8.0,1.0
+Protein hydroxylation,0.0007168795922980527,16.0,1.0
+Regulation of PTEN gene transcription,0.0007134764850588572,59.0,1.0
+MAP2K and MAPK activation,0.0007120183124619219,37.0,1.0
+Cooperation of PDCL (PhLP1) and TRiC/CCT in G-protein beta folding,0.0007044631021217787,36.0,1.0
+Somitogenesis,0.00069505718557666,54.0,1.0
+FGFRL1 modulation of FGFR1 signaling,0.000693500227100678,7.0,1.0
+Synthesis of substrates in N-glycan biosythesis,0.0006803360073418293,59.0,1.0
+IRS-mediated signalling,0.0006780440512088059,40.0,1.0
+HDR through Homologous Recombination (HRR),0.0006746046380347599,63.0,1.0
+RNA Polymerase III Chain Elongation,0.0006744223736451248,17.0,1.0
+Dopamine Neurotransmitter Release Cycle,0.0006684186849948864,20.0,1.0
+Ionotropic activity of kainate receptors,0.0006682606354873879,9.0,1.0
+Signaling by BRAF and RAF1 fusions,0.0006672960084892399,59.0,1.0
+PKR-mediated signaling,0.0006666648416755862,65.0,1.0
+Ribosomal scanning and start codon recognition,0.0006659042743335243,56.0,1.0
+"Unblocking of NMDA receptors, glutamate binding and activation",0.0006657483380283709,20.0,1.0
+Glucagon-like Peptide-1 (GLP1) regulates insulin secretion,0.0006632586877097155,38.0,1.0
+Translesion synthesis by REV1,0.0006611802506171276,15.0,1.0
+Caspase activation via Dependence Receptors in the absence of ligand,0.0006533579619017696,9.0,1.0
+Phase 2 - plateau phase,0.000652764342638199,11.0,1.0
+HCMV Late Events,0.0006499780101713881,53.0,1.0
+RUNX1 regulates expression of components of tight junctions,0.0006498730546322074,4.0,1.0
+RHOB GTPase cycle,0.0006344557404123969,66.0,1.0
+MET activates RAP1 and RAC1,0.0006343686375890139,10.0,1.0
+Interaction between L1 and Ankyrins,0.0006329699415680329,25.0,1.0
+"PTK6 Regulates RHO GTPases, RAS GTPase and MAP kinases",0.000628115811601869,13.0,1.0
+Golgi Associated Vesicle Biogenesis,0.0006179798427323187,53.0,1.0
+RNA Polymerase II Pre-transcription Events,0.000605088389350074,72.0,1.0
+tRNA processing in the nucleus,0.0006033852456202296,55.0,1.0
+Post-translational protein phosphorylation,0.000600750807392887,83.0,1.0
+E2F mediated regulation of DNA replication,0.00060049511487137,20.0,1.0
+TICAM1-dependent activation of IRF3/IRF7,0.0005978705131938749,11.0,1.0
+snRNP Assembly,0.0005909976481493343,49.0,1.0
+Regulation of PTEN stability and activity,0.000586561949140306,67.0,1.0
+Activation of Matrix Metalloproteinases,0.0005860756624789781,17.0,1.0
+Transferrin endocytosis and recycling,0.0005755739184481875,26.0,1.0
+Formation of the Early Elongation Complex,0.0005709606780475855,31.0,1.0
+NrCAM interactions,0.0005677769565964354,6.0,1.0
+Glycosphingolipid biosynthesis,0.0005669418117371639,8.0,1.0
+APEX1-Independent Resolution of AP Sites via the Single Nucleotide Replacement Pathway,0.0005604008955118747,6.0,1.0
+Regulation of BACH1 activity,0.0005534665300019838,10.0,1.0
+Constitutive Signaling by NOTCH1 t(7;9)(NOTCH1:M1580_K2555) Translocation Mutant,0.0005532749170760698,7.0,1.0
+Butyrate Response Factor 1 (BRF1) binds and destabilizes mRNA,0.000550559979643469,16.0,1.0
+Nonhomologous End-Joining (NHEJ),0.000545841201349057,30.0,1.0
+Calmodulin induced events,0.0005442355281646466,32.0,1.0
+HHAT G278V doesn't palmitoylate Hh-Np,0.0005376438794088542,2.0,1.0
+Regulation of Homotypic Cell-Cell Adhesion,0.0005366033165664603,29.0,1.0
+Rap1 signalling,0.0005315931667757719,14.0,1.0
+Interconversion of nucleotide di- and triphosphates,0.0005307603123507066,27.0,1.0
+RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function,0.0005290304006639053,35.0,1.0
+Endosomal/Vacuolar pathway,0.0005242107668842874,10.0,1.0
+Defective factor XII causes hereditary angioedema,0.0005225749678643276,1.0,1.0
+RAF activation,0.0005215499353529694,33.0,1.0
+Formation of lateral plate mesoderm,0.0005142970741978733,2.0,1.0
+Neutrophil degranulation,0.0005132366158969146,413.0,1.0
+Defective homologous recombination repair (HRR) due to BRCA1 loss of function,0.0005128083733112919,22.0,1.0
+MAP kinase activation,0.0005124809943975697,62.0,2.0
+GPVI-mediated activation cascade,0.0005113222673141901,32.0,1.0
+Formation of TC-NER Pre-Incision Complex,0.0005102820892468786,51.0,1.0
+RHO GTPases activate PKNs,0.0005073048579891272,32.0,1.0
+RHO GTPases Activate ROCKs,0.000505328289380304,18.0,1.0
+Cellular hexose transport,0.0005046235886273775,13.0,1.0
+Inactivation of CDC42 and RAC1,0.0005013899936144685,7.0,1.0
+NR1H3 & NR1H2 regulate gene expression linked to cholesterol transport and efflux,0.0004982559163020577,34.0,1.0
+WNT ligand biogenesis and trafficking,0.0004981323470105766,21.0,1.0
+"BMAL1:CLOCK,NPAS2 activates circadian gene expression",0.0004951889193170187,24.0,1.0
+GP1b-IX-V activation signalling,0.000486200301501573,8.0,1.0
+Processing of SMDT1,0.00047468514876480877,13.0,1.0
+RHOD GTPase cycle,0.0004745588367642517,50.0,1.0
+Xenobiotics,0.0004736166784219564,6.0,1.0
+ER-Phagosome pathway,0.00047187994137882236,85.0,1.0
+Loss of function of MECP2 in Rett syndrome,0.00046427024137357637,12.0,1.0
+"TICAM1, RIP1-mediated IKK complex recruitment",0.00046052907061940013,18.0,1.0
+G alpha (12/13) signalling events,0.00045929856738092677,75.0,1.0
+MAPK6/MAPK4 signaling,0.0004534922935474945,84.0,1.0
+Trafficking of AMPA receptors,0.0004501485487776333,30.0,1.0
+FMO oxidises nucleophiles,0.0004480890760203744,2.0,1.0
+Impaired BRCA2 binding to PALB2,0.00044679162837474626,22.0,1.0
+Pyrimidine catabolism,0.0004465548204401755,11.0,1.0
+"Adrenaline,noradrenaline inhibits insulin secretion",0.000442878534401143,26.0,1.0
+Mitochondrial tRNA aminoacylation,0.00043365866245100184,17.0,1.0
+Nuclear events stimulated by ALK signaling in cancer,0.00043311869676708627,18.0,1.0
+Downstream signaling of activated FGFR3,0.0004319790557781256,19.0,1.0
+Release of Hh-Np from the secreting cell,0.0004319724742133507,6.0,1.0
+RNA Polymerase III Transcription Initiation From Type 3 Promoter,0.00042947942771219755,27.0,1.0
+Regulation of signaling by NODAL,0.00042033506493299115,4.0,1.0
+Norepinephrine Neurotransmitter Release Cycle,0.00041101460924875205,13.0,1.0
+Neddylation,0.00040585155017178,229.0,1.0
+Phosphate bond hydrolysis by NUDT proteins,0.00040493216662593304,6.0,1.0
+Fatty Acids bound to GPR40 (FFAR1) regulate insulin secretion,0.00039887085176315833,7.0,1.0
+Role of ABL in ROBO-SLIT signaling,0.00039581467709524497,7.0,1.0
+Transcriptional Regulation by VENTX,0.0003956074576131481,37.0,1.0
+Estrogen-dependent nuclear events downstream of ESR-membrane signaling,0.0003913893997212239,20.0,1.0
+Synthesis of 12-eicosatetraenoic acid derivatives,0.0003911343105288613,4.0,1.0
+Activation of PUMA and translocation to mitochondria,0.0003815285913492941,8.0,1.0
+Presynaptic nicotinic acetylcholine receptors,0.00038084850986690714,8.0,1.0
+Na+/Cl- dependent neurotransmitter transporters,0.00037986059893806775,9.0,1.0
+Termination of translesion DNA synthesis,0.0003739939050287757,30.0,1.0
+Formation of the anterior neural plate,0.00035852657319818327,8.0,1.0
+RNA Polymerase I Transcription Initiation,0.00035847083016451965,42.0,1.0
+Intrinsic Pathway of Fibrin Clot Formation,0.00035569554595167254,14.0,1.0
+PRC2 methylates histones and DNA,0.0003504792495484802,13.0,1.0
+Regulation of RAS by GAPs,0.00035020403142814157,65.0,1.0
+Negative regulation of FGFR3 signaling,0.0003450581801008391,23.0,1.0
+MECP2 regulates transcription of genes involved in GABA signaling,0.00034403029513628965,2.0,1.0
+Activation of G protein gated Potassium channels,0.00034239898478715053,27.0,1.0
+TP53 Regulates Transcription of Cell Cycle Genes,0.00034219539609930727,47.0,1.0
+NRAGE signals death through JNK,0.000340600929576463,55.0,1.0
+Negative regulation of FGFR4 signaling,0.0003403615776302306,22.0,1.0
+Glutamate and glutamine metabolism,0.00034019082482602436,11.0,1.0
+RND1 GTPase cycle,0.0003368039013051718,39.0,1.0
+PD-1 signaling,0.0003357412414540799,17.0,1.0
+XBP1(S) activates chaperone genes,0.00033503445834396115,44.0,1.0
+Collagen chain trimerization,0.00033405196417807346,38.0,1.0
+COPI-mediated anterograde transport,0.00032971032753828587,92.0,1.0
+ISG15 antiviral mechanism,0.00031920816290176,69.0,1.0
+"Tristetraprolin (TTP, ZFP36) binds and destabilizes mRNA",0.0003169413964496138,16.0,1.0
+RAS processing,0.00031563802374709736,22.0,1.0
+Platelet Adhesion to exposed collagen,0.0003140096091277085,10.0,1.0
+Extrinsic Pathway of Fibrin Clot Formation,0.00030814650739897144,3.0,1.0
+Synthesis of very long-chain fatty acyl-CoAs,0.0003069256053817623,16.0,1.0
+Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA2/RAD51/RAD51C binding function,0.00030581762368297083,22.0,1.0
+Activation of RAC1,0.0003030214381671384,11.0,1.0
+NR1H2 & NR1H3 regulate gene expression linked to lipogenesis,0.00030297309543229846,8.0,1.0
+Transcriptional regulation of white adipocyte differentiation,0.0003000488252937591,81.0,1.0
+EGFR downregulation,0.0002981617499419349,28.0,1.0
+DNA replication initiation,0.0002976286860598604,7.0,1.0
+RNA Polymerase II Transcription Initiation,0.00029697563553803707,43.0,1.0
+RHOV GTPase cycle,0.0002967691675334717,36.0,1.0
+HS-GAG biosynthesis,0.0002962108074388707,29.0,1.0
+Regulation of signaling by CBL,0.00029233364529923287,22.0,1.0
+RUNX1 regulates transcription of genes involved in differentiation of myeloid cells,0.00028863428071899434,5.0,1.0
+Paradoxical activation of RAF signaling by kinase inactive BRAF,0.00028845425168086696,42.0,1.0
+HS-GAG degradation,0.0002847370687012874,24.0,1.0
+Energy dependent regulation of mTOR by LKB1-AMPK,0.0002840262067431763,27.0,1.0
+"Inactivation, recovery and regulation of the phototransduction cascade",0.00028395417840798803,20.0,1.0
+Regulation of gap junction activity,0.0002834343711775466,3.0,1.0
+Vitamin D (calciferol) metabolism,0.00027691224190646104,8.0,1.0
+Endogenous sterols,0.0002766295916232044,19.0,1.0
+RUNX1 regulates transcription of genes involved in differentiation of HSCs,0.00027650917632526616,68.0,1.0
+Phase 3 - rapid repolarisation,0.0002732890536060838,6.0,1.0
+Degradation of DVL,0.00027154404207803504,55.0,1.0
+Other semaphorin interactions,0.0002704974872647422,18.0,1.0
+Synaptic adhesion-like molecules,0.00027022632424197895,19.0,1.0
+Signal attenuation,0.00026996486441981094,8.0,1.0
+Platelet degranulation ,0.00026701692782292593,107.0,1.0
+Aspartate and asparagine metabolism,0.00026384340828358916,8.0,1.0
+Major pathway of rRNA processing in the nucleolus and cytosol,0.0002627992803507866,173.0,1.0
+RNA Polymerase I Transcription Termination,0.00026194262905122293,26.0,1.0
+ATF4 activates genes in response to endoplasmic reticulum  stress,0.0002614821325913306,25.0,1.0
+TGF-beta receptor signaling in EMT (epithelial to mesenchymal transition),0.000260772771143192,16.0,1.0
+Regulation of RUNX2 expression and activity,0.0002599412029529786,70.0,1.0
+Insulin-like Growth Factor-2 mRNA Binding Proteins (IGF2BPs/IMPs/VICKZs) bind RNA,0.00025986988878288933,5.0,1.0
+Regulation of RUNX1 Expression and Activity,0.00025833173533579404,16.0,1.0
+Chondroitin sulfate biosynthesis,0.00025810422080158794,18.0,1.0
+NOD1/2 Signaling Pathway,0.0002533667687890071,35.0,1.0
+L13a-mediated translational silencing of Ceruloplasmin expression,0.00025101920903629837,107.0,1.0
+Regulation of IFNG signaling,0.00024520449121372,13.0,1.0
+Interleukin-1 signaling,0.00024517076251956166,111.0,1.0
+Mitochondrial transcription initiation,0.0002429772418397754,2.0,1.0
+HCMV Early Events,0.00024102492265083136,71.0,1.0
+Phase 0 - rapid depolarisation,0.00023496666461656643,27.0,1.0
+Attachment of GPI anchor to uPAR,0.00023452304865783226,6.0,1.0
+Transport of the SLBP Dependant Mature mRNA,0.00023394763257176981,33.0,1.0
+WNT mediated activation of DVL,0.00023192592740147117,7.0,1.0
+Telomere Extension By Telomerase,0.00023167775928876626,21.0,1.0
+Removal of aminoterminal propeptides from gamma-carboxylated proteins,0.00022977401942512535,6.0,1.0
+Transport of nucleosides and free purine and pyrimidine bases across the plasma membrane,0.00022932842148287697,8.0,1.0
+Gastrin-CREB signalling pathway via PKC and MAPK,0.00022726364475584947,15.0,1.0
+"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",0.0002256276135194767,90.0,1.0
+Thrombin signalling through proteinase activated receptors (PARs),0.00022507344902868552,28.0,1.0
+Activated NOTCH1 Transmits Signal to the Nucleus,0.00022483937226244386,29.0,1.0
+MET activates RAS signaling,0.00022307941234416115,10.0,1.0
+Response of EIF2AK4 (GCN2) to amino acid deficiency,0.00021743952394796421,96.0,1.0
+Interleukin-12 signaling,0.00021712566932889947,39.0,1.0
+Recognition of DNA damage by PCNA-containing replication complex,0.00021688410755866684,29.0,1.0
+Negative regulation of FLT3,0.0002161344068306377,13.0,1.0
+Opioid Signalling,0.00021535596220593518,85.0,1.0
+Replacement of protamines by nucleosomes in the male pronucleus,0.00021164162837870605,5.0,1.0
+TICAM1 deficiency - HSE,0.000211617671618102,1.0,1.0
+RNA Polymerase II Promoter Escape,0.00020843093347637805,43.0,1.0
+G beta:gamma signalling through PLC beta,0.00020016432416286928,18.0,1.0
+Voltage gated Potassium channels,0.00019821768621674385,37.0,1.0
+HSF1 activation,0.00019672802704087303,26.0,1.0
+Apoptosis induced DNA fragmentation,0.0001966244073969128,6.0,1.0
+Amplification  of signal from unattached  kinetochores via a MAD2  inhibitory signal,0.00019656121588992122,86.0,1.0
+Regulation of Complement cascade,0.00019564892363547453,26.0,1.0
+Telomere C-strand (Lagging Strand) Synthesis,0.00019433318339150173,33.0,1.0
+Activation of NF-kappaB in B cells,0.00019396151688972528,65.0,1.0
+FGFR2 alternative splicing,0.00019340395664186024,24.0,1.0
+Thromboxane signalling through TP receptor,0.0001930495623920883,22.0,1.0
+Deadenylation of mRNA,0.0001926911548665062,23.0,1.0
+MECP2 regulates neuronal receptors and channels,0.00019240219822115183,17.0,1.0
+RHO GTPases activate CIT,0.00018722945754982747,17.0,1.0
+Antigen activates B Cell Receptor (BCR) leading to generation of second messengers,0.00018662324437987334,27.0,1.0
+Activation of SMO,0.00018453845314012025,15.0,1.0
+RAB GEFs exchange GTP for GDP on RABs,0.00018445731289493372,86.0,1.0
+Aggrephagy,0.00018300156906096672,36.0,1.0
+Signaling by RAF1 mutants,0.00018123105993629075,38.0,1.0
+Transcriptional activation of mitochondrial biogenesis,0.0001803062937288257,49.0,1.0
+Defective GALNT3 causes HFTC,0.00018005183453953972,7.0,1.0
+NADE modulates death signalling,0.00017770294280914248,5.0,1.0
+Carboxyterminal post-translational modifications of tubulin,0.0001776785653036786,35.0,1.0
+Signaling by Leptin,0.00017468051942223976,9.0,1.0
+Retinoid metabolism and transport,0.00017348470331131013,32.0,1.0
+Receptor-type tyrosine-protein phosphatases,0.00017285141105149922,19.0,1.0
+PTK6 Regulates Proteins Involved in RNA Processing,0.00017247188482530913,4.0,1.0
+RHOJ GTPase cycle,0.00017216199150265666,53.0,1.0
+Dual incision in TC-NER,0.00016999347370928099,63.0,1.0
+Dermatan sulfate biosynthesis,0.00016996007540507843,10.0,1.0
+RNA Polymerase II Transcription Pre-Initiation And Promoter Opening,0.0001696993046440216,43.0,1.0
+SUMOylation of RNA binding proteins,0.0001691850624228506,44.0,1.0
+Killing mechanisms,0.00016729138062144468,10.0,1.0
+WNT5A-dependent internalization of FZD4,0.00016661096701656446,14.0,1.0
+Signaling downstream of RAS mutants,0.00016635005055075348,42.0,1.0
+RHO GTPases activate IQGAPs,0.00016526850318414858,25.0,1.0
+CD209 (DC-SIGN) signaling,0.00016402853160946365,19.0,1.0
+"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",0.00016387495941523803,57.0,1.0
+Assembly of the ORC complex at the origin of replication,0.00016250188813379324,10.0,1.0
+RAS signaling downstream of NF1 loss-of-function variants,0.00016075270906561556,6.0,1.0
+TRAF6 mediated NF-kB activation,0.00015783766570362309,22.0,1.0
+Acetylcholine regulates insulin secretion,0.0001577890120958092,9.0,1.0
+Negative regulation of FGFR2 signaling,0.00015565094931497517,26.0,1.0
+Signal transduction by L1,0.0001552282056134305,21.0,1.0
+Polymerase switching,0.00015313506918049623,13.0,2.0
+SLBP Dependent Processing of Replication-Dependent Histone Pre-mRNAs,0.00015301567272094319,10.0,1.0
+Erythropoietin activates Phospholipase C gamma (PLCG),0.0001527689264807622,6.0,1.0
+Oxidative Stress Induced Senescence,0.0001505373859606885,63.0,1.0
+Formation of RNA Pol II elongation complex ,0.00014981517536872714,51.0,1.0
+Activation of the TFAP2 (AP-2) family of transcription factors,0.00014890744520388522,8.0,1.0
+Degradation of AXIN,0.00014807303978887394,53.0,1.0
+FASTK family proteins regulate processing and stability of mitochondrial RNAs,0.00014619867308959946,3.0,1.0
+Activation of BAD and translocation to mitochondria ,0.00014581410936067733,14.0,1.0
+Pregnenolone biosynthesis,0.0001454189898977729,9.0,1.0
+TFAP2 (AP-2) family regulates transcription of growth factors and their receptors,0.0001435318262346745,9.0,1.0
+ALKBH3 mediated reversal of alkylation damage,0.0001433890660354277,3.0,1.0
+NGF processing,0.00014232139142933333,3.0,1.0
+Translesion synthesis by POLI,0.00014223758638720754,16.0,1.0
+Synthesis of Ketone Bodies,0.00014204296910795417,6.0,1.0
+G beta:gamma signalling through BTK,0.000141802260779739,16.0,1.0
+Cyclin D associated events in G1,0.0001404711183774435,47.0,1.0
+Post-chaperonin tubulin folding pathway,0.00014044944536579444,19.0,1.0
+Intraflagellar transport,0.00014019589832541915,44.0,1.0
+NOTCH2 Activation and Transmission of Signal to the Nucleus,0.0001383000089100484,21.0,1.0
+The role of GTSE1 in G2/M progression after G2 checkpoint,0.00013639666331722162,72.0,1.0
+Cytosolic sulfonation of small molecules,0.00013247466409336544,16.0,1.0
+Leishmania parasite growth and survival,0.00013104931430963358,67.0,1.0
+RUNX1 regulates transcription of genes involved in differentiation of keratinocytes,0.00013089398409180998,6.0,1.0
+RUNX3 regulates p14-ARF,0.00012824562173656263,9.0,1.0
+Disassembly of the destruction complex and recruitment of AXIN to the membrane,0.00012809716718483594,26.0,1.0
+Advanced glycosylation endproduct receptor signaling,0.00012645001932168887,11.0,1.0
+STAT3 nuclear events downstream of ALK signaling,0.00012614268861321423,9.0,1.0
+Nuclear Envelope Breakdown,0.00012606345196855976,50.0,1.0
+RUNX1 regulates transcription of genes involved in WNT signaling,0.00012511294933063293,5.0,1.0
+Golgi Cisternae Pericentriolar Stack Reorganization,0.00012441229206197876,13.0,1.0
+ABC transporters in lipid homeostasis,0.0001239462084924486,14.0,1.0
+Negative regulation of FGFR1 signaling,0.0001221813977968235,26.0,1.0
+Signal regulatory protein family interactions,0.00012102249169304645,11.0,1.0
+Vasopressin regulates renal water homeostasis via Aquaporins,0.00012075672217885,38.0,1.0
+LDL clearance,0.000120678039601158,15.0,1.0
+Response of EIF2AK1 (HRI) to heme deficiency,0.00011781554411490096,14.0,1.0
+Defective EXT2 causes exostoses 2,0.0001160467476202766,13.0,1.0
+Signaling by ERBB2 TMD/JMD mutants,0.00011533595192394484,19.0,1.0
+Ion transport by P-type ATPases,0.0001138528882317434,47.0,1.0
+Transport of gamma-carboxylated protein precursors from the endoplasmic reticulum to the Golgi apparatus,0.00011219401737465966,5.0,1.0
+NOTCH3 Intracellular Domain Regulates Transcription,0.00011135024814116679,22.0,1.0
+Signaling by PDGFRA extracellular domain mutants,0.00011037527307259794,12.0,1.0
+Synthesis of Lipoxins (LX),0.00010842818219109833,5.0,1.0
+Signaling by ERBB2 KD Mutants,0.00010793066758591971,22.0,1.0
+Interleukin-38 signaling,0.00010716565011905292,3.0,1.0
+Tryptophan catabolism,0.00010406745137458168,8.0,1.0
+SIRT1 negatively regulates rRNA expression,0.00010402499453752335,9.0,1.0
+GRB2 events in ERBB2 signaling,0.00010077987020689781,14.0,1.0
+Recognition and association of DNA glycosylase with site containing an affected pyrimidine,0.00010029524200185901,15.0,1.0
+Defective factor IX causes thrombophilia,0.00010016711664927176,1.0,1.0
+Signaling by CSF1 (M-CSF) in myeloid cells,0.00010011033492812803,30.0,1.0
+HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,9.969694193941384e-05,50.0,1.0
+FGFR3 mutant receptor activation,9.934815944585229e-05,6.0,1.0
+Laminin interactions,9.808442173126176e-05,29.0,1.0
+Phosphorylation of CD3 and TCR zeta chains,9.800855682473748e-05,16.0,1.0
+TFAP2 (AP-2) family regulates transcription of other transcription factors,9.664899174387879e-05,2.0,1.0
+"Formation of the ternary complex, and subsequently, the 43S complex",9.620414619228055e-05,49.0,1.0
+Metallothioneins bind metals,9.604232453158101e-05,8.0,1.0
+Erythrocytes take up carbon dioxide and release oxygen,9.592641450808584e-05,9.0,1.0
+COPI-independent Golgi-to-ER retrograde traffic,9.555829465511762e-05,46.0,1.0
+"Antigen Presentation: Folding, assembly and peptide loading of class I MHC",9.551746426104084e-05,30.0,1.0
+Cleavage of the damaged pyrimidine ,9.538582306173794e-05,15.0,1.0
+Cyclin A/B1/B2 associated events during G2/M transition,9.327517169681142e-05,23.0,1.0
+Retrograde neurotrophin signalling,9.305721493405525e-05,13.0,1.0
+SUMOylation of chromatin organization proteins,9.23523881655853e-05,53.0,1.0
+Crosslinking of collagen fibrils,9.21269145823644e-05,17.0,1.0
+PI3K events in ERBB2 signaling,9.20510560931286e-05,14.0,1.0
+Influenza Viral RNA Transcription and Replication,9.13132768150273e-05,130.0,1.0
+Erythrocytes take up oxygen and release carbon dioxide,9.023730298633776e-05,5.0,1.0
+Insulin receptor recycling,8.926734807468211e-05,24.0,1.0
+Interleukin receptor SHC signaling,8.921015793093642e-05,22.0,2.0
+SUMOylation of DNA damage response and repair proteins,8.911401844977777e-05,73.0,1.0
+Synthesis of PE,8.903356315353222e-05,11.0,1.0
+HDACs deacetylate histones,8.859827332210045e-05,31.0,1.0
+Defective Mismatch Repair Associated With MSH6,8.818872826820223e-05,1.0,1.0
+Erythropoietin activates Phosphoinositide-3-kinase (PI3K),8.67125815167017e-05,11.0,1.0
+Role of LAT2/NTAL/LAB on calcium mobilization,8.473319341645221e-05,15.0,1.0
+Pre-NOTCH Processing in Golgi,8.4082270450428e-05,17.0,1.0
+HDL remodeling,8.373252175439573e-05,7.0,1.0
+ERBB2 Activates PTK6 Signaling,8.339993653112512e-05,11.0,1.0
+Defective pyroptosis,8.315437983949913e-05,12.0,1.0
+Mitotic Anaphase,8.257153775568425e-05,218.0,1.0
+Displacement of DNA glycosylase by APEX1,8.078608648581521e-05,8.0,1.0
+SUMOylation of DNA methylation proteins,7.998605151339262e-05,15.0,1.0
+Resolution of Sister Chromatid Cohesion,7.964045670974317e-05,112.0,1.0
+RA biosynthesis pathway,7.916214603606341e-05,15.0,1.0
+Attenuation phase,7.814901409095419e-05,23.0,1.0
+ATF6 (ATF6-alpha) activates chaperone genes,7.716466553685587e-05,9.0,1.0
+eNOS activation,7.687323543396866e-05,9.0,1.0
+O-glycosylation of TSR domain-containing proteins,7.651479716025308e-05,35.0,1.0
+Selenocysteine synthesis,7.5309012353779e-05,88.0,1.0
+Activation of gene expression by SREBF (SREBP),7.344398289036232e-05,41.0,1.0
+Deposition of new CENPA-containing nucleosomes at the centromere,7.314185422849482e-05,25.0,1.0
+CTNNB1 S37 mutants aren't phosphorylated,7.278890270739468e-05,14.0,1.0
+Triglyceride biosynthesis,7.20953288244574e-05,9.0,1.0
+HDR through MMEJ (alt-NHEJ),7.113639067056356e-05,10.0,1.0
+RUNX1 regulates transcription of genes involved in interleukin signaling,7.112737401796227e-05,3.0,1.0
+Complex I biogenesis,7.066189405261777e-05,52.0,1.0
+OAS antiviral response,7.022698714271897e-05,7.0,1.0
+BBSome-mediated cargo-targeting to cilium,6.939648767661622e-05,22.0,1.0
+Defective F8 sulfation at Y1699,6.920006083267646e-05,2.0,1.0
+Z-decay: degradation of maternal mRNAs by zygotically expressed factors,6.879813369922662e-05,11.0,1.0
+tRNA processing in the mitochondrion,6.834996239029446e-05,3.0,1.0
+Synthesis of 5-eicosatetraenoic acids,6.774423854538914e-05,7.0,1.0
+HDL clearance,6.437057419306292e-05,3.0,1.0
+Presynaptic depolarization and calcium channel opening,6.326352472650172e-05,11.0,1.0
+Vitamin B2 (riboflavin) metabolism,6.296649850808185e-05,6.0,1.0
+Constitutive Signaling by AKT1 E17K in Cancer,6.21684795816523e-05,25.0,1.0
+SUMOylation of immune response proteins,6.158561854153264e-05,11.0,1.0
+Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha),6.103110164345958e-05,13.0,1.0
+Ephrin signaling,6.0888572700794425e-05,18.0,1.0
+Endosomal Sorting Complex Required For Transport (ESCRT),6.0020422402924776e-05,30.0,1.0
+CLEC7A (Dectin-1) induces NFAT activation,5.989300690714072e-05,10.0,1.0
+Josephin domain DUBs,5.9248627684024995e-05,9.0,1.0
+Activated NTRK2 signals through FYN,5.924131523841654e-05,6.0,1.0
+Branched-chain amino acid catabolism,5.862336861332244e-05,20.0,1.0
+NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10,5.820529059031313e-05,11.0,1.0
+DSCAM interactions,5.7769982307503224e-05,10.0,1.0
+"SUMO is transferred from E1 to E2 (UBE2I, UBC9)",5.759800182850174e-05,6.0,1.0
+RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs),5.728261423902253e-05,4.0,1.0
+Association of TriC/CCT with target proteins during biosynthesis,5.707714250387147e-05,34.0,1.0
+Eukaryotic Translation Termination,5.538640395734974e-05,89.0,1.0
+p53-Dependent G1 DNA Damage Response,5.514872574837182e-05,63.0,1.0
+ERBB2 Regulates Cell Motility,5.51044245697153e-05,13.0,1.0
+AKT phosphorylates targets in the nucleus,5.46418820933445e-05,9.0,1.0
+GAB1 signalosome,5.432443500436641e-05,14.0,1.0
+Ubiquitin-dependent degradation of Cyclin D,5.376098077863717e-05,50.0,1.0
+Defective CSF2RB causes SMDP5,5.374424409796411e-05,3.0,1.0
+mitochondrial fatty acid beta-oxidation of unsaturated fatty acids,5.326581362286412e-05,5.0,1.0
+Syndecan interactions,5.269331198386405e-05,27.0,1.0
+RUNX3 regulates YAP1-mediated transcription,5.253182088142515e-05,7.0,1.0
+Biosynthesis of D-series resolvins,5.231296162678113e-05,3.0,1.0
+ADP signalling through P2Y purinoceptor 1,5.146497026328721e-05,23.0,1.0
+Uptake and function of diphtheria toxin,5.111616823332068e-05,5.0,1.0
+Activated NTRK2 signals through FRS2 and FRS3,5.0607286010896754e-05,9.0,1.0
+Interleukin-6 signaling,5.051978146971391e-05,10.0,1.0
+RUNX3 regulates WNT signaling,5.035904240819433e-05,7.0,1.0
+SEMA3A-Plexin repulsion signaling by inhibiting Integrin adhesion,4.999497488599934e-05,13.0,1.0
+Degradation of GLI1 by the proteasome,4.956157081371309e-05,57.0,1.0
+Generation of second messenger molecules,4.9245447183591094e-05,26.0,1.0
+Negative regulation of NOTCH4 signaling,4.8953465555213714e-05,54.0,1.0
+Germ layer formation at gastrulation,4.8745697084124624e-05,10.0,1.0
+Regulation of commissural axon pathfinding by SLIT and ROBO,4.85071730596963e-05,9.0,1.0
+Pyroptosis,4.832302693183496e-05,23.0,1.0
+G beta:gamma signalling through CDC42,4.8281878955095604e-05,18.0,1.0
+FOXO-mediated transcription of cell cycle genes,4.7397963294928505e-05,16.0,1.0
+Prostacyclin signalling through prostacyclin receptor,4.711415376159325e-05,17.0,1.0
+"Defective EXT1 causes exostoses 1, TRPS2 and CHDS",4.702879226564642e-05,13.0,1.0
+Regulation of APC/C activators between G1/S and early anaphase,4.6467518693911824e-05,79.0,1.0
+RUNX3 regulates CDKN1A transcription,4.510628829234431e-05,6.0,1.0
+Transcription of E2F targets under negative control by DREAM complex,4.4357601338407545e-05,19.0,1.0
+CS/DS degradation,4.404730336468843e-05,14.0,1.0
+Signalling to ERK5,4.4024912462594344e-05,1.0,1.0
+Synthesis of PIPs at the plasma membrane,4.3664827940486997e-05,53.0,1.0
+RUNX1 regulates estrogen receptor mediated transcription,4.336601022776477e-05,5.0,1.0
+NOSTRIN mediated eNOS trafficking,4.296615731139594e-05,4.0,1.0
+mRNA Capping,4.2517413203693774e-05,27.0,1.0
+SHC1 events in ERBB2 signaling,4.1677198056869354e-05,20.0,1.0
+MET activates PTK2 signaling,4.1276896257425666e-05,28.0,1.0
+RHO GTPases regulate CFTR trafficking,4.092084878323963e-05,2.0,1.0
+Amine ligand-binding receptors,4.001218575090637e-05,32.0,1.0
+Downstream signaling of activated FGFR2,3.947247154568176e-05,22.0,1.0
+TBC/RABGAPs,3.913614797030745e-05,42.0,1.0
+Hh mutants are degraded by ERAD,3.888823189543866e-05,54.0,1.0
+"Metabolism of ingested SeMet, Sec, MeSec into H2Se",3.8803084981303727e-05,5.0,1.0
+Small interfering RNA (siRNA) biogenesis,3.8569032738566574e-05,8.0,1.0
+Netrin mediated repulsion signals,3.808768384074693e-05,7.0,1.0
+RHO GTPases Activate Rhotekin and Rhophilins,3.800108166375671e-05,7.0,1.0
+Glycine degradation,3.783711862547792e-05,3.0,1.0
+Nuclear events mediated by NFE2L2,3.760036933822391e-05,93.0,1.0
+GLI3 is processed to GLI3R by the proteasome,3.717883283317184e-05,57.0,1.0
+Lewis blood group biosynthesis,3.683732846530284e-05,13.0,1.0
+NIK-->noncanonical NF-kB signaling,3.653328273796483e-05,57.0,1.0
+MAPK1 (ERK2) activation,3.586123689157434e-05,8.0,1.0
+Activated NTRK2 signals through RAS,3.563819400885993e-05,7.0,1.0
+Pexophagy,3.523593191305039e-05,10.0,1.0
+"Signaling by phosphorylated juxtamembrane, extracellular and kinase domain KIT mutants",3.4819023011974636e-05,20.0,1.0
+Beta-catenin phosphorylation cascade,3.4705642147087864e-05,16.0,1.0
+TRAF3-dependent IRF activation pathway,3.4650307110168177e-05,13.0,1.0
+Cation-coupled Chloride cotransporters,3.4498188411980395e-05,5.0,1.0
+Calnexin/calreticulin cycle,3.3603299127319373e-05,24.0,1.0
+Erythropoietin activates STAT5,3.281421603930978e-05,6.0,1.0
+MicroRNA (miRNA) biogenesis,3.233304864140032e-05,23.0,1.0
+NOTCH4 Intracellular Domain Regulates Transcription,3.186037075069972e-05,19.0,1.0
+Carnitine synthesis,3.0739545935816816e-05,3.0,1.0
+CTLA4 inhibitory signaling,3.03867564435146e-05,18.0,1.0
+Formation of Incision Complex in GG-NER,2.982791099184343e-05,41.0,1.0
+RHO GTPases activate KTN1,2.9640051065862667e-05,9.0,1.0
+Gap-filling DNA repair synthesis and ligation in GG-NER,2.94790735119627e-05,24.0,1.0
+Gain-of-function MRAS complexes activate RAF signaling,2.830057397723737e-05,7.0,1.0
+Molecules associated with elastic fibres,2.802526499328011e-05,37.0,1.0
+APC truncation mutants have impaired AXIN binding,2.7984287488103288e-05,13.0,1.0
+Transport of Ribonucleoproteins into the Host Nucleus,2.7884895719677465e-05,29.0,1.0
+Citric acid cycle (TCA cycle),2.7765283664292484e-05,22.0,1.0
+Processing of Intronless Pre-mRNAs,2.738767396439105e-05,19.0,1.0
+Activation of BIM and translocation to mitochondria ,2.7335315075946807e-05,2.0,1.0
+Inactivation of CSF3 (G-CSF) signaling,2.6863207935988584e-05,22.0,1.0
+Triglyceride catabolism,2.657949737698611e-05,19.0,1.0
+Repression of WNT target genes,2.587420344686404e-05,12.0,1.0
+Metalloprotease DUBs,2.5088396371772923e-05,16.0,1.0
+SUMOylation of SUMOylation proteins,2.4915197313776793e-05,32.0,1.0
+Recycling of bile acids and salts,2.4758102996699117e-05,9.0,1.0
+"Defective POMT2 causes MDDGA2, MDDGB2 and MDDGC2",2.4621196385917474e-05,2.0,1.0
+p53-Independent DNA Damage Response,2.4440188567425593e-05,50.0,1.0
+Molybdenum cofactor biosynthesis,2.43589538197877e-05,5.0,1.0
+G beta:gamma signalling through PI3Kgamma,2.4055666128412466e-05,23.0,1.0
+Dissolution of Fibrin Clot,2.3906379140419304e-05,9.0,1.0
+Defective B4GALT1 causes B4GALT1-CDG (CDG-2d),2.2785568505588044e-05,6.0,1.0
+N-glycan antennae elongation in the medial/trans-Golgi,2.2506052642527494e-05,22.0,1.0
+Ion homeostasis,2.201701742705429e-05,50.0,1.0
+Defective B3GALT6 causes EDSP2 and SEMDJL1,2.1938482243809548e-05,19.0,1.0
+RNA Polymerase III Transcription Initiation From Type 2 Promoter,2.1935256457620557e-05,26.0,1.0
+Prolactin receptor signaling,2.1296250035702918e-05,10.0,1.0
+CTNNB1 S33 mutants aren't phosphorylated,2.1224332367501924e-05,14.0,1.0
+TNFR1-induced proapoptotic signaling,2.109088453475306e-05,24.0,1.0
+Regulation of PTEN localization,2.013623837329813e-05,8.0,1.0
+MAPK3 (ERK1) activation,2.0033712945183382e-05,9.0,1.0
+Lysosome Vesicle Biogenesis,1.9791223005721085e-05,32.0,1.0
+SUMO is proteolytically processed,1.9658243668920992e-05,5.0,1.0
+Conversion from APC/C:Cdc20 to APC/C:Cdh1 in late anaphase,1.9589456273361146e-05,19.0,1.0
+Formation of axial mesoderm,1.9583036271545428e-05,8.0,1.0
+Enzymatic degradation of Dopamine by monoamine oxidase,1.895267399479052e-05,1.0,1.0
+Nuclear signaling by ERBB4,1.8867267330758673e-05,29.0,1.0
+Cyclin E associated events during G1/S transition ,1.8733465748397753e-05,84.0,1.0
+"Tetrahydrobiopterin (BH4) synthesis, recycling, salvage and regulation",1.8696808167434607e-05,9.0,1.0
+RUNX3 regulates RUNX1-mediated transcription,1.781922546193762e-05,2.0,1.0
+NOTCH2 intracellular domain regulates transcription,1.7359140814747826e-05,9.0,1.0
+Regulation of localization of FOXO transcription factors,1.7233644076840228e-05,11.0,1.0
+Synthesis of IP3 and IP4 in the cytosol,1.70547932208e-05,24.0,1.0
+RUNX2 regulates genes involved in differentiation of myeloid cells,1.7047436661891065e-05,3.0,1.0
+SUMOylation of DNA replication proteins,1.7025235010513488e-05,43.0,1.0
+ADP signalling through P2Y purinoceptor 12,1.6150326465484305e-05,19.0,1.0
+Phase 1 - inactivation of fast Na+ channels,1.5979503259645956e-05,6.0,1.0
+Aberrant regulation of mitotic exit in cancer due to RB1 defects,1.5706195775912048e-05,19.0,1.0
+PTK6 Expression,1.542105569120868e-05,4.0,1.0
+alpha-linolenic acid (ALA) metabolism,1.525978982098666e-05,12.0,1.0
+Dectin-2 family,1.5132940069443598e-05,14.0,1.0
+FCGR activation,1.5082941549601034e-05,9.0,1.0
+Azathioprine ADME,1.5027697555877894e-05,18.0,1.0
+RND2 GTPase cycle,1.5005343017024928e-05,37.0,1.0
+Interleukin-20 family signaling,1.4679759821388148e-05,15.0,1.0
+Regulation of FOXO transcriptional activity by acetylation,1.4629631882241625e-05,9.0,1.0
+FGFR4 ligand binding and activation,1.4542445501138427e-05,5.0,1.0
+Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks,1.435165767282474e-05,39.0,1.0
+Translesion Synthesis by POLH,1.4238645682065394e-05,17.0,1.0
+NOTCH1 Intracellular Domain Regulates Transcription,1.3985489138596601e-05,47.0,1.0
+Formation of the cornified envelope,1.3870390289274848e-05,23.0,1.0
+Constitutive Signaling by EGFRvIII,1.381231420855994e-05,14.0,1.0
+Biosynthesis of E-series 18(S)-resolvins,1.380595842646972e-05,4.0,1.0
+Constitutive Signaling by Aberrant PI3K in Cancer,1.3721095453880317e-05,64.0,1.0
+Regulation of TNFR1 signaling,1.3487033471234903e-05,45.0,1.0
+Late endosomal microautophagy,1.3369553219028757e-05,32.0,1.0
+SUMOylation of ubiquitinylation proteins,1.3133435283596008e-05,36.0,1.0
+Constitutive Signaling by NOTCH1 HD Domain Mutants,1.2667736676743593e-05,14.0,1.0
+TNF receptor superfamily (TNFSF) members mediating non-canonical NF-kB pathway,1.1971907615988177e-05,11.0,1.0
+Regulation of TLR by endogenous ligand,1.1766395165598656e-05,12.0,1.0
+Cross-presentation of soluble exogenous antigens (endosomes),1.139036975074896e-05,45.0,1.0
+PI3K events in ERBB4 signaling,1.1142970264371901e-05,8.0,1.0
+Signaling by high-kinase activity BRAF mutants,1.087430353688109e-05,33.0,1.0
+Autodegradation of Cdh1 by Cdh1:APC/C,1.0207621716600113e-05,64.0,1.0
+Defective LFNG causes SCDO3,1.0062768920423221e-05,4.0,1.0
+FBXL7 down-regulates AURKA during mitotic entry and in early mitosis,9.97832807873999e-06,53.0,1.0
+BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members,9.703915305085814e-06,8.0,1.0
+Downstream signaling of activated FGFR1,9.688235658829002e-06,24.0,1.0
+Amyloid fiber formation,9.561477524241166e-06,38.0,1.0
+SLBP independent Processing of Histone Pre-mRNAs,9.513636256522952e-06,9.0,1.0
+SHC1 events in ERBB4 signaling,9.492984324109654e-06,12.0,1.0
+Cytosolic iron-sulfur cluster assembly,9.387606502705443e-06,10.0,1.0
+Opsins,9.361302595293353e-06,3.0,1.0
+Interleukin-35 Signalling,9.291168223076265e-06,11.0,1.0
+Signaling by MAP2K mutants,9.252462048626648e-06,3.0,1.0
+Regulation of activated PAK-2p34 by proteasome mediated degradation,9.096220982644012e-06,48.0,1.0
+Inhibition of Signaling by Overexpressed EGFR,8.987856542540829e-06,5.0,1.0
+Interleukin-7 signaling,8.898874129751506e-06,21.0,1.0
+Downstream signaling of activated FGFR4,8.897123152868115e-06,18.0,1.0
+SRP-dependent cotranslational protein targeting to membrane,8.668072224612954e-06,107.0,1.0
+M-decay: degradation of maternal mRNAs by maternally stored factors,8.334187166865768e-06,37.0,1.0
+Mitochondrial protein import,8.31549806829448e-06,59.0,1.0
+Noncanonical activation of NOTCH3,8.2295011392522e-06,7.0,1.0
+Eicosanoids,7.572378520103408e-06,6.0,1.0
+Nuclear Receptor transcription pathway,7.244399807694925e-06,44.0,1.0
+Heme degradation,7.169912724602699e-06,10.0,1.0
+Erythropoietin activates RAS,7.090671537897941e-06,12.0,1.0
+RUNX2 regulates genes involved in cell migration,6.84576294522417e-06,6.0,1.0
+Release of apoptotic factors from the mitochondria,6.832151405856223e-06,4.0,1.0
+Regulation of RUNX3 expression and activity,6.6607415137005375e-06,55.0,1.0
+Utilization of Ketone Bodies,6.619276251500782e-06,2.0,1.0
+RUNX1 regulates transcription of genes involved in BCR signaling,6.586439164738835e-06,4.0,1.0
+mRNA decay by 3' to 5' exoribonuclease,6.551613330352998e-06,12.0,1.0
+Role of second messengers in netrin-1 signaling,6.322463271308615e-06,9.0,1.0
+Regulation of cytoskeletal remodeling and cell spreading by IPP complex components,6.187585380681499e-06,7.0,1.0
+Export of Viral Ribonucleoproteins from Nucleus,6.158708682108222e-06,30.0,1.0
+Formation of intermediate mesoderm,5.656601141335121e-06,6.0,1.0
+SCF(Skp2)-mediated degradation of p27/p21,5.489023732572009e-06,61.0,1.0
+Acyl chain remodelling of PC,5.411072947088659e-06,15.0,1.0
+Gluconeogenesis,5.380983210729734e-06,30.0,1.0
+Electric Transmission Across Gap Junctions,5.3288863327899394e-06,4.0,1.0
+Formation of definitive endoderm,5.086195518035883e-06,9.0,1.0
+Degradation of GLI2 by the proteasome,4.971045376686039e-06,57.0,1.0
+Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha,4.934386254936241e-06,62.0,1.0
+Meiotic recombination,4.908990295679495e-06,22.0,1.0
+Presynaptic function of Kainate receptors,4.685546797480644e-06,19.0,1.0
+Interleukin-2 signaling,4.485499358476953e-06,10.0,1.0
+Negative regulation of activity of TFAP2 (AP-2) family transcription factors,4.458170046898e-06,6.0,1.0
+Transport of the SLBP independent Mature mRNA,4.437657461259646e-06,32.0,1.0
+Transport of nucleotide sugars,4.3397738693070235e-06,8.0,1.0
+Defective B3GAT3 causes JDSSDHD,4.205825520921716e-06,19.0,1.0
+IKBKB deficiency causes SCID,4.0138116021187125e-06,2.0,1.0
+Neurotoxicity of clostridium toxins,4.007172078437847e-06,10.0,1.0
+PCNA-Dependent Long Patch Base Excision Repair,3.936119286104843e-06,20.0,1.0
+Calcineurin activates NFAT,3.865896033417733e-06,8.0,1.0
+Interleukin-37 signaling,3.7973999101719673e-06,18.0,1.0
+Polo-like kinase mediated events,3.688759536383196e-06,15.0,1.0
+RNA Polymerase I Promoter Opening,3.5184557132890217e-06,4.0,1.0
+Trafficking and processing of endosomal TLR,3.4929168844732253e-06,13.0,1.0
+Defective Mismatch Repair Associated With MSH2,3.4924005347836756e-06,2.0,1.0
+Regulation of IFNA/IFNB signaling,3.4629507828009765e-06,12.0,1.0
+ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,3.1113686650281763e-06,17.0,1.0
+mRNA decay by 5' to 3' exoribonuclease,2.844716531412376e-06,14.0,1.0
+Transport of Mature mRNA derived from an Intron-Containing Transcript,2.7251988925997006e-06,69.0,1.0
+Beta-oxidation of pristanoyl-CoA,2.7148662403568257e-06,7.0,1.0
+"Formation of the active cofactor, UDP-glucuronate",2.501551217922204e-06,2.0,1.0
+Activated NTRK3 signals through RAS,2.4112970714075247e-06,7.0,1.0
+"Synthesis, secretion, and deacylation of Ghrelin",2.3208224679610196e-06,13.0,1.0
+Keratan sulfate biosynthesis,2.312514288477318e-06,23.0,1.0
+G alpha (z) signalling events,2.1391565538985732e-06,44.0,1.0
+Asymmetric localization of PCP proteins,1.997414739001773e-06,62.0,1.0
+Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins,1.8659099830614075e-06,75.0,1.0
+Passive transport by Aquaporins,1.8297162795824687e-06,7.0,1.0
+MyD88 deficiency (TLR2/4),1.7531207423521182e-06,12.0,1.0
+Dimerization of procaspase-8,1.735059367823711e-06,9.0,1.0
+Acyl chain remodelling of PS,1.6838878439433615e-06,11.0,1.0
+PTK6 promotes HIF1A stabilization,1.5976999819191783e-06,5.0,1.0
+Choline catabolism,1.594077084562988e-06,4.0,1.0
+"Synthesis, secretion, and inactivation of Glucagon-like Peptide-1 (GLP-1)",1.470570287558292e-06,15.0,1.0
+Defective CSF2RA causes SMDP4,1.344472201754927e-06,3.0,1.0
+AXIN missense mutants destabilize the destruction complex,1.3418912232435345e-06,13.0,1.0
+"Regulation of glycolysis by fructose 2,6-bisphosphate metabolism",1.3360794139940863e-06,10.0,1.0
+PI3K/AKT activation,1.2889267790160685e-06,9.0,1.0
+Regulation of cortical dendrite branching,1.25868254936619e-06,3.0,1.0
+Transcriptional regulation of testis differentiation,1.2535211587245831e-06,7.0,1.0
+Beta-oxidation of very long chain fatty acids,1.2457350787510543e-06,9.0,1.0
+Regulation of PAK-2p34 activity by PS-GAP/RHG10,1.1825706618525112e-06,1.0,1.0
+Type I hemidesmosome assembly,1.1167050284116494e-06,7.0,1.0
+Downstream TCR signaling,1.027987039244961e-06,90.0,1.0
+Regulation of NPAS4 gene expression,1.0148542416004222e-06,12.0,1.0
+Ubiquinol biosynthesis,9.96068226031871e-07,7.0,1.0
+CDK-mediated phosphorylation and removal of Cdc6,9.864986486050862e-07,71.0,1.0
+mitochondrial fatty acid beta-oxidation of saturated fatty acids,9.804012865649515e-07,8.0,1.0
+Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta),9.739495727483574e-07,13.0,1.0
+ROBO receptors bind AKAP5,9.472385598891559e-07,7.0,1.0
+MET activates PI3K/AKT signaling,9.237282766094693e-07,5.0,1.0
+Synthesis of PI,9.081309498010082e-07,4.0,1.0
+Histidine catabolism,8.997056221294188e-07,3.0,1.0
+Neurophilin interactions with VEGF and VEGFR,8.770048314824004e-07,3.0,1.0
+Signaling by RNF43 mutants,8.766101364596042e-07,6.0,1.0
+The IPAF inflammasome,8.683664055766494e-07,1.0,1.0
+Organic cation transport,8.499153343132585e-07,6.0,1.0
+AUF1 (hnRNP D0) binds and destabilizes mRNA,8.483172490819744e-07,53.0,1.0
+Formation of a pool of free 40S subunits,8.475838949251643e-07,97.0,1.0
+FLT3 signaling through SRC family kinases,7.936329361584887e-07,5.0,1.0
+Microbial modulation of RIPK1-mediated regulated necrosis,7.785808054520496e-07,4.0,1.0
+Defective F9 variant does not activate FX,7.637833432553574e-07,1.0,1.0
+Translesion synthesis by POLK,7.559748917175664e-07,16.0,1.0
+BDNF activates NTRK2 (TRKB) signaling,7.12874711436437e-07,1.0,1.0
+Alternative complement activation,7.061847103687527e-07,4.0,1.0
+cGMP effects,6.62554931738712e-07,15.0,1.0
+Synthesis of PIPs at the late endosome membrane,6.578315290207508e-07,10.0,1.0
+Signaling by MAPK mutants,6.566782642821972e-07,6.0,1.0
+Downregulation of ERBB2:ERBB3 signaling,6.333650067976088e-07,12.0,1.0
+Activation of BMF and translocation to mitochondria,6.051049991508538e-07,2.0,1.0
+Prednisone ADME,6.031300403305768e-07,4.0,1.0
+MTF1 activates gene expression,5.998246370949031e-07,2.0,1.0
+Serine biosynthesis,5.969930033449759e-07,8.0,1.0
+p130Cas linkage to MAPK signaling for integrins,5.807849337921705e-07,12.0,1.0
+Dual Incision in GG-NER,5.61190193797887e-07,39.0,1.0
+Regulation of gene expression in late stage (branching morphogenesis) pancreatic bud precursor cells,4.949160208105595e-07,12.0,1.0
+AKT phosphorylates targets in the cytosol,4.667932217361399e-07,13.0,1.0
+PINK1-PRKN Mediated Mitophagy,4.6499551528502784e-07,18.0,1.0
+Regulation of gene expression by Hypoxia-inducible Factor,4.0609398462329343e-07,9.0,1.0
+Reduction of cytosolic Ca++ levels,3.818009437418233e-07,11.0,1.0
+Metabolism of serotonin,3.748759478940088e-07,1.0,1.0
+Organic anion transporters,3.669877485148746e-07,10.0,1.0
+Sulfide oxidation to sulfate,3.3848829677023996e-07,5.0,1.0
+Chk1/Chk2(Cds1) mediated inactivation of Cyclin B:Cdk1 complex,3.3718966183348953e-07,12.0,1.0
+Virus Assembly and Release,3.1663869184901725e-07,1.0,1.0
+NOTCH4 Activation and Transmission of Signal to the Nucleus,3.127065946859469e-07,11.0,1.0
+Defective ST3GAL3 causes MCT12 and EIEE15,3.085895478556525e-07,6.0,1.0
+Synthesis of Prostaglandins (PG) and Thromboxanes (TX),3.0673330346665704e-07,12.0,1.0
+Chaperone Mediated Autophagy,2.9295272273088156e-07,20.0,1.0
+SLIT2:ROBO1 increases RHOA activity,2.810625443672638e-07,3.0,1.0
+Downregulation of TGF-beta receptor signaling,2.795462954867484e-07,25.0,1.0
+IRS activation,2.721247072252584e-07,3.0,1.0
+SUMO is conjugated to E1 (UBA2:SAE1),2.6100966413833957e-07,4.0,1.0
+Pyrimidine salvage,2.52171489354999e-07,9.0,1.0
+Anchoring fibril formation,2.498119435101147e-07,14.0,1.0
+Activated NTRK2 signals through PI3K,2.3590252835589577e-07,5.0,1.0
+Cell recruitment (pro-inflammatory response),2.0788427544877892e-07,24.0,1.0
+DEx/H-box helicases activate type I IFN and inflammatory cytokines production ,1.9343293168094903e-07,6.0,1.0
+p75NTR negatively regulates cell cycle via SC1,1.860770172573607e-07,5.0,1.0
+Pre-NOTCH Transcription and Translation,1.6565793196217435e-07,32.0,1.0
+Defective gamma-carboxylation of F9,1.5933253400150424e-07,1.0,1.0
+Zygotic genome activation (ZGA),1.5778118717372468e-07,7.0,1.0
+Glycogen breakdown (glycogenolysis),1.5192513352160536e-07,13.0,1.0
+Platelet sensitization by LDL,1.5050683088991593e-07,15.0,1.0
+Truncations of AMER1 destabilize the destruction complex,1.5015830462350172e-07,13.0,1.0
+Inhibition of TSC complex formation by PKB,1.3515903886610573e-07,2.0,1.0
+PKA-mediated phosphorylation of key metabolic factors,1.3383124707731476e-07,3.0,1.0
+Downregulation of ERBB4 signaling,1.2840098533570566e-07,8.0,1.0
+Prefoldin mediated transfer of substrate  to CCT/TriC,1.2011758853501018e-07,26.0,1.0
+Regulation of pyruvate dehydrogenase (PDH) complex,1.0808921371509797e-07,14.0,1.0
+Methionine salvage pathway,9.631550846114362e-08,5.0,1.0
+Activation of NOXA and translocation to mitochondria,9.564875253945736e-08,4.0,1.0
+Retinoid cycle disease events,9.501891124874914e-08,9.0,1.0
+Regulation of PTEN mRNA translation,8.868464870451433e-08,10.0,1.0
+Intracellular metabolism of fatty acids regulates insulin secretion,8.747338896311856e-08,2.0,1.0
+Purine salvage,8.308974857650225e-08,11.0,1.0
+Abasic sugar-phosphate removal via the single-nucleotide replacement pathway,7.958856171793834e-08,1.0,1.0
+SHC1 events in EGFR signaling,7.397416543732578e-08,11.0,1.0
+Entry of Influenza Virion into Host Cell via Endocytosis,7.232788626348284e-08,1.0,1.0
+Synthesis of PG,7.00584613967535e-08,7.0,1.0
+PECAM1 interactions,6.979659402911887e-08,11.0,1.0
+Acyl chain remodelling of PE,6.935450033151038e-08,13.0,1.0
+Regulation of thyroid hormone activity,6.858477647149513e-08,2.0,1.0
+Transcriptional regulation by small RNAs,6.674349220553882e-08,45.0,1.0
+STAT5 activation downstream of FLT3 ITD mutants,6.539600843093593e-08,9.0,1.0
+Sodium/Proton exchangers,6.505380813219711e-08,6.0,1.0
+Linoleic acid (LA) metabolism,6.236901898975861e-08,7.0,1.0
+"Defective POMT1 causes MDDGA1, MDDGB1 and MDDGC1",5.8085612968137003e-08,2.0,1.0
+Inhibition of DNA recombination at telomere,5.5901527146757416e-08,20.0,1.0
+Nicotinamide salvaging,5.566463219051666e-08,14.0,1.0
+Disinhibition of SNARE formation,5.545046434048511e-08,4.0,1.0
+Scavenging of heme from plasma,5.365704591360162e-08,4.0,1.0
+FCERI mediated NF-kB activation,4.792361971859348e-08,77.0,1.0
+Constitutive Signaling by Ligand-Responsive EGFR Cancer Variants,4.7026778008542423e-08,18.0,1.0
+Inactivation of APC/C via direct inhibition of the APC/C complex,4.504754485817027e-08,20.0,1.0
+"Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)",4.213825849257675e-08,16.0,1.0
+CTNNB1 T41 mutants aren't phosphorylated,4.1063527555760976e-08,14.0,1.0
+Acyl chain remodeling of CL,3.542342023114175e-08,4.0,1.0
+TFAP2 (AP-2) family regulates transcription of cell cycle factors,3.507954934519305e-08,4.0,1.0
+Interleukin-15 signaling,3.374729867026368e-08,13.0,1.0
+Cargo concentration in the ER,3.324265202817758e-08,30.0,1.0
+Orc1 removal from chromatin,3.2397885070145885e-08,69.0,1.0
+"Defective CHST14 causes EDS, musculocontractural type",2.8517352864975087e-08,7.0,1.0
+Cleavage of the damaged purine,2.6768556135528323e-08,10.0,1.0
+SHOC2 M1731 mutant abolishes MRAS complex function,2.5606560809516797e-08,7.0,1.0
+Invadopodia formation,2.479015379962947e-08,3.0,1.0
+Role of phospholipids in phagocytosis,2.4447439962652585e-08,21.0,1.0
+Reelin signalling pathway,2.4101843668834976e-08,4.0,1.0
+Ethanol oxidation,2.129790675107107e-08,6.0,1.0
+Ribavirin ADME,2.1019579946459276e-08,9.0,1.0
+Cobalamin (Cbl) metabolism,2.0846707532987724e-08,5.0,1.0
+Synthesis of active ubiquitin: roles of E1 and E2 enzymes,1.9721412477571354e-08,28.0,1.0
+Eicosanoid ligand-binding receptors,1.9255684020572467e-08,13.0,1.0
+Urea cycle,1.9030315141907993e-08,8.0,1.0
+TNFR1-induced NF-kappa-B signaling pathway,1.8595244819266817e-08,31.0,1.0
+NRIF signals cell death from the nucleus,1.8093521824106944e-08,15.0,1.0
+Interleukin-1 processing,1.664378943068884e-08,7.0,1.0
+Regulation of HMOX1 expression and activity,1.3511450713491457e-08,4.0,1.0
+Stimulation of the cell death response by PAK-2p34,1.3391484812899746e-08,1.0,1.0
+Terminal pathway of complement,1.1808147812423707e-08,3.0,1.0
+Aflatoxin activation and detoxification,1.1777990442893035e-08,9.0,1.0
+Metabolism of folate and pterines,1.1584021709138538e-08,15.0,1.0
+IRAK4 deficiency (TLR2/4),1.0406459526117765e-08,13.0,1.0
+TNFR1-mediated ceramide production,1.0061834947347042e-08,4.0,1.0
+LGI-ADAM interactions,8.736554839541622e-09,13.0,1.0
+IL-6-type cytokine receptor ligand interactions,8.703167897823963e-09,15.0,1.0
+Transport of Mature mRNA Derived from an Intronless Transcript,8.345894126770038e-09,39.0,1.0
+Hyaluronan uptake and degradation,8.185377870546383e-09,10.0,1.0
+Cytosolic tRNA aminoacylation,8.142623741213665e-09,6.0,1.0
+PTK6 Regulates RTKs and Their Effectors AKT1 and DOK1,7.50670207231431e-09,8.0,1.0
+Activation of C3 and C5,7.350624314441806e-09,5.0,1.0
+Drug-mediated inhibition of ERBB2 signaling,7.32935192760062e-09,2.0,1.0
+TRP channels,6.241101788339609e-09,21.0,1.0
+RORA activates gene expression,6.124947127310425e-09,17.0,1.0
+Defective F8 cleavage by thrombin,5.782754963777513e-09,2.0,1.0
+Formation of the Editosome,5.452070158053621e-09,2.0,1.0
+Regulation of ornithine decarboxylase (ODC),5.2214885969984315e-09,49.0,1.0
+Defective CHST6 causes MCDC1,5.16063711483952e-09,6.0,1.0
+Chylomicron assembly,5.135477199372609e-09,5.0,1.0
+InlB-mediated entry of Listeria monocytogenes into host cell,4.464678717128735e-09,14.0,1.0
+Modulation by Mtb of host immune system,4.241327775427514e-09,4.0,1.0
+Nucleotide-like (purinergic) receptors,4.092361609778318e-09,13.0,1.0
+Defective CFTR causes cystic fibrosis,4.058662831467809e-09,59.0,1.0
+Adrenaline signalling through Alpha-2 adrenergic receptor,3.998230260674086e-09,2.0,1.0
+DAP12 signaling,3.9605042727810246e-09,29.0,1.0
+Interleukin-9 signaling,3.732754295811543e-09,6.0,1.0
+Defective cofactor function of FVIIIa variant,3.652517821637713e-09,1.0,1.0
+Acrosome Reaction and Sperm:Oocyte Membrane Binding,3.5470313487609553e-09,4.0,1.0
+Regulation of Glucokinase by Glucokinase Regulatory Protein,3.4605095144882933e-09,29.0,1.0
+Formation of Senescence-Associated Heterochromatin Foci (SAHF),3.45450221100037e-09,10.0,1.0
+Metabolism of ingested H2SeO4 and H2SeO3 into H2Se,3.4477182871853953e-09,3.0,1.0
+Acyl chain remodelling of PI,3.0667940115503526e-09,6.0,1.0
+The NLRP1 inflammasome,2.9540712224541386e-09,2.0,1.0
+Synthesis of Leukotrienes (LT) and Eoxins (EX),2.860929561581932e-09,11.0,1.0
+Cohesin Loading onto Chromatin,2.6489014907703294e-09,8.0,1.0
+Evasion of Oxidative Stress Induced Senescence Due to Defective p16INK4A binding to CDK4 and CDK6,2.5126009389371017e-09,2.0,1.0
+Synthesis of PS,2.4786197303222523e-09,1.0,1.0
+Interleukin-36 pathway,2.45735704182763e-09,2.0,1.0
+Formation of tubulin folding intermediates by CCT/TriC,2.4497853964615354e-09,22.0,1.0
+Defective CHST3 causes SEDCJD,2.3799464629387413e-09,7.0,1.0
+YAP1- and WWTR1 (TAZ)-stimulated gene expression,2.272288848004498e-09,11.0,1.0
+"Defective B4GALT7 causes EDS, progeroid type",2.142134513363157e-09,19.0,1.0
+"POU5F1 (OCT4), SOX2, NANOG repress genes related to differentiation",2.112711174737628e-09,7.0,1.0
+TRAIL  signaling,1.8845456603553748e-09,7.0,1.0
+NR1D1 (REV-ERBA) represses gene expression,1.8429509492958497e-09,3.0,1.0
+Receptor Mediated Mitophagy,1.5938125606391758e-09,10.0,1.0
+Loss of Function of FBXW7 in Cancer and NOTCH1 Signaling,1.58652591204394e-09,4.0,1.0
+POLB-Dependent Long Patch Base Excision Repair,1.4300905876872288e-09,6.0,1.0
+Resistance of ERBB2 KD mutants to osimertinib,1.388498434348007e-09,2.0,1.0
+Negative regulators of DDX58/IFIH1 signaling,1.3829741129541616e-09,33.0,1.0
+Hypusine synthesis from eIF5A-lysine,1.358390840825225e-09,3.0,1.0
+Transport of fatty acids,1.263817686337323e-09,4.0,1.0
+Inositol transporters,1.2404705024076811e-09,3.0,1.0
+Protein methylation,1.2238035425669777e-09,12.0,1.0
+Reversible hydration of carbon dioxide,1.207348344549272e-09,9.0,1.0
+PKA activation in glucagon signalling,1.1043855328146852e-09,15.0,1.0
+Cross-presentation of particulate exogenous antigens (phagosomes),1.0917667822090263e-09,6.0,1.0
+Mitotic Metaphase/Anaphase Transition,1.040533015630999e-09,1.0,1.0
+Other interleukin signaling,1.0301303373525041e-09,22.0,1.0
+Multifunctional anion exchangers,8.182496961400022e-10,6.0,1.0
+Activated NTRK3 signals through PI3K,8.112096292140171e-10,5.0,1.0
+IKBKG deficiency causes anhidrotic ectodermal dysplasia with immunodeficiency (EDA-ID) (via TLR),7.573710649376977e-10,2.0,1.0
+Regulation by c-FLIP,7.325056137514903e-10,9.0,1.0
+Ceramide signalling,7.322126148480608e-10,2.0,1.0
+RUNX3 regulates BCL2L11 (BIM) transcription,7.225980451770686e-10,4.0,1.0
+Phosphate bond hydrolysis by NTPDase proteins,6.908198854725265e-10,6.0,1.0
+Activation of RAS in B cells,6.770968178583014e-10,4.0,1.0
+Signaling by Hippo,6.487015163223857e-10,19.0,1.0
+Senescence-Associated Secretory Phenotype (SASP),6.116355193078614e-10,50.0,1.0
+Defective TPR may confer susceptibility towards thyroid papillary carcinoma (TPC),5.830008550169361e-10,29.0,1.0
+TFAP2A acts as a transcriptional repressor during retinoic acid induced cell differentiation,5.79484533892073e-10,4.0,1.0
+Neurofascin interactions,5.529342623075604e-10,6.0,1.0
+PTK6 Regulates Cell Cycle,5.441116880262335e-10,5.0,1.0
+Free fatty acid receptors,5.277165871654566e-10,1.0,1.0
+Interleukin-18 signaling,5.251748986845716e-10,4.0,1.0
+Ca2+ activated K+ channels,5.229432019948771e-10,8.0,1.0
+Tyrosine catabolism,5.064966506863718e-10,3.0,1.0
+Synthesis of pyrophosphates in the cytosol,5.059764426147828e-10,8.0,1.0
+Binding of TCF/LEF:CTNNB1 to target gene promoters,5.056969667054828e-10,7.0,1.0
+Interconversion of 2-oxoglutarate and 2-hydroxyglutarate,4.929029565072775e-10,2.0,1.0
+Fructose biosynthesis,4.3161672351290875e-10,1.0,1.0
+Dectin-1 mediated noncanonical NF-kB signaling,4.2490759168687206e-10,58.0,1.0
+Condensation of Prometaphase Chromosomes,4.158985245699615e-10,10.0,1.0
+Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function,4.0952332508526e-10,22.0,1.0
+Defective SLC16A1 causes symptomatic deficiency in lactate transport (SDLT),3.9902334994709034e-10,1.0,1.0
+RUNX3 regulates NOTCH signaling,3.797866081766725e-10,14.0,1.0
+The NLRP3 inflammasome,3.7748952173700695e-10,15.0,1.0
+CD28 dependent PI3K/Akt signaling,3.7628539171499955e-10,21.0,1.0
+Synthesis of 15-eicosatetraenoic acid derivatives,3.5964386973125546e-10,4.0,1.0
+RHOT1 GTPase cycle,3.5272276753314334e-10,4.0,1.0
+ATP sensitive Potassium channels,3.3519820096582837e-10,3.0,1.0
+Pre-NOTCH Processing in the Endoplasmic Reticulum,3.3428758623487264e-10,5.0,1.0
+p75NTR recruits signalling complexes,3.1543961259208865e-10,12.0,1.0
+Chromatin modifications during the maternal to zygotic transition (MZT),3.136207871446446e-10,9.0,1.0
+Transport of RCbl within the body,2.8741510917762707e-10,6.0,1.0
+Defective F8 binding to von Willebrand factor,2.820887385474899e-10,1.0,1.0
+NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis,2.697850260885936e-10,7.0,1.0
+Defective ABCC8 can cause hypo- and hyper-glycemias,2.678726782552297e-10,1.0,1.0
+NTF4 activates NTRK2 (TRKB) signaling,2.615318922531657e-10,1.0,1.0
+Acyl chain remodeling of DAG and TAG,2.515573066036151e-10,5.0,1.0
+NR1H2 & NR1H3 regulate gene expression linked to triglyceride lipolysis in adipose,2.5071941710758033e-10,4.0,1.0
+Class C/3 (Metabotropic glutamate/pheromone receptors),2.4796252754373147e-10,10.0,1.0
+Interleukin-27 signaling,2.386055683037806e-10,9.0,1.0
+Abacavir transmembrane transport,2.336634608847611e-10,2.0,1.0
+Vitamin B1 (thiamin) metabolism,2.305805138873132e-10,4.0,1.0
+NF-kB is activated and signals survival,2.0838056575116296e-10,12.0,1.0
+Drug resistance in ERBB2 TMD/JMD mutants,2.058672902221582e-10,2.0,1.0
+Metabolism of Angiotensinogen to Angiotensins,2.0553074350175234e-10,9.0,1.0
+Purine ribonucleoside monophosphate biosynthesis,1.9885869594463264e-10,10.0,1.0
+Resistance of ERBB2 KD mutants to sapitinib,1.9358160538469553e-10,2.0,1.0
+EGFR interacts with phospholipase C-gamma,1.8938363667294894e-10,6.0,1.0
+IkBA variant leads to EDA-ID,1.79544913622204e-10,6.0,1.0
+G2 Phase,1.7342649612431853e-10,4.0,1.0
+NCAM1 interactions,1.5887153449683576e-10,35.0,1.0
+Constitutive Signaling by Overexpressed ERBB2,1.4509985419245388e-10,9.0,1.0
+Retrograde transport at the Trans-Golgi-Network,1.3697870678930866e-10,47.0,1.0
+Physiological factors,1.344475459325926e-10,10.0,1.0
+Elevation of cytosolic Ca2+ levels,1.3281919481853296e-10,14.0,1.0
+Translocation of ZAP-70 to Immunological synapse,1.3140970505561253e-10,12.0,1.0
+Heme biosynthesis,1.2959732567143822e-10,13.0,1.0
+Trafficking of myristoylated proteins to the cilium,1.294083048857255e-10,4.0,1.0
+Regulated proteolysis of p75NTR,1.2381505842181566e-10,10.0,1.0
+Glycogen synthesis,1.172643338473908e-10,12.0,1.0
+Insertion of tail-anchored proteins into the endoplasmic reticulum membrane,1.1554748850745036e-10,19.0,1.0
+PP2A-mediated dephosphorylation of key metabolic factors,1.0340550839712424e-10,6.0,1.0
+"POU5F1 (OCT4), SOX2, NANOG activate genes related to proliferation",9.889436618901133e-11,7.0,1.0
+Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET),9.693803858750572e-11,3.0,1.0
+Negative regulation of TCF-dependent signaling by WNT ligand antagonists,9.662753514399892e-11,12.0,1.0
+Peptide chain elongation,9.277008162476837e-11,85.0,1.0
+Creatine metabolism,9.07585044084845e-11,7.0,1.0
+Defective F9 activation,8.642224902027965e-11,1.0,1.0
+Uptake and function of anthrax toxins,7.593783697558894e-11,10.0,1.0
+Regulation of gene expression in early pancreatic precursor cells,7.318309216657192e-11,4.0,1.0
+STAT5 Activation,7.253925137632281e-11,6.0,1.0
+Alanine metabolism,6.877488492092003e-11,1.0,1.0
+CLEC7A/inflammasome pathway,6.576342396980006e-11,5.0,1.0
+APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1,6.314848560834852e-11,72.0,1.0
+Calcitonin-like ligand receptors,6.027107030526983e-11,6.0,1.0
+Miscellaneous substrates,5.986067098767274e-11,5.0,1.0
+CTNNB1 S45 mutants aren't phosphorylated,5.4876837833950296e-11,14.0,1.0
+RNA Pol II CTD phosphorylation and interaction with CE,5.3416307827773716e-11,25.0,1.0
+SMAD2/3 MH2 Domain Mutants in Cancer,5.2988536274834e-11,2.0,1.0
+"Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants",5.1991843958415625e-11,12.0,1.0
+NR1H2 & NR1H3 regulate gene expression to limit cholesterol uptake ,4.5669689979845626e-11,4.0,1.0
+Amino acid transport across the plasma membrane,4.419927860395743e-11,25.0,1.0
+RNA Polymerase I Promoter Escape,4.371316997462641e-11,26.0,1.0
+Ligand-receptor interactions,4.3556950306623006e-11,6.0,1.0
+Alpha-protein kinase 1 signaling pathway,3.7252490214957865e-11,10.0,1.0
+Common Pathway of Fibrin Clot Formation,3.6639167798645085e-11,14.0,1.0
+RHOBTB3 ATPase cycle,3.612115619658881e-11,9.0,1.0
+NoRC negatively regulates rRNA expression,3.406789679417762e-11,43.0,1.0
+Scavenging by Class F Receptors,3.0760103388208244e-11,5.0,1.0
+Activation of AMPA receptors,3.062077754274886e-11,3.0,1.0
+Transcription of E2F targets under negative control by p107 (RBL1) and p130 (RBL2) in complex with HDAC1,3.061956219491746e-11,16.0,1.0
+Evasion of Oxidative Stress Induced Senescence Due to Defective p16INK4A binding to CDK4,2.852246245897102e-11,1.0,1.0
+Folding of actin by CCT/TriC,2.8165528970072433e-11,9.0,1.0
+Cristae formation,2.729001265932321e-11,10.0,1.0
+Signaling by FLT3 fusion proteins,2.673960336274307e-11,18.0,1.0
+Breakdown of the nuclear lamina,2.5125751503622736e-11,2.0,1.0
+Scavenging by Class B Receptors,2.378423382627038e-11,3.0,1.0
+Regulation of KIT signaling,2.283766076229541e-11,15.0,1.0
+FasL/ CD95L signaling,2.1124609223099806e-11,3.0,1.0
+AKT-mediated inactivation of FOXO1A,1.994236310003423e-11,3.0,1.0
+Axonal growth stimulation,1.9521589025042305e-11,3.0,1.0
+NOSIP mediated eNOS trafficking,1.93249833863952e-11,1.0,1.0
+Biotin transport and metabolism,1.665798222399115e-11,10.0,1.0
+Synthesis of diphthamide-EEF2,1.6168469018187455e-11,7.0,1.0
+Aryl hydrocarbon receptor signalling,1.5228775499602924e-11,6.0,1.0
+IRF3-mediated induction of type I IFN,1.502733524748264e-11,9.0,1.0
+Synthesis of PIPs in the nucleus,1.3329830857955458e-11,2.0,1.0
+Activated NTRK2 signals through PLCG1,1.1738570739658971e-11,2.0,1.0
+Termination of O-glycan biosynthesis,1.1494817812399363e-11,14.0,1.0
+FGFR2 ligand binding and activation,1.1276466639309333e-11,11.0,1.0
+Acyl chain remodelling of PG,1.0569098104606945e-11,8.0,1.0
+LDL remodeling,1.023492371663107e-11,3.0,1.0
+Phase 4 - resting membrane potential,9.980006926576885e-12,13.0,1.0
+Signaling by GSK3beta mutants,8.818997323649757e-12,14.0,1.0
+Resistance of ERBB2 KD mutants to afatinib,8.816996454654889e-12,2.0,1.0
+Acetylcholine inhibits contraction of outer hair cells,8.815191422389055e-12,3.0,1.0
+Sensing of DNA Double Strand Breaks,8.695142676822999e-12,4.0,1.0
+Signaling by ERBB2 ECD mutants,8.589115382297431e-12,14.0,1.0
+CD28 dependent Vav1 pathway,7.94181301086204e-12,10.0,1.0
+Evasion of Oncogene Induced Senescence Due to Defective p16INK4A binding to CDK4,7.726212669207383e-12,1.0,1.0
+Alpha-defensins,7.519017691066031e-12,2.0,1.0
+Defective DHDDS causes RP59,7.211701216052931e-12,1.0,1.0
+Fatty acids,7.172559558162846e-12,5.0,1.0
+NR1H2 & NR1H3 regulate gene expression linked to gluconeogenesis ,7.0938695041635305e-12,4.0,1.0
+Post-transcriptional silencing by small RNAs,6.8509681152696426e-12,6.0,1.0
+Protein repair,6.6436396939209875e-12,5.0,1.0
+CD22 mediated BCR regulation,6.504333849783758e-12,3.0,1.0
+Propionyl-CoA catabolism,6.3750141788761376e-12,3.0,1.0
+RAS GTPase cycle mutants,6.264347327303983e-12,2.0,1.0
+CASP8 activity is inhibited,6.184043149491522e-12,9.0,1.0
+Chylomicron clearance,6.075850349263027e-12,4.0,1.0
+Creation of C4 and C2 activators,6.038058311870179e-12,8.0,1.0
+tRNA modification in the mitochondrion,5.716829878884522e-12,7.0,1.0
+Defective MMADHC causes MMAHCD,5.0915178779334394e-12,1.0,1.0
+HCN channels,4.653661894780447e-12,3.0,1.0
+Establishment of Sister Chromatid Cohesion,4.614693453925407e-12,9.0,1.0
+Glutathione synthesis and recycling,4.548370371043571e-12,10.0,1.0
+Unwinding of DNA,4.497765113103864e-12,11.0,1.0
+Lysine catabolism,4.173683630588067e-12,11.0,1.0
+DNA methylation,4.125827312295873e-12,4.0,1.0
+GLI proteins bind promoters of Hh responsive genes to promote transcription,3.905841334444206e-12,6.0,1.0
+Ion influx/efflux at host-pathogen interface,3.855698480019882e-12,3.0,1.0
+The retinoid cycle in cones (daylight vision),3.799444423687897e-12,2.0,1.0
+TNFs bind their physiological receptors,3.7324634164817886e-12,16.0,1.0
+GRB2 events in EGFR signaling,3.4844284256467133e-12,10.0,1.0
+Hydrolysis of LPC,2.9727473703533225e-12,5.0,1.0
+TGFBR1 LBD Mutants in Cancer,2.7251298785035898e-12,3.0,1.0
+Glycerophospholipid catabolism,2.5083417009952743e-12,5.0,1.0
+Packaging Of Telomere Ends,2.4751421455230973e-12,6.0,1.0
+Sodium/Calcium exchangers,2.310274484724597e-12,9.0,1.0
+Catecholamine biosynthesis,2.269599334581263e-12,2.0,1.0
+Specification of primordial germ cells,2.2147424113291364e-12,10.0,1.0
+Influenza Virus Induced Apoptosis,2.044840915730992e-12,1.0,1.0
+Activation of the phototransduction cascade,1.984222032550856e-12,4.0,1.0
+FLT3 signaling by CBL mutants,1.958793925059698e-12,6.0,1.0
+HuR (ELAVL1) binds and stabilizes mRNA,1.7650116987101045e-12,9.0,1.0
+Transport and synthesis of PAPS,1.7021970714083219e-12,4.0,1.0
+Synthesis of (16-20)-hydroxyeicosatetraenoic acids (HETE),1.5632807332916829e-12,2.0,1.0
+Recycling of eIF2:GDP,1.2890693867137547e-12,7.0,1.0
+CREB3 factors activate genes,1.237342611304053e-12,7.0,1.0
+Defective HLCS causes multiple carboxylase deficiency,1.131576563563087e-12,6.0,1.0
+Resistance of ERBB2 KD mutants to tesevatinib,1.1241232593349518e-12,2.0,1.0
+Cholesterol biosynthesis via lathosterol,1.10410014683151e-12,3.0,1.0
+Resistance of ERBB2 KD mutants to AEE788,1.0129618028281489e-12,2.0,1.0
+Recognition and association of DNA glycosylase with site containing an affected purine,9.053094655199684e-13,10.0,1.0
+Epithelial-Mesenchymal Transition (EMT) during gastrulation,8.942892313276477e-13,4.0,1.0
+ARL13B-mediated ciliary trafficking of INPP5E,8.453179778587784e-13,2.0,1.0
+Intestinal hexose absorption,8.250135873178158e-13,1.0,1.0
+Resistance of ERBB2 KD mutants to neratinib,8.202931517201635e-13,2.0,1.0
+SUMOylation of nuclear envelope proteins,8.08372333089118e-13,2.0,1.0
+Metal sequestration by antimicrobial proteins,8.012857465992936e-13,3.0,1.0
+Glucocorticoid biosynthesis,7.959469141251177e-13,4.0,1.0
+Striated Muscle Contraction,7.508770373121216e-13,26.0,1.0
+Zinc transporters,6.990361326901684e-13,11.0,1.0
+Processive synthesis on the lagging strand,6.397627069283509e-13,14.0,1.0
+SMAD2/3 Phosphorylation Motif Mutants in Cancer,6.221069474439356e-13,5.0,1.0
+GRB7 events in ERBB2 signaling,6.142118343606314e-13,4.0,1.0
+Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),6.127444441483511e-13,91.0,1.0
+KSRP (KHSRP) binds and destabilizes mRNA,6.082667927528861e-13,16.0,1.0
+InlA-mediated entry of Listeria monocytogenes into host cells,5.744672391717526e-13,8.0,1.0
+ATF6B (ATF6-beta) activates chaperones,5.317324615498809e-13,3.0,1.0
+Evasion of Oncogene Induced Senescence Due to Defective p16INK4A binding to CDK4 and CDK6,5.220174230454959e-13,2.0,1.0
+Chylomicron remodeling,5.079611567956275e-13,4.0,1.0
+NFG and proNGF binds to p75NTR,5.034497393558336e-13,2.0,1.0
+Resistance of ERBB2 KD mutants to lapatinib,4.897536637275047e-13,2.0,1.0
+TRAF6 mediated IRF7 activation,3.051004987103426e-13,14.0,1.0
+Arachidonate production from DAG,2.9440089319544436e-13,4.0,1.0
+Defective CP causes aceruloplasminemia (ACERULOP),2.799933411204571e-13,1.0,1.0
+Signaling by TCF7L2 mutants,2.782569512510125e-13,2.0,1.0
+VLDL clearance,2.6701124900881195e-13,4.0,1.0
+Interleukin-10 signaling,2.6045997945902823e-13,35.0,1.0
+PTK6 Activates STAT3,2.295185194825523e-13,3.0,1.0
+Glycogen storage disease type II (GAA),1.935105621203232e-13,1.0,1.0
+MET activates PTPN11,1.916055809336853e-13,4.0,1.0
+Interleukin-21 signaling,1.6994348126911784e-13,9.0,1.0
+G2/M DNA replication checkpoint,1.679059600042685e-13,4.0,1.0
+Defective Intrinsic Pathway for Apoptosis Due to p14ARF Loss of Function,1.6452275056206661e-13,1.0,1.0
+Interaction With Cumulus Cells And The Zona Pellucida,1.1690406374298342e-13,4.0,1.0
+Enzymatic degradation of dopamine by COMT,1.1174042819312278e-13,2.0,1.0
+"tRNA-derived small RNA (tsRNA or tRNA-related fragment, tRF) biogenesis",1.1118268315382091e-13,2.0,1.0
+Signalling to STAT3,1.0433149257250865e-13,2.0,1.0
+Androgen biosynthesis,8.729657415704571e-14,5.0,1.0
+Defective MTR causes HMAG,8.172166721169457e-14,1.0,1.0
+Resistance of ERBB2 KD mutants to trastuzumab,8.133038319312067e-14,2.0,1.0
+Biosynthesis of DPAn-3 SPMs,7.915526263447502e-14,2.0,1.0
+Signaling by cytosolic PDGFRA and PDGFRB fusion proteins,7.740048384960924e-14,2.0,1.0
+Signaling by LRP5 mutants ,7.646597325237609e-14,5.0,1.0
+FGFR2 mutant receptor activation,7.140104848833534e-14,25.0,1.0
+Vitamins,6.167399556779273e-14,3.0,1.0
+VLDL assembly,4.280791110583638e-14,3.0,1.0
+Interleukin-23 signaling,4.2192746288134013e-14,7.0,1.0
+Glycogen storage disease type IV (GBE1),3.9161149746788816e-14,1.0,1.0
+Events associated with phagocytolytic activity of PMN cells,3.587496205438063e-14,1.0,1.0
+Hormone ligand-binding receptors,2.5719048709745607e-14,2.0,1.0
+CDC6 association with the ORC:origin complex,2.135825169621554e-14,7.0,1.0
+Transport of glycerol from adipocytes to the liver by Aquaporins,1.8135089661225757e-14,1.0,1.0
+TGFBR1 KD Mutants in Cancer,1.5628900928523075e-14,5.0,1.0
+Defective DNA double strand break response due to BRCA1 loss of function,1.3888043390703244e-14,1.0,1.0
+MyD88 deficiency (TLR5),1.1863879120935269e-14,1.0,1.0
+Localization of the PINCH-ILK-PARVIN complex to focal adhesions,1.1174665361936496e-14,3.0,1.0
+TYSND1 cleaves peroxisomal proteins,1.0754604202094103e-14,6.0,1.0
+IRF3 mediated activation of type 1 IFN,9.270226088911984e-15,2.0,1.0
+Metabolism of vitamin K,9.083228566878306e-15,2.0,1.0
+rRNA modification in the mitochondrion,8.504037674800609e-15,2.0,1.0
+Butyrophilin (BTN) family interactions,8.448083738928799e-15,7.0,1.0
+Regulation of FZD by ubiquitination,7.383122837420714e-15,18.0,1.0
+"Activation, translocation and oligomerization of BAX",5.658771949016481e-15,1.0,1.0
+Defective NEU1 causes sialidosis,5.6086410611712795e-15,2.0,1.0
+Defective CUBN causes MGA1,4.209752048999081e-15,1.0,1.0
+MET interacts with TNS proteins,3.691204852715519e-15,3.0,1.0
+"Defective ABCC9 causes CMD10, ATFB12 and Cantu syndrome",3.564734794181714e-15,1.0,1.0
+"Activation, myristolyation of BID and translocation to mitochondria",3.3623274716512614e-15,2.0,1.0
+Drug-mediated inhibition of MET activation,3.31644648097017e-15,1.0,1.0
+Lysosomal oligosaccharide catabolism,2.6598102798802818e-15,3.0,1.0
+Biosynthesis of electrophilic ω-3 PUFA oxo-derivatives,2.3880181865789237e-15,1.0,1.0
+NTF3 activates NTRK2 (TRKB) signaling,2.0452667883391208e-15,1.0,1.0
+Mitochondrial ABC transporters,1.8182635686914192e-15,3.0,1.0
+PLCG1 events in ERBB2 signaling,1.5750322280704315e-15,3.0,1.0
+Defective SLC40A1 causes hemochromatosis 4 (HFE4) (macrophages),1.3085300584478311e-15,1.0,1.0
+NTRK3 as a dependence receptor,1.0370983662921186e-15,2.0,1.0
+FGFR1 ligand binding and activation,9.48271467189863e-16,11.0,1.0
+Astrocytic Glutamate-Glutamine Uptake And Metabolism,8.458862894955587e-16,3.0,1.0
+MET Receptor Activation,8.450308613359592e-16,4.0,1.0
+Biosynthesis of aspirin-triggered D-series resolvins,7.637531677921717e-16,2.0,1.0
+Synthesis of dolichyl-phosphate mannose,6.119306703485179e-16,2.0,1.0
+Antagonism of Activin by Follistatin,4.926002374886787e-16,3.0,1.0
+Hyaluronan biosynthesis and export,3.1760463539644725e-16,3.0,1.0
+GRB2:SOS provides linkage to MAPK signaling for Integrins ,1.3703423601317363e-16,12.0,1.0
+Defective CYP11A1 causes AICSR,1.2945705567208122e-16,2.0,1.0
+Defective ABCG8 causes GBD4 and sitosterolemia,7.608489588509873e-17,1.0,1.0
+Bicarbonate transporters,3.0289926321417805e-17,8.0,1.0
+VEGF binds to VEGFR leading to receptor dimerization,2.0110995490151995e-17,6.0,1.0
+Type II Na+/Pi cotransporters,1.4293102228023094e-17,1.0,1.0
+Myoclonic epilepsy of Lafora,7.761965101660729e-18,8.0,1.0
+PAOs oxidise polyamines to amines,2.0232443689015527e-18,1.0,1.0
+Defective DPM1 causes DPM1-CDG,1.0960058683690118e-18,2.0,1.0
+"TET1,2,3 and TDG demethylate DNA",2.0497751935934479e-19,3.0,1.0
+Fibronectin matrix formation,1.8149388081039988e-19,3.0,1.0
+The AIM2 inflammasome,4.839644872396235e-20,2.0,1.0
+Fructose catabolism,2.6928437659086196e-20,3.0,1.0
+SMAD4 MH2 Domain Mutants in Cancer,1.3144550499328633e-20,2.0,1.0
+RUNX3 Regulates Immune Response and Cell Migration,1.0793946905726526e-20,4.0,1.0
+ABO blood group biosynthesis,3.848341690912964e-21,2.0,1.0
+Defective DPM2 causes DPM2-CDG,2.209001593421751e-21,2.0,1.0
+Atorvastatin ADME,7.707295448364082e-22,4.0,1.0
+Phenylalanine metabolism,6.737520789061001e-22,4.0,1.0
+MET activates STAT3,4.384674367300898e-22,2.0,1.0
+Transport of organic anions,7.253789367368596e-23,8.0,1.0
+Activation and oligomerization of BAK protein,1.9983516039192464e-23,1.0,1.0
+Defective AMN causes MGA1,1.349857907488446e-23,1.0,1.0
+TGFBR2 MSI Frameshift Mutants in Cancer,1.1828198355179756e-23,1.0,1.0
+PTK6 Down-Regulation,1.4166530823821597e-25,1.0,1.0
+Reuptake of GABA,1.3752747350576679e-25,3.0,1.0
+5-Phosphoribose 1-diphosphate biosynthesis,9.020911333587812e-27,1.0,1.0
+Interconversion of polyamines,6.3294862862534965e-27,2.0,1.0
+Coenzyme A biosynthesis,0.0,6.0,1.0
+Biosynthesis of protectins,0.0,1.0,1.0
+Regulation of gene expression in endocrine-committed (NEUROG3+) progenitor cells,0.0,2.0,1.0
+Pyrophosphate hydrolysis,0.0,2.0,1.0
+Cholesterol biosynthesis via desmosterol,0.0,3.0,1.0
+Ciprofloxacin ADME,0.0,3.0,1.0
+Classical Kir channels,0.0,2.0,1.0
+Conjugation of carboxylic acids,0.0,3.0,1.0
+TWIK-releated acid-sensitive K+ channel (TASK),0.0,1.0,1.0
+Cysteine formation from homocysteine,0.0,1.0,1.0
+XAV939 stabilizes AXIN,0.0,1.0,1.0
+Wax biosynthesis,0.0,2.0,1.0
+Pyrimidine biosynthesis,0.0,2.0,1.0
+Defective ABCD4 causes MAHCJ,0.0,1.0,1.0
+Defective ABCG5 causes sitosterolemia,0.0,1.0,1.0
+Proton/oligopeptide cotransporters,0.0,3.0,1.0
+Tandem of pore domain in a weak inwardly rectifying K+ channels (TWIK),0.0,1.0,1.0
+Biosynthesis of E-series 18(R)-resolvins,0.0,3.0,1.0
+Defective ALG14 causes ALG14-CMS,0.0,1.0,1.0
+TWIK related potassium channel (TREK),0.0,2.0,1.0
+Synthesis of wybutosine at G37 of tRNA(Phe),0.0,5.0,1.0
+Abacavir metabolism,0.0,2.0,1.0
+Activated NTRK3 signals through PLCG1,0.0,2.0,1.0
+Synthesis of IPs in the nucleus,0.0,3.0,1.0
+Sperm Motility And Taxes,0.0,3.0,1.0
+"Sodium-coupled sulphate, di- and tri-carboxylate transporters",0.0,3.0,1.0
+Signaling by MST1,0.0,3.0,1.0
+Alpha-oxidation of phytanate,0.0,5.0,1.0
+Scavenging by Class H Receptors,0.0,2.0,1.0
+STAT6-mediated induction of chemokines,0.0,1.0,1.0
+SDK interactions,0.0,1.0,1.0
+Rhesus glycoproteins mediate ammonium transport.,0.0,1.0,1.0
+Beta defensins,0.0,1.0,1.0
+Biogenic amines are oxidatively deaminated to aldehydes by MAOA and MAOB,0.0,1.0,1.0
+Biosynthesis of DHA-derived sulfido conjugates,0.0,1.0,1.0
+Defective ACTH causes obesity and POMCD,0.0,1.0,1.0
+Galactose catabolism,0.0,4.0,1.0
+Potassium transport channels,0.0,2.0,1.0
+Estrogen biosynthesis,0.0,4.0,1.0
+Lipid particle organization,0.0,2.0,1.0
+Defective SLC7A7 causes lysinuric protein intolerance (LPI),0.0,1.0,1.0
+UNC93B1 deficiency - HSE,0.0,1.0,1.0
+Degradation of GABA,0.0,1.0,1.0
+Digestion of dietary carbohydrate,0.0,2.0,1.0
+Intracellular oxygen transport,0.0,1.0,1.0
+Electron transport from NADPH to Ferredoxin,0.0,1.0,1.0
+Interaction between PHLDA1 and AURKA,0.0,1.0,1.0
+Glycogen storage disease type 0 (muscle GYS1),0.0,1.0,1.0
+Insulin effects increased synthesis of Xylulose-5-Phosphate,0.0,1.0,1.0
+IRAK4 deficiency (TLR5),0.0,3.0,1.0
+Hydrolysis of LPE,0.0,1.0,1.0
+Glycoprotein hormones,0.0,3.0,1.0
+TGFBR2 Kinase Domain Mutants in Cancer,0.0,2.0,1.0
+GABA synthesis,0.0,1.0,1.0
+Glycogen storage disease type XV (GYG1),0.0,1.0,1.0
+Defective SLC40A1 causes hemochromatosis 4 (HFE4) (duodenum),0.0,1.0,1.0
+"Defective POMGNT1 causes MDDGA3, MDDGB3 and MDDGC3",0.0,1.0,1.0
+Lysosphingolipid and LPA receptors,0.0,7.0,1.0
+Defective Mismatch Repair Associated With MSH3,0.0,1.0,1.0
+"Defective AVP does not bind AVPR1A,B and causes neurohypophyseal diabetes insipidus (NDI)",0.0,1.0,1.0
+Defective CD320 causes MMATC,0.0,1.0,1.0
+The fatty acid cycling model,0.0,2.0,1.0
+Defective DNA double strand break response due to BARD1 loss of function,0.0,1.0,1.0
+The proton buffering model,0.0,2.0,1.0
+PLC-gamma1 signalling,0.0,2.0,1.0
+Threonine catabolism,0.0,2.0,1.0
+Organic anion transport,0.0,2.0,1.0
+Defective DPM3 causes DPM3-CDG,0.0,2.0,1.0
+Defective GCLC causes HAGGSD,0.0,1.0,1.0
+Nectin/Necl  trans heterodimerization,0.0,2.0,1.0
+Defective Inhibition of DNA Recombination at Telomere,0.0,1.0,1.0
+NTF3 activates NTRK3 signaling,0.0,1.0,1.0
+Uptake of dietary cobalamins into enterocytes,0.0,3.0,1.0
+Defective MTRR causes HMAE,0.0,1.0,1.0
+Plasmalogen biosynthesis,0.0,2.0,1.0

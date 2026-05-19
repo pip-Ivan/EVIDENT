@@ -1,0 +1,171 @@
+feature_name,importance,in_degree,out_degree
+"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",0.13998493854217892,3.0,1.0
+Infectious disease,0.11235320378114515,3.0,1.0
+Nervous system development,0.10406183557507817,2.0,1.0
+RNA Polymerase II Transcription,0.04979492074849101,8.0,1.0
+Adaptive Immune System,0.03568444576117206,8.0,1.0
+Signaling by GPCR,0.03498819915036651,2.0,1.0
+Transmission across Chemical Synapses,0.03350478418355463,5.0,1.0
+Post-translational protein modification,0.030872682852935616,12.0,1.0
+rRNA processing,0.02973238004079392,2.0,1.0
+Epigenetic regulation of gene expression,0.028947306990069498,6.0,1.0
+Innate Immune System,0.02603188219136318,14.0,1.0
+"Cell Cycle, Mitotic",0.02415280752545722,5.0,1.0
+Membrane Trafficking,0.02153937795790961,8.0,1.0
+Metabolism of lipids,0.021062300264632662,10.0,1.0
+DNA Double-Strand Break Repair,0.020981502704959173,3.0,1.0
+"Plasma lipoprotein assembly, remodeling, and clearance",0.01912036173341341,3.0,1.0
+Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),0.01816097042640242,1.0,1.0
+Processing of Capped Intron-Containing Pre-mRNA,0.017166185811887523,3.0,1.0
+Cytokine Signaling in Immune system,0.0164714170149022,8.0,1.0
+Integrin cell surface interactions,0.012806267417013373,1.0,1.0
+Chromatin modifying enzymes,0.012344635839966945,5.0,1.0
+Signaling by Nuclear Receptors,0.012151031908541813,3.0,1.0
+Signaling by Receptor Tyrosine Kinases,0.011972198671158691,13.0,1.0
+ECM proteoglycans,0.01189008850468478,1.0,1.0
+Degradation of the extracellular matrix,0.011517902696794086,2.0,1.0
+Protein-protein interactions at synapses,0.010806526313542904,3.0,1.0
+Cilium Assembly,0.01064975445184441,3.0,1.0
+Death Receptor Signaling,0.010180280503007625,4.0,1.0
+DNA Replication Pre-Initiation,0.0062952485469080196,2.0,1.0
+Cellular responses to stress,0.006220426577498489,9.0,1.0
+Cardiogenesis,0.005904949368936723,1.0,1.0
+Factors involved in megakaryocyte development and platelet production,0.005796335877783844,1.0,1.0
+RNA Polymerase III Transcription,0.005770209718292992,4.0,1.0
+Translation,0.005370332435153548,6.0,1.0
+Activation of HOX genes during differentiation,0.005116671639319384,1.0,1.0
+Intracellular signaling by second messengers,0.005107810471685132,2.0,1.0
+Diseases of DNA repair,0.00493423173959516,2.0,1.0
+Meiosis,0.004575320323968233,2.0,2.0
+MAPK family signaling cascades,0.004235623402438635,2.0,1.0
+Metabolism of vitamins and cofactors,0.0034562225009461102,3.0,1.0
+Metabolism of amino acids and derivatives,0.00336216941196781,21.0,1.0
+Integration of energy metabolism,0.0031242643378385396,7.0,1.0
+Transcriptional regulation of granulopoiesis,0.0028671464302521023,1.0,1.0
+Cell surface interactions at the vascular wall,0.0022933793196342257,3.0,1.0
+Diseases of metabolism,0.0022403227460528786,6.0,1.0
+Metabolism of carbohydrates,0.002205687356142248,10.0,1.0
+Protein folding,0.002200706363625555,2.0,1.0
+Olfactory Signaling Pathway,0.00211192336211918,1.0,1.0
+Nonsense-Mediated Decay (NMD),0.0018819638952898752,2.0,1.0
+Signaling by WNT,0.0016865034465587247,4.0,1.0
+Transcriptional regulation of white adipocyte differentiation,0.00168614580068983,1.0,1.0
+Class I peroxisomal membrane protein import,0.00166829654512172,1.0,1.0
+Nephrin family interactions,0.001443548727912017,1.0,1.0
+Paracetamol ADME,0.001441401265380972,1.0,1.0
+Biological oxidations,0.001361879795004612,3.0,1.0
+Sensory processing of sound,0.00135863021829344,2.0,1.0
+Myogenesis,0.0013019486191780802,1.0,1.0
+"Platelet activation, signaling and aggregation",0.001293941012886243,7.0,1.0
+Apoptosis,0.0012592170570575887,4.0,1.0
+Iron uptake and transport,0.0011258852988977799,1.0,1.0
+tRNA processing,0.0010796833680022323,4.0,1.0
+Aspirin ADME,0.0010101518134765972,1.0,1.0
+Diseases of signal transduction by growth factor receptors and second messengers,0.0009139503412313717,13.0,1.0
+Sensory perception of taste,0.0008288687253836897,2.0,1.0
+Signaling by TGFB family members,0.0008010991467963535,3.0,1.0
+Cell junction organization,0.0007373960818093,3.0,1.0
+Surfactant metabolism,0.0007346486766370364,1.0,1.0
+Smooth Muscle Contraction,0.0006711961799143058,1.0,1.0
+DNA Damage Bypass,0.0006463750278148121,2.0,1.0
+Gene Silencing by RNA,0.0005443048598509,6.0,1.0
+The citric acid (TCA) cycle and respiratory electron transport,0.0005326404877936,2.0,1.0
+Gastrulation,0.00040228399103518704,9.0,1.0
+Nucleotide Excision Repair,0.00031761750424876705,2.0,1.0
+Binding and Uptake of Ligands by Scavenger Receptors,0.00029434068513140997,5.0,1.0
+Regulation of mRNA stability by proteins that bind AU-rich elements,0.00025026432277637,5.0,1.0
+Diseases of programmed cell death,0.00023223023626063998,3.0,1.0
+Macroautophagy,0.00019452584328271,1.0,1.0
+Base Excision Repair,0.00011270224332311,2.0,1.0
+Potassium Channels,2.5255663939530004e-05,5.0,1.0
+Signaling by NOTCH,1.1275259754216025e-05,5.0,1.0
+Chromosome Maintenance,1.065451494914e-05,2.0,1.0
+Diseases of hemostasis,1.025797679561e-05,1.0,1.0
+Mitochondrial biogenesis,9.368450042904953e-06,3.0,1.0
+Cell Cycle Checkpoints,3.2084394107989523e-07,3.0,1.0
+Signaling by Erythropoietin,3.2088228833982826e-08,4.0,1.0
+Miscellaneous transport and binding events,2.1423537983256937e-08,1.0,1.0
+Metabolism of non-coding RNA,7.371353703831136e-10,1.0,1.0
+Laminin interactions,1.1509435344306314e-10,1.0,1.0
+Ion channel transport,7.100324155208979e-11,2.0,1.0
+MTOR signalling,5.494151692692023e-11,3.0,1.0
+Transmission across Electrical Synapses ,5.302000209406583e-11,1.0,1.0
+Synthesis of DNA,1.549827466051402e-11,3.0,1.0
+Regulated Necrosis,7.423368760313968e-12,2.0,1.0
+Cardiac conduction,4.134163749409896e-12,7.0,1.0
+Signal regulatory protein family interactions,4.123291494180898e-12,1.0,1.0
+SLC-mediated transmembrane transport,2.2990472074325163e-12,4.0,1.0
+Diseases of Immune System,1.881445809640361e-12,1.0,1.0
+Processing of Capped Intronless Pre-mRNA,5.128025134890415e-13,3.0,1.0
+Platelet homeostasis,5.048804401527982e-13,4.0,1.0
+Aquaporin-mediated transport,3.972472390431576e-13,3.0,1.0
+Inositol phosphate metabolism,3.551714173889564e-13,4.0,1.0
+RNA Polymerase I Transcription,1.274360084086376e-14,2.0,1.0
+Mitochondrial protein import,5.3593650174064575e-15,1.0,1.0
+Metabolism of nitric oxide: NOS3 activation and regulation,6.696093143381325e-16,3.0,1.0
+Signaling by Non-Receptor Tyrosine Kinases,5.163848595603142e-16,1.0,1.0
+Diseases of mitotic cell cycle,0.0,2.0,1.0
+"BMAL1:CLOCK,NPAS2 activates circadian gene expression",0.0,1.0,1.0
+Keratinization,0.0,1.0,1.0
+LGI-ADAM interactions,0.0,1.0,1.0
+Late endosomal microautophagy,0.0,1.0,1.0
+Fertilization,0.0,3.0,1.0
+Maternal to zygotic transition (MZT),0.0,5.0,1.0
+Specification of primordial germ cells,0.0,1.0,1.0
+Signaling by NODAL,0.0,1.0,1.0
+Signaling by Leptin,0.0,1.0,1.0
+Signaling by Hippo,0.0,1.0,1.0
+Signaling by Hedgehog,0.0,3.0,1.0
+Elastic fibre formation,0.0,1.0,1.0
+Fibronectin matrix formation,0.0,1.0,1.0
+Striated Muscle Contraction,0.0,1.0,1.0
+Disorders of transmembrane transporters,0.0,2.0,1.0
+Intestinal absorption,0.0,1.0,1.0
+Amyloid fiber formation,0.0,1.0,1.0
+mRNA Editing,0.0,2.0,1.0
+mRNA Capping,0.0,1.0,1.0
+Visual phototransduction,0.0,3.0,1.0
+Insulin-like Growth Factor-2 mRNA Binding Proteins (IGF2BPs/IMPs/VICKZs) bind RNA,0.0,1.0,1.0
+Integrin signaling,0.0,2.0,1.0
+Atorvastatin ADME,0.0,1.0,1.0
+Invadopodia formation,0.0,1.0,1.0
+Transcriptional regulation of testis differentiation,0.0,1.0,1.0
+Transcriptional regulation of pluripotent stem cells,0.0,2.0,1.0
+Azathioprine ADME,0.0,1.0,1.0
+Transcription from mitochondrial promoters,0.0,1.0,1.0
+Intracellular oxygen transport,0.0,1.0,1.0
+Formation of Fibrin Clot (Clotting Cascade),0.0,3.0,1.0
+Dissolution of Fibrin Clot,0.0,1.0,1.0
+Abacavir ADME,0.0,2.0,1.0
+Disorders of Developmental Biology,0.0,1.0,1.0
+Non-integrin membrane-ECM interactions,0.0,1.0,1.0
+NR1D1 (REV-ERBA) represses gene expression,0.0,1.0,1.0
+O2/CO2 exchange in erythrocytes,0.0,2.0,1.0
+Diseases of cellular response to stress,0.0,1.0,1.0
+Mitochondrial iron-sulfur cluster biogenesis,0.0,1.0,1.0
+Peptide hormone metabolism,0.0,5.0,1.0
+Peroxisomal protein import,0.0,1.0,1.0
+Digestion,0.0,1.0,1.0
+Platelet Adhesion to exposed collagen,0.0,1.0,1.0
+Deadenylation-dependent mRNA decay,0.0,3.0,1.0
+Mitochondrial calcium ion transport,0.0,1.0,1.0
+DNA Damage Reversal,0.0,1.0,1.0
+Insertion of tail-anchored proteins into the endoplasmic reticulum membrane,0.0,1.0,1.0
+Prednisone ADME,0.0,1.0,1.0
+Mitochondrial RNA degradation,0.0,1.0,1.0
+Mismatch Repair,0.0,2.0,1.0
+Cytosolic iron-sulfur cluster assembly,0.0,1.0,1.0
+Protein repair,0.0,1.0,1.0
+Collagen formation,0.0,2.0,1.0
+Pyrophosphate hydrolysis,0.0,1.0,1.0
+Ciprofloxacin ADME,0.0,1.0,1.0
+Diseases of the neuronal system,0.0,1.0,1.0
+RORA activates gene expression,0.0,1.0,1.0
+Metabolism of porphyrins,0.0,2.0,1.0
+Chaperone Mediated Autophagy,0.0,1.0,1.0
+Regulation of beta-cell development,0.0,4.0,1.0
+Metabolism of nucleotides,0.0,4.0,1.0
+Response to metal ions,0.0,2.0,1.0
+Reversible hydration of carbon dioxide,0.0,1.0,1.0
+Ribavirin ADME,0.0,1.0,1.0
+ABC-family proteins mediated transport,0.0,2.0,1.0
