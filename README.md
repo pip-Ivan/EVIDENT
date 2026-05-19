@@ -126,7 +126,13 @@ ML Model Output
 
 ![Entity Connections](docs/assets/entity_connections.png)
 
-### Knowledge Graph (Static)
+### Knowledge Graph
+
+Explore the interactive EVIDENT knowledge graph here:
+
+[Open Interactive Knowledge Graph](https://pip-ivan.github.io/EVIDENT/knowledge_graph.html)
+
+Static preview:
 
 ![Knowledge Graph](docs/assets/knowledge_graph.png)
 
