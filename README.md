@@ -13,8 +13,8 @@ EVIDENT is a post-hoc explainability pipeline for biologically-informed deep lea
 
 | Report | Description |
 |--------|-------------|
-| [**Full Explainability Report**](docs/report.html) | Interactive HTML · entity cards · diagnostic & therapeutic tabs · literature evidence table |
-| [**Knowledge Graph**](docs/knowledge_graph.html) | Heterogeneous graph: genes · GO terms · pathways · papers · drugs · trials |
+| [**Full Explainability Report**](https://pip-ivan.github.io/EVIDENT/report.html) | Interactive HTML · entity cards · diagnostic & therapeutic tabs · literature evidence table |
+| [**Knowledge Graph**](https://pip-ivan.github.io/EVIDENT/knowledge_graph.html)| Heterogeneous graph: genes · GO terms · pathways · papers · drugs · trials |
 
 > Open the HTML files directly in a browser — no server required.
 
