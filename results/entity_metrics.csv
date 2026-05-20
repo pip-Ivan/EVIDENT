@@ -29,3 +29,4 @@ retrieval_graph_llm,MECP2 regulates transcription factors,pathway,inferred,0.231
 retrieval_graph_llm,Axonal growth inhibition (RHOA activation),pathway,inferred,0.2395,1.0,0.425,0.345,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,8.5,0.9601,10.89,10.89,genetic_association=2;clinical_biomarker=2;mechanistic_pathway=1
 retrieval_graph_llm,"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",pathway,weak_or_missing,0.0033,0.0,0.0,0.0,0.0,0.0,0.0,0.0333,0.0,0,0,0,0,1,0,0,0,0,
 retrieval_graph_llm,Nervous system development,pathway,pathway_level,0.3063,1.0,0.6375,0.5875,0.0,0.0,0.0,0.2,0.0,5,0,0,0,6,12.75,0.9127,15.41,15.41,expression_evidence=2;genetic_association=2;clinical_biomarker=1
+
